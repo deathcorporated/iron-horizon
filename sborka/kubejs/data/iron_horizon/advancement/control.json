@@ -3,8 +3,12 @@
     "icon": {
       "id": "kubejs:control_unit"
     },
-    "title": "Диспетчерская",
-    "description": "Объедините электронику AE2, PneumaticCraft и GregTech.",
+    "title": {
+      "translate": "advancements.iron_horizon.control.title"
+    },
+    "description": {
+      "translate": "advancements.iron_horizon.control.description"
+    },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": false

@@ -6,7 +6,6 @@ import java.util.*;
 import java.util.concurrent.*;
 import java.util.concurrent.atomic.*;
 import java.util.function.Consumer;
-import java.util.zip.*;
 import javax.swing.*;
 import java.awt.BorderLayout;
 
@@ -57,6 +56,8 @@ public final class Setup {
         } finally { Files.deleteIfExists(tmp); }
     }
     static Path profileDirectory(Path selected) throws IOException {
+        if(selected.toString().isBlank())
+            throw new IOException("Укажите путь к игровому профилю.");
         Files.createDirectories(selected);
         Path root=selected.toRealPath();
         Path parent=root.getParent();
@@ -73,19 +74,29 @@ public final class Setup {
         if(root.endsWith(".minecraft") && !Files.isRegularFile(parent.resolve("instance.cfg"))
                 && (parent.getParent()==null || !parent.getParent().endsWith("instances")))
             throw new IOException(message);
+        if(Files.isRegularFile(root.resolve("instance.cfg"))) {
+            for(String name:List.of(".minecraft","minecraft")) {
+                Path game=root.resolve(name);
+                if(Files.isDirectory(game))
+                    throw new IOException("Выбрана папка экземпляра лаунчера. Выберите игровую папку: "+game);
+            }
+        }
         return root;
     }
     static void install(Path selected, Consumer<String> log) throws Exception {
         var files=entries();
         Path root=profileDirectory(selected);
         var todo=new ArrayList<Entry>();
-        var accepted=new HashSet<String>();
+        var accepted=new HashSet<Path>();
         var deferred=new ArrayList<Entry>();
         for (Entry e:files) {
             var f=root.resolve(e.path()).normalize();
             if(!f.startsWith(root)) throw new IOException(e.path());
-            for(Path parent=f; !parent.equals(root); parent=parent.getParent())
+            for(Path parent=f; !parent.equals(root); parent=parent.getParent()) {
                 if (Files.isSymbolicLink(parent)) throw new IOException("Символическая ссылка: "+parent);
+                if(!parent.equals(f) && Files.exists(parent) && !Files.isDirectory(parent))
+                    throw new IOException("Вместо папки найден файл: "+parent+"\nВыберите чистый профиль.");
+            }
             if(Files.exists(f)) {
                 if(!Files.isRegularFile(f)) throw new IOException(f.toString());
                 if(!digest(f).equals(e.hash())) {
@@ -96,7 +107,7 @@ public final class Setup {
                             "\nФайл сохранён. Сделайте резервную копию и перенесите его из профиля перед повторной установкой или выберите чистый профиль.");
                     throw new IOException("Файл отличается: "+f+"\nВыберите чистый профиль.");
                 }
-                accepted.add(e.path());
+                if(e.path().startsWith("mods/")) accepted.add(f.toRealPath());
             } else if(e.url().isEmpty()) deferred.add(e);
             else todo.add(e);
         }
@@ -104,9 +115,10 @@ public final class Setup {
         Path mods=root.resolve("mods");
         if(Files.isDirectory(mods)) try(var existing=Files.list(mods)) {
             for(var p:existing.toList()) {
-                if(!p.toString().toLowerCase(Locale.ROOT).endsWith(".jar")||accepted.contains("mods/"+p.getFileName())) continue;
+                if(!p.toString().toLowerCase(Locale.ROOT).endsWith(".jar")) continue;
                 if(!Files.isRegularFile(p,LinkOption.NOFOLLOW_LINKS))
                     throw new IOException("Ожидался обычный файл JAR без ссылки: "+p);
+                if(accepted.contains(p.toRealPath())) continue;
                 String sha=digest(p);
                 if(!todo.removeIf(e->e.path().startsWith("mods/")&&e.hash().equals(sha)))
                     throw new IOException("В папке mods посторонний JAR: "+p.getFileName()+"\nВыберите чистый профиль.");

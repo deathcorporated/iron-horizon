@@ -3,8 +3,12 @@
     "icon": {
       "id": "kubejs:servo_drive"
     },
-    "title": "Вращение под контролем",
-    "description": "Изготовьте сервопривод из стали и механики.",
+    "title": {
+      "translate": "advancements.iron_horizon.drive.title"
+    },
+    "description": {
+      "translate": "advancements.iron_horizon.drive.description"
+    },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": false

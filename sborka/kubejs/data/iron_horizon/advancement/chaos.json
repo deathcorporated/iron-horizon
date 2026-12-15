@@ -3,8 +3,12 @@
     "icon": {
       "id": "draconicevolution:chaotic_core"
     },
-    "title": "Из хаоса в порядок",
-    "description": "Получите хаотическое ядро.",
+    "title": {
+      "translate": "advancements.iron_horizon.chaos.title"
+    },
+    "description": {
+      "translate": "advancements.iron_horizon.chaos.description"
+    },
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true

@@ -1,11 +1,7 @@
-"""Check release artifacts. --static skips all JVM-based installation tests."""
+"""Check a full release or the standalone installer without changing any profiles."""
 from release import *
 import argparse, shutil
 
-
-def check(condition, message):
-    if not condition:
-        raise AssertionError(message)
 
 def archive(path):
     z=ZipFile(path)
@@ -14,36 +10,62 @@ def archive(path):
     check(len(names)==len(set(names)), f'{path.name}: duplicate archive paths')
     return z
 
-def run_static():
-    artifacts=[DIST/'Iron-Horizon-Setup.jar',DIST/'Iron-Horizon.mrpack',
-               DIST/'Iron-Horizon-CurseForge.zip',DIST/'Iron-Horizon-Server-Kit.zip']
-    sums={line.split('  ',1)[1]:line.split('  ',1)[0] for line in (DIST/'SHA256SUMS').read_text().splitlines()}
+def check_sums(artifacts):
+    sums={}
+    for line in (artifacts[0].parent/'SHA256SUMS').read_text().splitlines():
+        digest, sep, filename = line.partition('  ')
+        check(sep and re.fullmatch(r'[0-9a-f]{64}', digest), 'Malformed SHA256SUMS line')
+        check(filename not in sums, f'Duplicate SHA256SUMS entry: {filename}')
+        sums[filename] = digest
     check(set(sums)=={p.name for p in artifacts}, 'SHA256SUMS file list mismatch')
     for p in artifacts: check(hashed(p,'sha256')==sums[p.name],f'{p.name}: SHA-256 mismatch')
-    expected={}
-    for e in client:
-        p=PACK/'client'/e['dest']/e['filename']
-        expected[(Path(e['dest'])/e['filename']).as_posix()]=(e['sha512'],e['url'],p)
-        check(hashed(p)==e['sha512'],f"lock hash mismatch: {e['filename']}")
-        check(e['url'].startswith('https://') and not re.search(r'\s',e['url']),f"bad URL: {e['name']}")
-    with archive(artifacts[0]) as z:
+
+
+def check_setup(path, entries):
+    with archive(path) as z:
+        check('Setup.class' in z.namelist() and 'META-INF/MANIFEST.MF' in z.namelist()
+              and b'Main-Class: Setup' in z.read('META-INF/MANIFEST.MF').splitlines(),
+              'Missing Setup JAR entry point')
         check('files.tsv' in z.namelist(),'Setup JAR missing files.tsv')
         rows=[line.decode().split('\t') for line in z.read('files.tsv').splitlines()]
-        expected_rows={rel:(sha,url) for rel,(sha,url,_) in expected.items()}
+        expected_rows={rel:(sha,url) for rel,sha,url in entries}
         for rel,p in overrides.items(): expected_rows[rel]=(hashed(p),'')
         check(len(rows)==len(expected_rows),'files.tsv row count mismatch')
+        check(all(len(row)==3 for row in rows),'files.tsv column count mismatch')
         actual_rows={r[0]:(r[1],r[2]) for r in rows}
         check(actual_rows==expected_rows,'files.tsv path/hash/URL mismatch: '+str([(k,actual_rows.get(k),v) for k,v in expected_rows.items() if actual_rows.get(k)!=v][:2]))
         profile={n[len('profile/'):]:z.read(n) for n in z.namelist() if n.startswith('profile/')}
         check(profile=={k:p.read_bytes() for k,p in overrides.items()},'Setup embedded profile content mismatch')
+
+
+def run_static(setup_only=False):
+    entries = installer_entries()
+    if setup_only:
+        standalone = DIST/'standalone'/setup.name
+        check_sums([standalone])
+        check_setup(standalone, entries)
+        print('Standalone installer checks OK', flush=True)
+        return
+    artifacts=[setup,DIST/'Iron-Horizon.mrpack',
+               DIST/'Iron-Horizon-CurseForge.zip',DIST/'Iron-Horizon-Server-Kit.zip']
+    check_sums(artifacts)
+    check_setup(setup, entries)
+    expected={}
+    for rel,sha,url in entries:
+        p=PACK/'client'/rel
+        expected[rel]=(sha,url,p)
+        check(hashed(p)==sha,f"lock hash mismatch: {rel}")
     with archive(artifacts[1]) as z:
         idx=json.loads(z.read('modrinth.index.json'))
+        check(idx['formatVersion']==1 and idx['game']=='minecraft' and idx['versionId']==VERSION
+              and idx['name']==name, 'Modrinth pack metadata mismatch')
         check(idx['dependencies']==dict(minecraft=mc,neoforge=neo),'Modrinth dependencies mismatch')
         check(len(idx['files'])==127,'Modrinth file count is not 127')
         idxfiles={f['path']:f for f in idx['files']}
         check(set(idxfiles)==set(expected),'Modrinth path set mismatch')
         for rel,(sha,url,src) in expected.items():
             f=idxfiles[rel]
+            check(f['env']==dict(client='required',server='unsupported'), f'{rel}: Modrinth environment mismatch')
             check(f['downloads']==[url],f'{rel}: Modrinth URL mismatch')
             check(f['hashes']=={'sha1':hashed(src,'sha1'),'sha512':sha},f'{rel}: Modrinth hashes mismatch')
             check(f['fileSize']==src.stat().st_size,f'{rel}: Modrinth size mismatch')
@@ -51,6 +73,11 @@ def run_static():
         check(embedded=={k:p.read_bytes() for k,p in overrides.items()},'Modrinth override contents mismatch')
     with archive(artifacts[2]) as z:
         meta=json.loads(z.read('manifest.json'))
+        check(meta['manifestType']=='minecraftModpack' and meta['manifestVersion']==1
+              and meta['name']==name and meta['version']==VERSION and meta['overrides']=='overrides',
+              'CurseForge pack metadata mismatch')
+        check('overrides/START-HERE.txt' in z.namelist() and setup.name.encode() in z.read('overrides/START-HERE.txt'),
+              'CurseForge installation instructions missing')
         check(meta['minecraft']['version']==mc and meta['minecraft']['modLoaders']==[dict(id='neoforge-'+neo,primary=True)],'CurseForge loader mismatch')
         wanted={(int(m[1]),int(m[2])) for e in client if (m:=re.search(r'/curse/maven/[^/]+-(\d+)/(\d+)/',e['url']))}
         found={(f['projectID'],f['fileID']) for f in meta['files']}
@@ -107,6 +134,7 @@ def exercise_installer(tmp, online):
     if not renamed.exists():
         alias.rename(renamed)
     install()
+    check(renamed.is_file() and not alias.exists(), 'Renamed mod was duplicated by the installer')
     renamed.rename(alias)
     for e in client:
         check(hashed(root/e['dest']/e['filename'])==e['sha512'],e['filename'])
@@ -141,10 +169,11 @@ def exercise_installer(tmp, online):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     mode=parser.add_mutually_exclusive_group()
+    mode.add_argument('--setup-only',action='store_true',help='Check the standalone installer against the lock and overrides without Java or cached mods')
     mode.add_argument('--static',action='store_true',help='Only inspect files, without Java')
     mode.add_argument('--online',action='store_true',help='Download Entangled instead of using the cache')
     args=parser.parse_args()
-    run_static()
-    if not args.static:
+    run_static(setup_only=args.setup_only)
+    if not (args.static or args.setup_only):
         with tempfile.TemporaryDirectory() as tmp:
             exercise_installer(Path(tmp),args.online)

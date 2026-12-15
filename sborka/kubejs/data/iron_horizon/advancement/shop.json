@@ -3,8 +3,12 @@
     "icon": {
       "id": "create:precision_mechanism"
     },
-    "title": "Первый цех",
-    "description": "Соберите точный механизм Create.",
+    "title": {
+      "translate": "advancements.iron_horizon.shop.title"
+    },
+    "description": {
+      "translate": "advancements.iron_horizon.shop.description"
+    },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": false,

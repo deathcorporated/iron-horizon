@@ -3,8 +3,12 @@
     "icon": {
       "id": "draconicevolution:wyvern_core"
     },
-    "title": "Цех виверны",
-    "description": "Соберите ядро виверны на расширенном верстаке.",
+    "title": {
+      "translate": "advancements.iron_horizon.wyvern.title"
+    },
+    "description": {
+      "translate": "advancements.iron_horizon.wyvern.description"
+    },
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true

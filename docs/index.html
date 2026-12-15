@@ -166,22 +166,28 @@
 <section id="install" class="wrap">
 <div class="label">02 &nbsp; / &nbsp; Установка · Beta 1</div>
 <h2>Запускай завод</h2>
-<p>Выбери один способ установки. Для игры нужны Java 21, 6–8 ГиБ свободной памяти под игру и около 510 МБ загрузки для модов. Используй отдельный профиль.</p>
+<p>Выбери один способ установки. Для игры нужны Java 21, 6–8 ГиБ свободной памяти под игру и около 510 МБ загрузки для модов. Используй отдельный профиль. Кнопки ниже скачивают исходный выпуск Beta 1, а не сборку с последними исправлениями из репозитория.</p>
 <div class="methods">
 <article id="setup"><h3>Установщик</h3><ol><li>Создай чистый профиль Minecraft 1.21.1 с NeoForge 21.1.268.</li><li>Открой JAR через Java 21. Укажи папку профиля, внутри которой будет папка mods.</li><li>Дождись проверки файлов и запусти профиль в лаунчере.</li></ol><a class="btn" href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/Iron-Horizon-Setup.jar">↓ Установщик · JAR</a></article>
 <article><h3>Modrinth App</h3><ol><li>Скачай файл .mrpack.</li><li>В лаунчере выбери импорт сборки из файла и укажи скачанный пакет.</li><li>Если лаунчер блокирует внешние источники модов, используй <a href="#setup">установщик</a> в чистом профиле.</li></ol><a class="btn ghost" href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/Iron-Horizon.mrpack">↓ Modrinth · MRPACK</a></article>
 <article><h3>CurseForge</h3><ol><li>Через Import открой ZIP целиком. Лаунчер установит первые 12 файлов.</li><li><strong>До первой игры</strong> открой папку профиля и запусти <a href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/Iron-Horizon-Setup.jar">Iron-Horizon-Setup.jar</a> из неё или скачай его здесь.</li><li>Выбери ту же папку для докачки оставшихся модов.</li></ol><a class="btn ghost" href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/Iron-Horizon-CurseForge.zip">↓ CurseForge · ZIP</a></article>
 </div>
 <details id="quests"><summary>Исправления книги квестов для Beta 1</summary>
-<p><a href="Iron-Horizon-Beta1-Quests.zip" download>Скачать обновление квестов · ZIP</a>. В нём четыре уточнения рецептов и две связи на карте. Установи после завершения установки Beta 1.</p>
-<p>Закрой игру и останови сервер. Сохрани копию папки <code>config/ftbquests/quests</code>. Распакуй ZIP в корень игрового профиля и отдельно в папку сервера, где лежит <code>mods</code>. Замени три файла. Если ты редактировал главы вручную, сначала сравни изменения. Повторный запуск установщика Beta 1 увидит отличия в книге.</p></details>
+<p><a href="Iron-Horizon-Beta1-Quests.zip" download>Скачать обновление квестов · ZIP</a>. В нём четыре уточнения рецептов и две новые связи, отмеченные на карте и в подсказках квестов. Установи после завершения установки Beta 1.</p>
+<p>Закрой игру и останови сервер. Сохрани копию папки <code>config/ftbquests/quests</code>. Распакуй ZIP в корень игрового профиля и отдельно в папку сервера, где лежит <code>mods</code>. Замени три файла. Если ты редактировал главы вручную, сначала сравни изменения. После этого установщик Beta 1 остановится с сообщением «Файл отличается». Чтобы запустить его повторно, сначала верни исходную книгу из копии, а после установки снова примени обновление.</p></details>
 <details><summary>Свой сервер на Linux</summary><p>Распакуй <a href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/Iron-Horizon-Server-Kit.zip">серверный комплект ZIP</a>. Нужны Java 21 и Python 3.11+. В папке sborka выполни <code>python3 build.py install</code>. Прочитай <a href="https://aka.ms/MinecraftEULA">Minecraft EULA</a> и при согласии укажи <code>eula=true</code> в server/eula.txt. Запусти <code>bash start.sh</code>. Добавь игроков командой <code>whitelist add Ник</code>. Для голосового чата нужен UDP 24454.</p></details>
-<details><summary>Если JAR не открывается</summary><p>Открой терминал в папке загрузок и выполни <code>java -jar Iron-Horizon-Setup.jar</code>. Для установки выбери отдельную папку профиля с собственным именем. Установщик отклоняет папки mods, config и .minecraft.</p></details>
+<details><summary>Если JAR не открывается</summary><p>Открой терминал в папке загрузок и выполни <code>java -jar Iron-Horizon-Setup.jar</code>. Для установки выбери отдельную папку профиля с собственным именем. Установщик Beta 1 отклоняет папки <code>mods</code>, <code>config</code> и <code>.minecraft</code>, даже внутри отдельного экземпляра. Если лаунчер не позволяет назначить другую игровую папку, выбери другой способ установки.</p></details>
 <p>В бете используется экспериментальный GregTech. Импорт проверен на тестовых файлах, проверка в самих лаунчерах ещё впереди. Перед обновлением сделай копию мира.</p>
 <a href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/SHA256SUMS">Суммы SHA-256</a> &nbsp; · &nbsp; <a href="https://github.com/deathcorporated/iron-horizon/releases">Все версии ↗</a>
 </section></main>
 <footer class="wrap">Iron Horizon · Независимая сборка Minecraft. Не связана с Mojang или Microsoft. &nbsp; <a href="https://github.com/deathcorporated/iron-horizon/issues">Сообщить об ошибке ↗</a></footer>
 <script>
+// The README links directly to the patch instructions, inside a collapsed panel.
+function revealPatch(){
+ if(location.hash==='#quests')document.getElementById('quests').open=true
+}
+window.addEventListener('hashchange',revealPatch)
+revealPatch()
 const input=document.querySelector('#search'),list=document.querySelector('#mods')
 input.oninput=()=>{
  let n=0

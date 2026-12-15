@@ -3,8 +3,12 @@
     "icon": {
       "id": "avaritia:infinity_ingot"
     },
-    "title": "За горизонтом",
-    "description": "Создайте слиток бесконечности.",
+    "title": {
+      "translate": "advancements.iron_horizon.infinity.title"
+    },
+    "description": {
+      "translate": "advancements.iron_horizon.infinity.description"
+    },
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true

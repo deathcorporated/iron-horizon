@@ -1,4 +1,5 @@
-"""Build launcher profiles without redistributing third-party mod jars. Run after install."""
+"""Build launcher profiles without redistributing third-party mod jars. Full release requires an installed client."""
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -19,13 +20,24 @@ name = 'Iron Horizon'
 brand = 'Iron-Horizon'
 setup = DIST / f'{brand}-Setup.jar'
 client = [e for e in lock['files'] if 'client' in e['sides']]
+
+
+def check(condition, message):
+    # Packaging must enforce integrity even when PYTHONOPTIMIZE is set.
+    if not condition:
+        raise ValueError(message)
+
+
 overrides = {}
 for src, dst in [('common',''),('client-overrides',''),('kubejs','kubejs')]:
     base = PACK/src
+    check(base.is_dir(), f'Missing overrides directory: {src}')
     for p in sorted(base.rglob('*')):
         if p.is_file():
             rel = (Path(dst)/p.relative_to(base)).as_posix()
-            assert rel not in overrides and p.suffix in {'.png','.snbt','.json','.json5','.txt','.js','.toml'}
+            check(rel not in overrides, f'Duplicate override: {rel}')
+            check(p.suffix in {'.png','.snbt','.json','.json5','.txt','.js','.toml'},
+                  f'Unexpected override: {rel}')
             overrides[rel] = p
 
 def hashed(p, alg='sha512'):
@@ -35,31 +47,61 @@ def hashed(p, alg='sha512'):
 def encode(data):
     return json.dumps(data,ensure_ascii=False,indent=2).encode('utf-8')
 
-def build():
-    assert lock['manifest_sha256']==hashed(PACK/'pack.toml','sha256')
-    DIST.mkdir(exist_ok=True)
-    mr, cf, lines = [], [], []
+def check_lock():
+    check(lock['manifest_sha256']==hashed(PACK/'pack.toml','sha256'),
+          'pack.toml does not match pack.lock.json')
+
+
+def installer_entries():
+    check_lock()
+    check(len(client)==127, f'Unexpected client file count: {len(client)}')
+    entries = []
     for e in client:
-        src=PACK/'client'/e['dest']/e['filename']
-        rel=src.relative_to(PACK/'client').as_posix()
-        assert hashed(src)==e['sha512'], rel
-        assert e['url'].startswith('https://') and not re.search(r'\s', e['url'])
-        mr.append(dict(path=rel,hashes=dict(sha1=hashed(src,'sha1'),sha512=e['sha512']),
-                       env=dict(client='required',server='unsupported'),downloads=[e['url']],fileSize=src.stat().st_size))
-        lines.append((rel,e['sha512'],e['url']))
-        m=re.search(r'/curse/maven/[^/]+-(\d+)/(\d+)/',e['url'])
-        if m:
-            cf.append(dict(projectID=int(m[1]),fileID=int(m[2]),required=True))
-    assert len(mr)==127 and len(cf)==12
-    lines.extend((rel,hashed(p),'') for rel,p in overrides.items())
-    assert len({l[0] for l in lines})==len(lines)
+        filename = e['filename']
+        check(e['dest'] in {'mods','resourcepacks'} and filename not in {'','.','..'}
+              and not re.search(r'[/\\:\t\r\n]', filename), f'Bad client path: {filename}')
+        rel = f"{e['dest']}/{filename}"
+        check(re.fullmatch(r'[0-9a-f]{128}', e['sha512']), f'Bad SHA-512: {rel}')
+        check(e['url'].startswith('https://') and not re.search(r'\s', e['url']), f'Bad URL: {rel}')
+        entries.append((rel,e['sha512'],e['url']))
+    paths = [rel for rel,_,_ in entries] + list(overrides)
+    check(len({path.casefold() for path in paths})==len(paths), 'Duplicate client path (case-insensitive)')
+    return entries
+
+
+def build_setup(output, entries):
+    lines = entries + [(rel,hashed(p),'') for rel,p in overrides.items()]
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run(['javac','-encoding','UTF-8','--release','17','-d',tmp,str(ROOT/'tools/Setup.java')],check=True)
-        with ZipFile(setup,'w',ZIP_DEFLATED) as z:
+        with ZipFile(output,'w',ZIP_DEFLATED) as z:
             z.writestr('META-INF/MANIFEST.MF','Manifest-Version: 1.0\r\nMain-Class: Setup\r\n\r\n')
             for cls in sorted(Path(tmp).glob('Setup*.class')):z.write(cls,cls.name)
             z.writestr('files.tsv',''.join('\t'.join(row)+'\n' for row in lines).encode())
             for rel,p in overrides.items():z.write(p,'profile/'+rel)
+
+
+def build(setup_only=False):
+    entries = installer_entries()
+    if setup_only:
+        # Keep the standalone installer separate from an existing, verified release.
+        output = DIST/'standalone'/setup.name
+        output.parent.mkdir(parents=True,exist_ok=True)
+        build_setup(output, entries)
+        finish([output])
+        return
+
+    DIST.mkdir(exist_ok=True)
+    mr, cf = [], []
+    for rel,sha,url in entries:
+        src=PACK/'client'/rel
+        check(hashed(src)==sha, f'Lock hash mismatch: {rel}')
+        mr.append(dict(path=rel,hashes=dict(sha1=hashed(src,'sha1'),sha512=sha),
+                       env=dict(client='required',server='unsupported'),downloads=[url],fileSize=src.stat().st_size))
+        m=re.search(r'/curse/maven/[^/]+-(\d+)/(\d+)/',url)
+        if m:
+            cf.append(dict(projectID=int(m[1]),fileID=int(m[2]),required=True))
+    check(len(cf)==12, f'Unexpected CurseForge file count: {len(cf)}')
+    build_setup(setup, entries)
     index=dict(formatVersion=1,game='minecraft',versionId=VERSION,name=name,
                summary='Heavy industry, airships and space • Russian quests', files=mr,
                dependencies=dict(minecraft=mc,neoforge=neo))
@@ -80,12 +122,22 @@ def build():
         for p in list(overrides.values())+[PACK/a for a in ('pack.toml','pack.lock.json','README.md','start.sh','build.py','server.properties')]:
             z.write(p,p.relative_to(ROOT).as_posix())
         z.write(ROOT/'docs/roadmap.html','Iron-Horizon-roadmap.html')
-    paths=[setup,mrpack,curse,kit]
+    finish([setup,mrpack,curse,kit])
+
+
+def finish(paths):
     for path in paths:
         with ZipFile(path) as z:
-            assert not z.testzip() and len(z.namelist())==len(set(z.namelist()))
-            assert not any(n.endswith('.jar') and n!='overrides/'+setup.name for n in z.namelist())
-        print(path.name,path.stat().st_size)
-    (DIST/'SHA256SUMS').write_text(''.join(f'{hashed(p,"sha256")}  {p.name}\n' for p in paths))
+            check(z.testzip() is None, f'{path.name}: corrupt zip member')
+            check(len(z.namelist())==len(set(z.namelist())), f'{path.name}: duplicate archive paths')
+            allowed = {'overrides/'+setup.name} if path.name == f'{brand}-CurseForge.zip' else set()
+            check(not any(n.lower().endswith('.jar') and n not in allowed for n in z.namelist()),
+                  f'{path.name}: unexpected JAR')
+        print(path.relative_to(ROOT),path.stat().st_size)
+    (paths[0].parent/'SHA256SUMS').write_text(''.join(f'{hashed(p,"sha256")}  {p.name}\n' for p in paths))
 
-if __name__=='__main__':build()
+if __name__=='__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--setup-only', action='store_true',
+                        help='Build only dist/standalone installer from locked hashes, without cached mods')
+    build(setup_only=parser.parse_args().setup_only)

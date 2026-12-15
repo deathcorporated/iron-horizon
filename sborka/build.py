@@ -7,6 +7,7 @@ from contextlib import contextmanager
 import fcntl
 from functools import cache
 import hashlib
+from http.client import HTTPException
 import json
 from pathlib import Path
 import re
@@ -215,6 +216,16 @@ def download(entry):
             return cached, validate(cached, expected)
         except ValueError:
             cached.unlink()
+    # A cleaned download cache should not force another trip to the network.
+    # Only trust an installed copy when a pinned checksum is available.
+    if expected:
+        for side in entry.get("sides", ()):
+            installed = ROOT / side / entry["dest"] / filename
+            if installed.is_file():
+                try:
+                    return installed, validate(installed, expected)
+                except ValueError as error:
+                    raise ValueError(f"{installed}: {error}") from error
     if entry.get("page") and manual.is_file():
         return manual, validate(manual, expected)
 
@@ -231,7 +242,7 @@ def download(entry):
                 return cached, checksum
             finally:
                 temporary.unlink(missing_ok=True)
-        except (OSError, ValueError) as error:
+        except (OSError, HTTPException, ValueError) as error:
             errors.append(str(error))
     message = f"{entry['name']}: " + " / ".join(errors)
     if entry.get("page"):
@@ -279,29 +290,66 @@ def install_lock():
         yield
 
 
+def locked_files(lock, fingerprint):
+    if not isinstance(lock, dict) or not isinstance(lock.get("files"), list):
+        raise ValueError("Повреждён pack.lock.json: отсутствует список файлов.")
+    if lock.get("manifest_sha256") != fingerprint:
+        raise ValueError("pack.toml изменён. Для нового состава используйте отдельную копию папки.")
+    names = set()
+    for entry in lock["files"]:
+        if not isinstance(entry, dict) or not all(
+            isinstance(entry.get(key), str) and entry[key]
+            for key in ("name", "filename", "url", "sha512", "dest")
+        ):
+            raise ValueError("Неполная запись файла в pack.lock.json.")
+        filename = entry["filename"]
+        sides = entry.get("sides")
+        suffix = ".zip" if entry["dest"] == "shaderpacks" else ".jar"
+        if (
+            filename in names or Path(filename).name != filename or not filename.endswith(suffix)
+            or entry["dest"] not in {"mods", "resourcepacks", "shaderpacks"}
+            or not isinstance(sides, list) or not sides
+            or any(side not in ("client", "server") for side in sides)
+            or not re.fullmatch(r"[a-f0-9]{128}", entry["sha512"])
+        ):
+            raise ValueError(f"Некорректная или повторная запись в pack.lock.json: {filename}")
+        names.add(filename)
+    if PACK["mods"] and not names:
+        raise ValueError("Пустой список файлов в pack.lock.json.")
+    return lock["files"]
+
+
 def install(java):
     ready = ROOT / "server" / ".pack-ready"
     ready.unlink(missing_ok=True)
     fingerprint = hashlib.sha256((ROOT / "pack.toml").read_bytes()).hexdigest()
     lock_path = ROOT / "pack.lock.json"
     if lock_path.exists():
-        lock = json.loads(lock_path.read_text())
-        if lock["manifest_sha256"] != fingerprint:
-            raise ValueError("pack.toml изменён. Для нового состава используйте отдельную копию папки.")
-        files = lock["files"]
+        files = locked_files(json.loads(lock_path.read_text()), fingerprint)
     else:
         files = resolve()
 
     server = ROOT / "server"
     neo = PACK["neoforge"]
     installer = f"neoforge-{neo}-installer.jar"
-    args = server / f"libraries/net/neoforged/neoforge/{neo}/unix_args.txt"
-    if not args.is_file():
+    neo_library = server / f"libraries/net/neoforged/neoforge/{neo}"
+    args = neo_library / "unix_args.txt"
+    patched = neo_library / f"neoforge-{neo}-server.jar"
+
+    def neoforge_ready():
+        # The installer writes unix_args.txt before it patches the Minecraft server.
+        return args.is_file() and is_zipfile(patched)
+
+    if not neoforge_ready():
+        # --installServer runs with a different cwd; keep relative --java paths working.
+        if "/" in java:
+            java = str(Path(java).absolute())
         result = subprocess.run([java, "-version"], capture_output=True, text=True, check=True)
         if not re.search(r'version "21(?:\.|")', result.stderr + result.stdout):
             raise ValueError("Укажите Java 21 через --java.")
         with request(f"{MAVEN}/{neo}/{installer}.sha512") as response:
-            installer_sha = response.read().decode().split()[0].lower()
+            fields = response.read().decode().split()
+            installer_sha = fields[0].lower() if fields else ""
         if not re.fullmatch(r"[a-f0-9]{128}", installer_sha):
             raise ValueError("NeoForge Maven вернул неверную SHA-512 установщика.")
         files_for_install = files + [{
@@ -343,8 +391,8 @@ def install(java):
             [java, "-jar", str(downloads[installer][0]), "--installServer"],
             cwd=server, check=True,
         )
-        if not args.is_file():
-            raise ValueError("Установщик NeoForge не создал unix_args.txt.")
+        if not neoforge_ready():
+            raise ValueError("Установщик NeoForge не создал unix_args.txt или готовый серверный JAR.")
 
     for entry in files:
         filename = entry["filename"]
@@ -361,7 +409,10 @@ def install(java):
         for source in base.rglob("*"):
             if not source.is_file():
                 continue
-            critical_config = folder == "common" and source.is_relative_to(base / "config") and source.suffix in {".json", ".json5", ".toml"}
+            critical_config = (
+                folder == "common" and source.is_relative_to(base / "config")
+                and source.suffix in {".json", ".json5", ".toml", ".snbt"}
+            )
             if critical_config:
                 normalized_config(source)
             elif source.suffix == ".json":
@@ -409,7 +460,7 @@ def main():
     try:
         with install_lock():
             install(args.java)
-    except (OSError, ValueError, subprocess.SubprocessError) as error:
+    except (OSError, HTTPException, ValueError, subprocess.SubprocessError) as error:
         sys.exit(f"Сборка остановлена: {error}")
 
 

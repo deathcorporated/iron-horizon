@@ -3,8 +3,12 @@
     "icon": {
       "id": "kubejs:flight_computer"
     },
-    "title": "Выше облаков",
-    "description": "Изготовьте бортовой компьютер для ракетного двигателя.",
+    "title": {
+      "translate": "advancements.iron_horizon.air.title"
+    },
+    "description": {
+      "translate": "advancements.iron_horizon.air.description"
+    },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": false

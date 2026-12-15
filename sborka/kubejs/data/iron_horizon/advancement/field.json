@@ -3,8 +3,12 @@
     "icon": {
       "id": "kubejs:field_regulator"
     },
-    "title": "Стабильное поле",
-    "description": "Соберите регулятор поля.",
+    "title": {
+      "translate": "advancements.iron_horizon.field.title"
+    },
+    "description": {
+      "translate": "advancements.iron_horizon.field.description"
+    },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": false
