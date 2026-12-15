@@ -329,8 +329,28 @@ def copy_titi(path, expected, wanted):
         wanted[side].add(("mods", filename))
 
 
+def bundled_titi():
+    base = ROOT / "first-party"
+    receipt = base / "chepukha.json"
+    if base.is_symlink() or receipt.is_symlink() or not receipt.is_file():
+        raise ValueError("Штатный файл first-party/chepukha.json отсутствует.")
+    entry = json.loads(receipt.read_text(encoding="utf-8"))
+    if (not isinstance(entry, dict) or set(entry) != {"filename", "sha512"}
+            or not isinstance(entry["filename"], str)
+            or not TITI_FILENAME.fullmatch(entry["filename"])):
+        raise ValueError("Некорректный манифест штатного JAR Чепухи.")
+    jar = base / entry["filename"]
+    if inspect_titi_jar(jar) != entry:
+        raise ValueError("Штатный JAR Чепухи не совпадает с манифестом SHA-512.")
+    return jar, entry
+
+
 def install(java, titi_jar=None):
-    local_titi = inspect_titi_jar(titi_jar) if titi_jar is not None else None
+    bundled_jar, local_titi = bundled_titi()
+    if titi_jar is None:
+        titi_jar = bundled_jar
+    elif inspect_titi_jar(titi_jar) != local_titi:
+        raise ValueError("Через --titi-jar можно указать только точную копию штатного JAR.")
     ready = ROOT / "server" / ".pack-ready"
     ready.unlink(missing_ok=True)
     fingerprint = hashlib.sha256((ROOT / "pack.toml").read_bytes()).hexdigest()
@@ -462,12 +482,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=["plan", "install"])
     parser.add_argument("--java", default="java", help="путь к Java 21")
-    parser.add_argument("--titi-jar", type=Path, help="локальный NeoForge JAR Чепухи для клиента и сервера")
+    parser.add_argument("--titi-jar", type=Path, help="точная локальная копия штатного JAR Чепухи")
     args = parser.parse_args()
     if args.command == "plan":
         if args.titi_jar is not None:
             parser.error("--titi-jar используется только с install.")
         print(f"Minecraft {PACK['minecraft']} / NeoForge {PACK['neoforge']}")
+        jar, _ = bundled_titi()
+        print(f"both    Чепуха  {jar.relative_to(ROOT)}")
         for mod in PACK["mods"]:
             source = mod.get("url") or (f"https://modrinth.com/project/{mod['mr']}" if mod.get("mr") else cf_page(mod))
             print(f"{mod.get('side', 'both'):6}  {mod['name']}  {source}")

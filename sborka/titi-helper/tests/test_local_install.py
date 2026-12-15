@@ -2,6 +2,7 @@
 """Offline tests for opting in to the same Chepukha JAR on both sides."""
 from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
+import json
 import tempfile
 import unittest
 from zipfile import ZipFile
@@ -70,6 +71,21 @@ versionRange = "[{builder.PACK['neoforge']}]"
         link.symlink_to(self.jar)
         with self.assertRaises(ValueError):
             builder.inspect_titi_jar(link)
+
+    def test_stock_bundle_is_required_and_pinned(self):
+        first_party = self.root / "first-party"
+        first_party.mkdir()
+        jar = self.jar.rename(first_party / self.jar.name)
+        record = builder.inspect_titi_jar(jar)
+        receipt = first_party / "chepukha.json"
+        receipt.write_text(json.dumps(record), encoding="utf-8")
+        self.assertEqual(builder.bundled_titi(), (jar, record))
+        receipt.write_text(json.dumps({**record, "sha512": "a" * 128}), encoding="utf-8")
+        with self.assertRaises(ValueError):
+            builder.bundled_titi()
+        receipt.unlink()
+        with self.assertRaises(ValueError):
+            builder.bundled_titi()
 
     def test_reject_modified_locked_filename(self):
         with self.assertRaises(ValueError):

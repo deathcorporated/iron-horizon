@@ -2,6 +2,8 @@
 dist/
 *.zip
 *.jar
+# Only the pinned, first-party Chepukha artifact is checked in.
+!/sborka/first-party/ironhorizon_titi-0.1.0.jar
 *.mrpack
 *.class
 *.part
