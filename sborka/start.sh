@@ -2,6 +2,8 @@
 set -euo pipefail
 
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/server"
+exec 9> ../.install.lock
+flock -n 9 || { echo "Идёт установка сервера; повторите запуск позже." >&2; exit 1; }
 [[ -f .pack-ready ]] || { echo "Сначала выполните python3 build.py install." >&2; exit 1; }
 [[ -f eula.txt ]] && grep -q '^eula=true$' eula.txt || {
     echo 'Прочитайте https://aka.ms/MinecraftEULA и установите eula=true в server/eula.txt.' >&2

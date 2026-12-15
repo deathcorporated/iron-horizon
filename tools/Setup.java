@@ -56,12 +56,28 @@ public final class Setup {
             Files.move(tmp,f);
         } finally { Files.deleteIfExists(tmp); }
     }
-    static void install(Path root, Consumer<String> log) throws Exception {
+    static Path profileDirectory(Path selected) throws IOException {
+        Files.createDirectories(selected);
+        Path root=selected.toRealPath();
+        Path parent=root.getParent();
+        Path home=Path.of(System.getProperty("user.home"));
+        var shared=new ArrayList<>(List.of(home, home.resolve(".minecraft"),
+                home.resolve("Library/Application Support/minecraft")));
+        String appData=System.getenv("APPDATA");
+        if(appData!=null && !appData.isBlank()) shared.add(Path.of(appData,".minecraft"));
+        String message="Выберите отдельный игровой профиль. Общую папку игры, mods и config использовать нельзя.";
+        for(Path path:shared)
+            if(Files.exists(path) && Files.isSameFile(root,path)) throw new IOException(message);
+        if(parent==null || root.endsWith("mods") || root.endsWith("config"))
+            throw new IOException(message);
+        if(root.endsWith(".minecraft") && !Files.isRegularFile(parent.resolve("instance.cfg"))
+                && (parent.getParent()==null || !parent.getParent().endsWith("instances")))
+            throw new IOException(message);
+        return root;
+    }
+    static void install(Path selected, Consumer<String> log) throws Exception {
         var files=entries();
-        root=root.toAbsolutePath().normalize();
-        if (root.getParent()==null || root.endsWith("mods") || root.endsWith("config") || root.endsWith(".minecraft"))
-            throw new IOException("Выберите отдельный профиль сборки, в котором находятся папки mods и config.");
-        Files.createDirectories(root);
+        Path root=profileDirectory(selected);
         var todo=new ArrayList<Entry>();
         var accepted=new HashSet<String>();
         var deferred=new ArrayList<Entry>();
@@ -73,8 +89,11 @@ public final class Setup {
             if(Files.exists(f)) {
                 if(!Files.isRegularFile(f)) throw new IOException(f.toString());
                 if(!digest(f).equals(e.hash())) {
-                    if(e.path().equals("options.txt")||e.path().startsWith("config/") && !e.path().startsWith("config/ftbquests/"))
+                    if(e.path().equals("options.txt"))
                         {log.accept("Оставлены настройки "+e.path());continue;}
+                    if(e.path().startsWith("config/"))
+                        throw new IOException("Конфигурация отличается от сборки: "+f+
+                            "\nФайл сохранён. Сделайте резервную копию и перенесите его из профиля перед повторной установкой или выберите чистый профиль.");
                     throw new IOException("Файл отличается: "+f+"\nВыберите чистый профиль.");
                 }
                 accepted.add(e.path());
@@ -85,7 +104,9 @@ public final class Setup {
         Path mods=root.resolve("mods");
         if(Files.isDirectory(mods)) try(var existing=Files.list(mods)) {
             for(var p:existing.toList()) {
-                if(!p.toString().endsWith(".jar")||accepted.contains("mods/"+p.getFileName())) continue;
+                if(!p.toString().toLowerCase(Locale.ROOT).endsWith(".jar")||accepted.contains("mods/"+p.getFileName())) continue;
+                if(!Files.isRegularFile(p,LinkOption.NOFOLLOW_LINKS))
+                    throw new IOException("Ожидался обычный файл JAR без ссылки: "+p);
                 String sha=digest(p);
                 if(!todo.removeIf(e->e.path().startsWith("mods/")&&e.hash().equals(sha)))
                     throw new IOException("В папке mods посторонний JAR: "+p.getFileName()+"\nВыберите чистый профиль.");

@@ -430,7 +430,8 @@
       ],
       "rewards": [],
       "dependencies": [
-        "644BD685DAF3E762"
+        "644BD685DAF3E762",
+        "660089EBF5534FF4"
       ]
     },
     {

@@ -259,6 +259,19 @@ def save_text(path, contents):
     temporary.replace(path)
 
 
+def normalized_config(path):
+    text = path.read_text(encoding="utf-8")
+    if path.suffix == ".json5":
+        return text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
+    elif path.suffix == ".json":
+        value = json.loads(text)
+    elif path.suffix == ".toml":
+        value = tomllib.loads(text)
+    else:
+        return text.encode("utf-8")
+    return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+
+
 @contextmanager
 def install_lock():
     with (ROOT / ".install.lock").open("a") as stream:
@@ -267,6 +280,8 @@ def install_lock():
 
 
 def install(java):
+    ready = ROOT / "server" / ".pack-ready"
+    ready.unlink(missing_ok=True)
     fingerprint = hashlib.sha256((ROOT / "pack.toml").read_bytes()).hexdigest()
     lock_path = ROOT / "pack.lock.json"
     if lock_path.exists():
@@ -346,12 +361,22 @@ def install(java):
         for source in base.rglob("*"):
             if not source.is_file():
                 continue
-            if source.suffix == ".json":
+            critical_config = folder == "common" and source.is_relative_to(base / "config") and source.suffix in {".json", ".json5", ".toml"}
+            if critical_config:
+                normalized_config(source)
+            elif source.suffix == ".json":
                 json.loads(source.read_text())
             relative = source.relative_to(ROOT if folder == "kubejs" else base)
             for side in sides:
                 target = ROOT / side / relative
                 if target.exists():
+                    if critical_config:
+                        try:
+                            same = normalized_config(target) == normalized_config(source)
+                        except (OSError, ValueError, json.JSONDecodeError) as error:
+                            raise ValueError(f"Конфиг повреждён или изменён локально: {target}. Сохраните резервную копию и восстановите его вручную ({error}).") from error
+                        if not same:
+                            raise ValueError(f"Критичный конфиг изменён: {target}. Сохраните резервную копию и восстановите его вручную; файл не перезаписан.")
                     if folder == "kubejs" and digest(target) != digest(source):
                         raise ValueError(f"Файл KubeJS изменён локально: {target}")
                     continue
@@ -366,7 +391,7 @@ def install(java):
     save_text(lock_path, json.dumps(
         {"manifest_sha256": fingerprint, "files": files}, ensure_ascii=False, indent=2
     ) + "\n")
-    save_text(server / ".pack-ready", neo + "\n")
+    save_text(ready, neo + "\n")
     print(f"Готово: {len(wanted['server'])} серверных и {len(wanted['client'])} клиентских файлов.")
 
 
