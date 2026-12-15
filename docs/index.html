@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iron Horizon — индустриальная сборка Minecraft 1.21.1</title>
+<meta name="description" content="От первой стали до воздушного флота. GregTech, Create Aeronautics и Draconic Evolution в одной сборке для Minecraft Java. Установщик, импорт и карта производства.">
+<meta property="og:image" content="https://deathcorporated.github.io/iron-horizon/assets/horizon.png">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<body>
+<header><nav><a class="brand" href="#"><img src="mark.svg" width="38" alt="">IRON HORIZON</a>
+<a href="#factory">Производство</a><a href="roadmap.html">Карта завода ↗</a><a href="#install">Установка</a>
+<a class="git" href="https://github.com/deathcorporated/iron-horizon">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div class="intro">
+<div class="label"><i></i>Minecraft Java 1.21.1 <b>/</b> NeoForge</div>
+<h1><img src="title.svg" alt="Iron Horizon"></h1>
+<p>Запусти домну, собери завод и подними в небо первый дирижабль. Тяжёлая промышленность для игры с друзьями.</p>
+<div class="actions"><a class="btn" href="#install"><svg viewBox="0 0 24 24" width="21" stroke="currentColor" stroke-width="2.4" fill="none"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg> Скачать сборку</a><a class="btn ghost" href="roadmap.html">Карта завода ↗</a></div>
+</div>
+<div class="status label"><span>V1.0.0 · BETA 1</span><a href="#factory">↓</a><span>Java 21 · 6–8 ГиБ</span></div>
+</section>
+<section class="wrap" id="factory">
+<div class="label">01 &nbsp; / &nbsp; Производство</div>
+<h2>От стали до звёзд</h2>
+<p>Детали Create, сталь Immersive Engineering и моторы GregTech встречаются в одном рецепте. Выбери узел, чтобы увидеть его место в цепочке.</p>
+<div class="grid">
+<a href="roadmap.html#kubejs:servo_drive"><img src="assets/servo_drive.png" alt="">Сервопривод<small>Механизация линий и турбин</small></a>
+<a href="roadmap.html#kubejs:control_unit"><img src="assets/control_unit.png" alt="">Блок управления<small>Платы PneumaticCraft и процессоры AE2</small></a>
+<a href="roadmap.html#kubejs:flight_computer"><img src="assets/flight_computer.png" alt="">Бортовой компьютер<small>Электроника для полётов</small></a>
+<a href="roadmap.html#kubejs:field_regulator"><img src="assets/field_regulator.png" alt="">Регулятор поля<small>Энергетика Draconic Evolution</small></a>
+</div>
+<p>В игре нажми <kbd>F8</kbd>, чтобы открыть книгу квестов. В <a href="roadmap.html">веб-справочнике</a> можно искать среди 12 745 предметов и изучать связи между модами.</p>
+<details><summary>Состав сборки</summary><p>Летай над горами Tectonic и биомами Terralith на кораблях Create Aeronautics. Собирай команду в FTB Teams, защищай завод через FTB Chunks и координируй работу в Simple Voice Chat.</p>
+<input id="search" type="search" placeholder="Найти мод или библиотеку" aria-label="Поиск по составу"><ul id="mods">
+<li>Ad Astra</li>
+<li>Advanced Peripherals</li>
+<li>Almost Unified</li>
+<li>AppleSkin</li>
+<li>Applied Energistics 2</li>
+<li>Archie&#x27;s Dinosaurs</li>
+<li>Architectury API</li>
+<li>Astemir Re Lib</li>
+<li>Athena</li>
+<li>AvaritiaNeo</li>
+<li>Balm</li>
+<li>Better Advancements</li>
+<li>Brandons Core</li>
+<li>CC: Tweaked</li>
+<li>Chipped</li>
+<li>Chisel Reborn</li>
+<li>Chunky</li>
+<li>Cloth Config API</li>
+<li>CodeChicken Lib</li>
+<li>Common Storage Lib</li>
+<li>Construction Wands Revived</li>
+<li>Controlling</li>
+<li>Crafting Tweaks</li>
+<li>Create</li>
+<li>Create Aeronautics</li>
+<li>Create Big Cannons</li>
+<li>Create Deco</li>
+<li>Create: Aeroworks</li>
+<li>Create: Coasters Simulated</li>
+<li>Create: Copycats+</li>
+<li>Create: Fishery Industry</li>
+<li>Create: Interiors</li>
+<li>Create: Lift n&#x27; Load</li>
+<li>Create: Radars</li>
+<li>Create: Tracks+</li>
+<li>Create: Walking Steel</li>
+<li>Create: Winery</li>
+<li>Cryonic Config</li>
+<li>Cucumber Library</li>
+<li>Cuddle Together</li>
+<li>Distant Horizons</li>
+<li>Draconic Evolution</li>
+<li>Easy Anvils</li>
+<li>Emotecraft</li>
+<li>Entangled</li>
+<li>Entity Culling</li>
+<li>Extended AE</li>
+<li>Extended Crafting</li>
+<li>Extra Vanilla Mobs (Java)</li>
+<li>Extreme Reactors</li>
+<li>Factory Blocks</li>
+<li>FerriteCore</li>
+<li>FindMe</li>
+<li>FramedBlocks</li>
+<li>FTB Chunks</li>
+<li>FTB Library</li>
+<li>FTB Quests</li>
+<li>FTB Teams</li>
+<li>GeckoLib</li>
+<li>Glodium</li>
+<li>GregTech CEu Modern</li>
+<li>GuideME</li>
+<li>Handcrafted</li>
+<li>Hourglass</li>
+<li>ImmediatelyFast</li>
+<li>Immersive Engineering</li>
+<li>Immersive Pillagers</li>
+<li>Jade 🔍</li>
+<li>Just Enough Items (JEI)</li>
+<li>Just Enough Resources (JER)</li>
+<li>KubeJS</li>
+<li>Lithostitched</li>
+<li>LowDragLib2</li>
+<li>Macabre: Call of False Prophets</li>
+<li>Macaw&#x27;s Doors</li>
+<li>Macaw&#x27;s Roofs</li>
+<li>Macaw&#x27;s Windows</li>
+<li>Measurements</li>
+<li>Mekanism</li>
+<li>Mekanism Generators</li>
+<li>MezzConfig</li>
+<li>MidnightLib</li>
+<li>Mielon&#x27;s The Sift</li>
+<li>Mine Cells (NeoForge port)</li>
+<li>ModernFix</li>
+<li>Modular Routers</li>
+<li>Moonlight Lib</li>
+<li>More Culling</li>
+<li>Mouse Tweaks</li>
+<li>Moving Elevators</li>
+<li>Nature&#x27;s Compass</li>
+<li>Offgrid</li>
+<li>owo-lib</li>
+<li>playerAnimator</li>
+<li>PneumaticCraft: Repressurized</li>
+<li>Polymorph</li>
+<li>Powah!</li>
+<li>Puzzles Lib</li>
+<li>Resourceful Config</li>
+<li>Resourceful Lib</li>
+<li>Rhino</li>
+<li>Ritchie&#x27;s Projectile Library</li>
+<li>Sable</li>
+<li>Sable Life</li>
+<li>Sable Photomancy</li>
+<li>Searchables</li>
+<li>Simple Voice Chat</li>
+<li>Smooth Sleep Lapse</li>
+<li>Sophisticated Backpacks</li>
+<li>Sophisticated Core</li>
+<li>Sophisticated Storage</li>
+<li>spark</li>
+<li>Stargate Journey</li>
+<li>Storage Drawers</li>
+<li>Super Factory Manager</li>
+<li>SuperMartijn642&#x27;s Config Lib</li>
+<li>SuperMartijn642&#x27;s Core Lib</li>
+<li>Supplementaries</li>
+<li>Tectonic</li>
+<li>Terralith</li>
+<li>TorchMaster</li>
+<li>Trash Cans</li>
+<li>TrashSlot</li>
+<li>Visual Overhaul</li>
+<li>Waystones</li>
+<li>Waystones: Sable</li>
+<li>Wireless Chargers</li>
+<li>ZeroCore</li>
+</ul><span id="empty" hidden>Совпадений нет</span></details>
+</section>
+<section id="install" class="wrap">
+<div class="label">02 &nbsp; / &nbsp; Установка · Beta 1</div>
+<h2>Запускай завод</h2>
+<p>Выбери один способ установки. Для игры нужны Java 21, 6–8 ГиБ свободной памяти под игру и около 510 МБ загрузки для модов. Используй отдельный профиль.</p>
+<div class="methods">
+<article id="setup"><h3>Установщик</h3><ol><li>Создай чистый профиль Minecraft 1.21.1 с NeoForge 21.1.268.</li><li>Открой JAR через Java 21. Укажи папку профиля, внутри которой будет папка mods.</li><li>Дождись проверки файлов и запусти профиль в лаунчере.</li></ol><a class="btn" href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/Iron-Horizon-Setup.jar">↓ Установщик · JAR</a></article>
+<article><h3>Modrinth App</h3><ol><li>Скачай файл .mrpack.</li><li>В лаунчере выбери импорт сборки из файла и укажи скачанный пакет.</li><li>Если лаунчер блокирует внешние источники модов, используй <a href="#setup">установщик</a> в чистом профиле.</li></ol><a class="btn ghost" href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/Iron-Horizon.mrpack">↓ Modrinth · MRPACK</a></article>
+<article><h3>CurseForge</h3><ol><li>Через Import открой ZIP целиком. Лаунчер установит первые 12 файлов.</li><li><strong>До первой игры</strong> открой папку профиля и запусти <a href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/Iron-Horizon-Setup.jar">Iron-Horizon-Setup.jar</a> из неё или скачай его здесь.</li><li>Выбери ту же папку для докачки оставшихся модов.</li></ol><a class="btn ghost" href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/Iron-Horizon-CurseForge.zip">↓ CurseForge · ZIP</a></article>
+</div>
+<details><summary>Свой сервер на Linux</summary><p>Распакуй <a href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/Iron-Horizon-Server-Kit.zip">серверный комплект ZIP</a>. Нужны Java 21 и Python 3.11+. В папке sborka выполни <code>python3 build.py install</code>. Прочитай <a href="https://aka.ms/MinecraftEULA">Minecraft EULA</a> и при согласии укажи <code>eula=true</code> в server/eula.txt. Запусти <code>bash start.sh</code>. Добавь игроков командой <code>whitelist add Ник</code>. Для голосового чата нужен UDP 24454.</p></details>
+<details><summary>Если JAR не открывается</summary><p>Открой терминал в папке загрузок и выполни <code>java -jar Iron-Horizon-Setup.jar</code>. Для установки выбери отдельную папку профиля с собственным именем. Установщик отклоняет папки mods, config и .minecraft.</p></details>
+<p>В бете используется экспериментальный GregTech. Импорт проверен на тестовых файлах, проверка в самих лаунчерах ещё впереди. Перед обновлением сделай копию мира.</p>
+<a href="https://github.com/deathcorporated/iron-horizon/releases/download/v1.0.0-beta.1/SHA256SUMS">Суммы SHA-256</a> &nbsp; · &nbsp; <a href="https://github.com/deathcorporated/iron-horizon/releases">Все версии ↗</a>
+</section></main>
+<footer class="wrap">Iron Horizon · Независимая сборка Minecraft. Не связана с Mojang или Microsoft. &nbsp; <a href="https://github.com/deathcorporated/iron-horizon/issues">Сообщить об ошибке ↗</a></footer>
+<script>
+const input=document.querySelector('#search'),list=document.querySelector('#mods')
+input.oninput=()=>{
+ let n=0
+ for(const el of list.children){
+  el.hidden=!el.textContent.toLowerCase().includes(input.value.trim().toLowerCase())
+  if(!el.hidden)n++
+ }
+ document.querySelector('#empty').hidden=n>0
+}
+</script></body></html>
