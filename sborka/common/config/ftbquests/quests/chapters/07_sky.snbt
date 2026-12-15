@@ -1,0 +1,431 @@
+{
+  "id": "6895C368BD661080",
+  "filename": "07_sky",
+  "order_index": 7,
+  "group": "",
+  "icon": {
+    "id": "aeronautics:propeller_bearing",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "63FEFB8630A9EE5A",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "aeronautics:wooden_propeller",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B4E91FF30B5A6A9",
+          "type": "item",
+          "item": {
+            "id": "aeronautics:wooden_propeller",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6378AA0BD846A363"
+      ]
+    },
+    {
+      "id": "6CAC67FFF915CCD0",
+      "x": 2.0,
+      "y": 0.0,
+      "icon": {
+        "id": "aeronautics:propeller_bearing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "698CE31DAB00CE53",
+          "type": "item",
+          "item": {
+            "id": "aeronautics:propeller_bearing",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "63FEFB8630A9EE5A"
+      ]
+    },
+    {
+      "id": "62CA791E9A30ABED",
+      "x": 4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "aeronautics:white_envelope",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C785EE451514CD3",
+          "type": "item",
+          "item": {
+            "id": "aeronautics:white_envelope",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "6B318917EF543F6B",
+      "x": 6.0,
+      "y": 0.0,
+      "icon": {
+        "id": "aeronautics:gyroscopic_propeller_bearing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69B27BD657A6EE91",
+          "type": "item",
+          "item": {
+            "id": "aeronautics:gyroscopic_propeller_bearing",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6CAC67FFF915CCD0"
+      ]
+    },
+    {
+      "id": "6D29C11DAE5E50FF",
+      "x": 0.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ad_astra:nasa_workbench",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67209077F83D7C2C",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:nasa_workbench",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "6BB59B4ED6171745",
+      "x": 2.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ad_astra:rocket_fin",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "660B199D4CD9FDB8",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:rocket_fin",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6D3E860CFA0C0080"
+      ]
+    },
+    {
+      "id": "6AAE7BCCF2CEF2CF",
+      "x": 4.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ad_astra:rocket_nose_cone",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6393B16A6A8414C5",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:rocket_nose_cone",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6EEC0A40D3559734"
+      ]
+    },
+    {
+      "id": "639E33ECE63C90F9",
+      "x": 6.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ad_astra:engine_frame",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "617A1F750DB6469E",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:engine_frame",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "672126B3D7BDA4DE"
+      ]
+    },
+    {
+      "id": "6F61D42519F0D160",
+      "x": 8.0,
+      "y": 2.0,
+      "icon": {
+        "id": "kubejs:flight_computer",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BEA5F5AC0B50ADF",
+          "type": "item",
+          "item": {
+            "id": "kubejs:flight_computer",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "64E95439C8060E43",
+        "6EEC0A40D3559734",
+        "6288D5C949C42686",
+        "682F36313D58C2BE"
+      ]
+    },
+    {
+      "id": "6582CF14974077D8",
+      "x": 10.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ad_astra:steel_engine",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6338963BD105A82C",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:steel_engine",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6F61D42519F0D160",
+        "639E33ECE63C90F9"
+      ]
+    },
+    {
+      "id": "68C95748C7C79327",
+      "x": 12.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ad_astra:tier_1_rocket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67516DE509DA94AE",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:tier_1_rocket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6582CF14974077D8",
+        "6AAE7BCCF2CEF2CF",
+        "6BB59B4ED6171745",
+        "6D29C11DAE5E50FF"
+      ]
+    },
+    {
+      "id": "62B9B682F6E6919C",
+      "x": 0.0,
+      "y": 4.0,
+      "icon": {
+        "id": "ad_astra:desh_engine",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "668E88636ACECE6D",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:desh_engine",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "68C95748C7C79327",
+        "6BD2A2F6DBD50F30"
+      ]
+    },
+    {
+      "id": "6A8410D0F05BBF25",
+      "x": 2.0,
+      "y": 4.0,
+      "icon": {
+        "id": "ad_astra:tier_2_rocket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65345A3F6E486CF1",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:tier_2_rocket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "62B9B682F6E6919C"
+      ]
+    },
+    {
+      "id": "65C2D7001A64230C",
+      "x": 4.0,
+      "y": 4.0,
+      "icon": {
+        "id": "ad_astra:ostrum_engine",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61486AAD0A09E2FA",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:ostrum_engine",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6A8410D0F05BBF25",
+        "63DC80B7A38FC81F"
+      ]
+    },
+    {
+      "id": "6B73474AFE0594FD",
+      "x": 6.0,
+      "y": 4.0,
+      "icon": {
+        "id": "ad_astra:tier_3_rocket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64B88630DE7A9668",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:tier_3_rocket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "65C2D7001A64230C"
+      ]
+    },
+    {
+      "id": "6044DC860F075DFA",
+      "x": 8.0,
+      "y": 4.0,
+      "icon": {
+        "id": "ad_astra:calorite_engine",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A2A1691A4674E56",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:calorite_engine",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6B73474AFE0594FD",
+        "68348D5E12E12234"
+      ]
+    },
+    {
+      "id": "61C231AE8FF2F864",
+      "x": 10.0,
+      "y": 4.0,
+      "icon": {
+        "id": "ad_astra:tier_4_rocket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D899901EAFEC018",
+          "type": "item",
+          "item": {
+            "id": "ad_astra:tier_4_rocket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6044DC860F075DFA"
+      ]
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

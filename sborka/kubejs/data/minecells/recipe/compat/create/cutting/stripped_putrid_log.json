@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "minecells:stripped_putrid_log"
+    }
+  ],
+  "results": [
+    {
+      "count": 6,
+      "id": "minecells:putrid_planks"
+    }
+  ],
+  "processing_time": 50
+}

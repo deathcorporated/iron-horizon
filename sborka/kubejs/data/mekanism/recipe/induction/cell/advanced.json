@@ -1,0 +1,27 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "mekanism:advanced_energy_cube"
+    },
+    "E": {
+      "item": "mekanism:energy_tablet"
+    },
+    "P": {
+      "item": "mekanism:basic_induction_cell"
+    },
+    "Z": {
+      "item": "kubejs:control_unit"
+    }
+  },
+  "pattern": [
+    "ZPE",
+    "P#P",
+    "EPE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:advanced_induction_cell"
+  }
+}

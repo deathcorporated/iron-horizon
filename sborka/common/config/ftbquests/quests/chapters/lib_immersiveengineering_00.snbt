@@ -1,0 +1,325 @@
+{
+  "id": "614F4464A44D06F3",
+  "filename": "lib_immersiveengineering_00",
+  "order_index": 21,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "immersiveengineering:acetaldehyde_bucket",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "652332A850C45D0E",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "immersiveengineering:acetaldehyde_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6EAD0EF09A0E9BB2",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E9F9B840535F655",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "immersiveengineering:bannerpattern_windmill",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6223FEEED65F3F5E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6DB495D7C003BCD6",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "immersiveengineering:chute_colored_black",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BF8A8547768AC13",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "631F1299A92080BF",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "immersiveengineering:component_steel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "640F9A8DFD62F6B3",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C50F4539DD63A98",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "immersiveengineering:current_transformer",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6978FA6FE82E23BA",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6BA0558BC75C4C2B",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "immersiveengineering:ethanol_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "616752678F06595B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C07B5F82E296149",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "immersiveengineering:hempcrete",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C61965A680E8D96",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "64D9B9C67636C1B0",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "immersiveengineering:minecart_woodenbarrel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64BF891023F98603",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "645B379027D24AAF",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "immersiveengineering:plate_hop_graphite",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "640D6EA4FE41FF58",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B3DB9EA8CD2FA23",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "immersiveengineering:sample_drill",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "602713FDC0411A48",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6110AA9797BA93E3",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "immersiveengineering:shader_lesbianpride",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6071D1831AA49FF3",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "62C303530C0CBEA4",
+      "x": 6.6,
+      "y": 1.65,
+      "icon": {
+        "id": "immersiveengineering:sheetmetal_colored_gray",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61ED02F12C7D55C9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6789FA0F1330141B",
+      "x": 8.25,
+      "y": 1.65,
+      "icon": {
+        "id": "immersiveengineering:slab_cokebrick",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69526E4A335A6EE2",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65611EBC784905A5",
+      "x": 9.899999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "immersiveengineering:slab_sheetmetal_uranium",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66EF78C980480DEA",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6126E8CDBFF3CB33",
+      "x": 0.0,
+      "y": 3.3,
+      "icon": {
+        "id": "immersiveengineering:stairs_steel_scaffolding_wooden_top",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "606F2FF4D60E23E9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "60AFF31321861F32",
+      "x": 1.65,
+      "y": 3.3,
+      "icon": {
+        "id": "immersiveengineering:tesla_coil",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "682BE9361BD06D6F",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D60988F7833BB4E",
+      "x": 3.3,
+      "y": 3.3,
+      "icon": {
+        "id": "immersiveengineering:treated_trapdoor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6DB636B318B0AD8C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "688169C60C92E4F2",
+      "x": 4.949999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "immersiveengineering:warning_sign_fire",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "604D4E1EBFC09AA3",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

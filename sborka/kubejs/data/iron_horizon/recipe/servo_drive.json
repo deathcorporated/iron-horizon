@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "PMP",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "M": {
+      "item": "gtceu:lv_electric_motor"
+    }
+  },
+  "result": {
+    "id": "kubejs:servo_drive",
+    "count": 4
+  }
+}

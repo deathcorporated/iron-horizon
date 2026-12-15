@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "P": {
+      "item": "mekanismgenerators:solar_generator"
+    },
+    "Z": {
+      "item": "kubejs:control_unit"
+    }
+  },
+  "pattern": [
+    "PAP",
+    "PAP",
+    "ZII"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismgenerators:advanced_solar_generator"
+  }
+}

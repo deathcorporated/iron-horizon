@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "mekanism:basic_energy_cube"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "L": {
+      "tag": "c:dusts/lithium"
+    },
+    "Z": {
+      "item": "pneumaticcraft:printed_circuit_board"
+    }
+  },
+  "pattern": [
+    "ZCL",
+    "C#C",
+    "LCL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:basic_induction_provider"
+  }
+}

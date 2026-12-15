@@ -1,0 +1,70 @@
+{
+  "id": "67204253FB649BD3",
+  "filename": "lib_simulated_00",
+  "order_index": 35,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "simulated:altitude_sensor",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "63006A5D615A83E7",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "simulated:altitude_sensor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69E3AE13F15142E0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "661B68F3770BCD0D",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "simulated:laser_sensor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66FEC0681D48B0F5",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E12D285CBA12809",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "simulated:rope_winch",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E31EDA041107390",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

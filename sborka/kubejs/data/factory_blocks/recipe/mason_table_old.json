@@ -1,0 +1,11 @@
+{
+  "type": "chipped:mason_table",
+  "tags": [
+    "factory_blocks:factory"
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

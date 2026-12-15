@@ -1,0 +1,36 @@
+{
+  "id": "6B2F74978A4C93B8",
+  "filename": "lib_entangled_00",
+  "order_index": 40,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "entangled:block",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "63922E9C65126455",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "entangled:block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A2CCE996D4175D7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

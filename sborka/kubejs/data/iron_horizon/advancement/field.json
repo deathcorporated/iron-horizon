@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "kubejs:field_regulator"
+    },
+    "title": "Стабильное поле",
+    "description": "Соберите регулятор поля.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "kubejs:field_regulator"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "iron_horizon:control"
+}

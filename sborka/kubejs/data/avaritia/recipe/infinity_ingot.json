@@ -1,0 +1,34 @@
+{
+  "type": "avaritia:extreme_shaped",
+  "result": {
+    "id": "avaritia:infinity_ingot"
+  },
+  "pattern": [
+    "NNNNNNNNN",
+    "NCXXCXXCN",
+    "NXCCXCCXN",
+    "NCXXCXXCN",
+    "NNNNNNNNN",
+    "    D    ",
+    "    P    ",
+    "         ",
+    "         "
+  ],
+  "key": {
+    "N": {
+      "item": "avaritia:neutronium_ingot"
+    },
+    "C": {
+      "item": "avaritia:crystal_matrix_ingot"
+    },
+    "X": {
+      "item": "avaritia:infinity_catalyst"
+    },
+    "D": {
+      "item": "draconicevolution:chaotic_core"
+    },
+    "P": {
+      "item": "gtceu:wetware_processor_mainframe"
+    }
+  }
+}

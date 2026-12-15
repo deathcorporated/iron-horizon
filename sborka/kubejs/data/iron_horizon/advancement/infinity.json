@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "avaritia:infinity_ingot"
+    },
+    "title": "За горизонтом",
+    "description": "Создайте слиток бесконечности.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "avaritia:infinity_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "iron_horizon:chaos"
+}

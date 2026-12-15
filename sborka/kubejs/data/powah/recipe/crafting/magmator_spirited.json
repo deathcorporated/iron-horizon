@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "powah:capacitor_spirited"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "f": {
+      "item": "powah:magmator_niotic"
+    },
+    "g": {
+      "item": "powah:crystal_spirited"
+    },
+    "Z": {
+      "item": "gtceu:nano_processor"
+    }
+  },
+  "pattern": [
+    "Zgg",
+    "cdc",
+    "gfg"
+  ],
+  "result": {
+    "count": 1,
+    "id": "powah:magmator_spirited"
+  }
+}

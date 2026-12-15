@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "l": {
+      "item": "powah:capacitor_niotic"
+    },
+    "r": {
+      "item": "powah:reactor_blazing"
+    },
+    "u": {
+      "item": "powah:uraninite"
+    },
+    "Z": {
+      "item": "kubejs:control_unit"
+    }
+  },
+  "pattern": [
+    "rZr",
+    "lul",
+    "rlr"
+  ],
+  "result": {
+    "count": 4,
+    "id": "powah:reactor_niotic"
+  }
+}

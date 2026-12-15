@@ -1,0 +1,53 @@
+{
+  "id": "63C35BE3A9B32886",
+  "filename": "lib_avaritia_00",
+  "order_index": 31,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "avaritia:amethyst_singularity",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6632F6AB4C77E8E9",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "avaritia:amethyst_singularity",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69D55C3FABF1A16E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D10E3E4402BB9D9",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "avaritia:neutron_pile",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "604F1F91F2C88488",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

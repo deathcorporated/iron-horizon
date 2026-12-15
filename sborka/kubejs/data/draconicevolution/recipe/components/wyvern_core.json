@@ -1,0 +1,31 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "A": {
+      "tag": "c:ingots/draconium"
+    },
+    "B": {
+      "item": "draconicevolution:draconium_core"
+    },
+    "C": {
+      "tag": "c:nether_stars"
+    },
+    "Q": {
+      "item": "gtceu:quantum_processor"
+    },
+    "T": {
+      "item": "gtceu:tungsten_steel_plate"
+    }
+  },
+  "pattern": [
+    "TQAQT",
+    " B B ",
+    "A C A",
+    " B B ",
+    "TQAQT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:wyvern_core"
+  }
+}

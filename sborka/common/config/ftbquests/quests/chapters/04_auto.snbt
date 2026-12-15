@@ -1,0 +1,414 @@
+{
+  "id": "6A0362201C6D425E",
+  "filename": "04_auto",
+  "order_index": 4,
+  "group": "",
+  "icon": {
+    "id": "ae2:controller",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6DFDC03699F4B155",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:item_storage_cell_1k",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65EA70968F8EE740",
+          "type": "item",
+          "item": {
+            "id": "ae2:item_storage_cell_1k",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "602F535D0B184F43"
+      ]
+    },
+    {
+      "id": "69FE15AA40638D4D",
+      "x": 2.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:drive",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BFC59C0B6B9A93D",
+          "type": "item",
+          "item": {
+            "id": "ae2:drive",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6DFDC03699F4B155"
+      ]
+    },
+    {
+      "id": "6001EF64BE9E01AA",
+      "x": 4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:terminal",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65FC87267FBC167F",
+          "type": "item",
+          "item": {
+            "id": "ae2:terminal",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "69FE15AA40638D4D"
+      ]
+    },
+    {
+      "id": "677E2F8713053905",
+      "x": 6.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:controller",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "685532D53FF4DF78",
+          "type": "item",
+          "item": {
+            "id": "ae2:controller",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6684D989CC3C79CE",
+        "6001EF64BE9E01AA"
+      ]
+    },
+    {
+      "id": "69304922E1D7CAC9",
+      "x": 8.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:crafting_unit",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "689669674E2BE26F",
+          "type": "item",
+          "item": {
+            "id": "ae2:crafting_unit",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "61F9E0564BBB5DAE",
+        "677E2F8713053905"
+      ]
+    },
+    {
+      "id": "62DB78CCE54996AD",
+      "x": 10.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:molecular_assembler",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "663DCDC641744CA7",
+          "type": "item",
+          "item": {
+            "id": "ae2:molecular_assembler",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6BE120C945D93EF3"
+      ]
+    },
+    {
+      "id": "68E9A858D541EE28",
+      "x": 12.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:pattern_provider",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66106CEDE7D6650A",
+          "type": "item",
+          "item": {
+            "id": "ae2:pattern_provider",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "69304922E1D7CAC9",
+        "62DB78CCE54996AD"
+      ]
+    },
+    {
+      "id": "64A48E6586AAA9F3",
+      "x": 0.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ae2:cell_component_4k",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F53FE58346D55FA",
+          "type": "item",
+          "item": {
+            "id": "ae2:cell_component_4k",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6F1D16A722C3B88E",
+        "602F535D0B184F43"
+      ]
+    },
+    {
+      "id": "6C365EFB3C3B80C3",
+      "x": 2.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ae2:cell_component_16k",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62A90EF7811F09CA",
+          "type": "item",
+          "item": {
+            "id": "ae2:cell_component_16k",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "64A48E6586AAA9F3",
+        "6684D989CC3C79CE"
+      ]
+    },
+    {
+      "id": "6D9EDCEA3934D328",
+      "x": 4.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ae2:cell_component_64k",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CE4B1C5C05EFF51",
+          "type": "item",
+          "item": {
+            "id": "ae2:cell_component_64k",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6C365EFB3C3B80C3",
+        "6EEC0A40D3559734"
+      ]
+    },
+    {
+      "id": "665F36574046AAB8",
+      "x": 6.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ae2:cell_component_256k",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6EF41673E87374BC",
+          "type": "item",
+          "item": {
+            "id": "ae2:cell_component_256k",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6D9EDCEA3934D328",
+        "64E95439C8060E43"
+      ]
+    },
+    {
+      "id": "66F02CFAA2844F1B",
+      "x": 8.0,
+      "y": 2.0,
+      "icon": {
+        "id": "extendedae:assembler_matrix_frame",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CF0F5BC85A596CC",
+          "type": "item",
+          "item": {
+            "id": "extendedae:assembler_matrix_frame",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "68E9A858D541EE28",
+        "62DF5FE49706EEBC"
+      ]
+    },
+    {
+      "id": "648A83FE536395E3",
+      "x": 10.0,
+      "y": 2.0,
+      "icon": {
+        "id": "extendedae:wireless_connect",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E805309E5550562",
+          "type": "item",
+          "item": {
+            "id": "extendedae:wireless_connect",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "61031CCCC6711ED9",
+        "677E2F8713053905"
+      ]
+    },
+    {
+      "id": "65FBA1796DE21F3F",
+      "x": 12.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ae2:quantum_link",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "633E898CC1C88FC7",
+          "type": "item",
+          "item": {
+            "id": "ae2:quantum_link",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "68DE65F020E37844",
+        "677E2F8713053905"
+      ]
+    },
+    {
+      "id": "6F2343AA0BBF40D4",
+      "x": 0.0,
+      "y": 4.0,
+      "icon": {
+        "id": "sfm:manager",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E9CF5360739B5FD",
+          "type": "item",
+          "item": {
+            "id": "sfm:manager",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6F1D16A722C3B88E"
+      ]
+    },
+    {
+      "id": "6E3E2EC0CEE8B9FF",
+      "x": 2.0,
+      "y": 4.0,
+      "icon": {
+        "id": "advancedperipherals:me_bridge",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6057F77F91D77363",
+          "type": "item",
+          "item": {
+            "id": "advancedperipherals:me_bridge",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "682F36313D58C2BE",
+        "677E2F8713053905"
+      ]
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

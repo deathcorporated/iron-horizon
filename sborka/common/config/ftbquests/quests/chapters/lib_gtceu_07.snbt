@@ -1,0 +1,291 @@
+{
+  "id": "67EC452B679D30D9",
+  "filename": "lib_gtceu_07",
+  "order_index": 17,
+  "group": "6E2A77952BB24E54",
+  "icon": {
+    "id": "gtceu:aluminium_axe",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6112CBB49AABF652",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:aluminium_axe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "615F5BA54BD5ACDB",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "646A7B7CBF7BC0D9",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:blue_steel_screwdriver",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "636AC2249EE283B9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C6664B1629F48C0",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:cobalt_brass_buzzsaw_blade",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B1E91F35EEFE7E1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E6B0D034410F4B1",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:damascus_steel_screwdriver",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6DDA72E5505B2DAE",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "628084A16AB11C18",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:duranium_chainsaw_head",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6038E6370F03E165",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A50D181EE6D2B5E",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:hsse_knife",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6487A084ED2BB3B3",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "66AF687A756A4356",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:invar_wrench",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D4FDDC2454AB74A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "618CD4ACB52F2998",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:naquadah_alloy_knife",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C9D5C5F4C8C0A9A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F8435FC66BD4DA6",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:neutronium_drill_head",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E411585CADFE088",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6FCD2B48DCCE1077",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:red_steel_saw",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67FE3CBD57136647",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "61DFFDEF409DC89E",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:silicone_rubber_mallet",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63D6BC0DA2D7624E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "654FE32FB3B3D6FD",
+      "x": 6.6,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:steel_mortar",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "696C395982F5C739",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "66D4E2F9833395DA",
+      "x": 8.25,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:styrene_butadiene_rubber_mallet",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6ED71D399E43FB4D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B89FE5801B9F7C0",
+      "x": 9.899999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:tungsten_carbide_pickaxe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66540B8169AD9EE7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E58CE9CBB4B9FA0",
+      "x": 0.0,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:ultimet_butchery_knife",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6994D02A71989BD6",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E52838B15A4339B",
+      "x": 1.65,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:vanadium_steel_screwdriver_tip",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6205B7D74440A4C0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

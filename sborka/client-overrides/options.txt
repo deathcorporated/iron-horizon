@@ -1,0 +1,8 @@
+version:3955
+lang:ru_ru
+renderDistance:10
+simulationDistance:6
+maxFps:100
+enableVsync:true
+darkMojangStudiosBackground:true
+key_key.ftbquests.quests:key.keyboard.f8

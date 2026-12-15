@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:tag_empty",
+      "tag": "c:ingots/steel"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "I": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "Z": {
+      "item": "gtceu:ev_electric_motor"
+    }
+  },
+  "pattern": [
+    "IZI",
+    "B B",
+    "IRI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bigreactors:reinforced_turbinerotorbearing"
+  }
+}

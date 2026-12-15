@@ -1,0 +1,421 @@
+{
+  "id": "6FA81C1029A8B855",
+  "filename": "03_electronics",
+  "order_index": 3,
+  "group": "",
+  "icon": {
+    "id": "kubejs:control_unit",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "68FC3DD877FDDBA5",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:air_compressor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B0BA3FA4333D81A",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:air_compressor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "6CE16AD546A68DBE",
+      "x": 2.0,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:pressure_chamber_wall",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E51AD8DA8C6BFCB",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:pressure_chamber_wall",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "68FC3DD877FDDBA5"
+      ]
+    },
+    {
+      "id": "62FEAC42C67EF2D5",
+      "x": 4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:empty_pcb",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "651316D3D88FADAF",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:empty_pcb",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6CE16AD546A68DBE"
+      ]
+    },
+    {
+      "id": "6DEB0097A55EE98F",
+      "x": 6.0,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:uv_light_box",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "654F5B296D661D83",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:uv_light_box",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "62FEAC42C67EF2D5"
+      ]
+    },
+    {
+      "id": "63D8658CF0B35BD5",
+      "x": 8.0,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:unassembled_pcb",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "668C9B6A10142E7E",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:unassembled_pcb",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6DEB0097A55EE98F"
+      ]
+    },
+    {
+      "id": "6684D989CC3C79CE",
+      "x": 10.0,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:printed_circuit_board",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B727DEC655FB05D",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:printed_circuit_board",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "63D8658CF0B35BD5"
+      ]
+    },
+    {
+      "id": "6B80D492FA33BB1D",
+      "x": 0.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ae2:charger",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "699EB55BFFE14B14",
+          "type": "item",
+          "item": {
+            "id": "ae2:charger",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "6AED7B53481914B4",
+      "x": 2.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ae2:fluix_crystal",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65C623B15DDB1170",
+          "type": "item",
+          "item": {
+            "id": "ae2:fluix_crystal",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6B80D492FA33BB1D"
+      ]
+    },
+    {
+      "id": "6B4C3026FB305EAA",
+      "x": 4.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ae2:inscriber",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66D6FFA79CF7A571",
+          "type": "item",
+          "item": {
+            "id": "ae2:inscriber",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6AED7B53481914B4"
+      ]
+    },
+    {
+      "id": "602F535D0B184F43",
+      "x": 6.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ae2:logic_processor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "60DD13B2DCA4D960",
+          "type": "item",
+          "item": {
+            "id": "ae2:logic_processor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6B4C3026FB305EAA"
+      ]
+    },
+    {
+      "id": "682F36313D58C2BE",
+      "x": 8.0,
+      "y": 2.0,
+      "icon": {
+        "id": "ae2:engineering_processor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6490EF9FFF3CC0B3",
+          "type": "item",
+          "item": {
+            "id": "ae2:engineering_processor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6B4C3026FB305EAA"
+      ]
+    },
+    {
+      "id": "6EEC0A40D3559734",
+      "x": 10.0,
+      "y": 2.0,
+      "icon": {
+        "id": "kubejs:control_unit",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "655E43AAF0EA73B1",
+          "type": "item",
+          "item": {
+            "id": "kubejs:control_unit",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "672126B3D7BDA4DE",
+        "61F9E0564BBB5DAE",
+        "602F535D0B184F43",
+        "6684D989CC3C79CE"
+      ]
+    },
+    {
+      "id": "6D3DE73424559A0E",
+      "x": 0.0,
+      "y": 4.0,
+      "icon": {
+        "id": "mekanism:metallurgic_infuser",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B73F0F99942FA7C",
+          "type": "item",
+          "item": {
+            "id": "mekanism:metallurgic_infuser",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "6BF7D3552A86C4E2",
+      "x": 2.0,
+      "y": 4.0,
+      "icon": {
+        "id": "mekanism:alloy_infused",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "667DBDD130F01662",
+          "type": "item",
+          "item": {
+            "id": "mekanism:alloy_infused",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6D3DE73424559A0E"
+      ]
+    },
+    {
+      "id": "69571D7A4B62A3AD",
+      "x": 4.0,
+      "y": 4.0,
+      "icon": {
+        "id": "mekanism:alloy_reinforced",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67DD10F697864B23",
+          "type": "item",
+          "item": {
+            "id": "mekanism:alloy_reinforced",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6BF7D3552A86C4E2"
+      ]
+    },
+    {
+      "id": "6288D5C949C42686",
+      "x": 6.0,
+      "y": 4.0,
+      "icon": {
+        "id": "mekanism:elite_control_circuit",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6053BF4DF16B3452",
+          "type": "item",
+          "item": {
+            "id": "mekanism:elite_control_circuit",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "69571D7A4B62A3AD"
+      ]
+    },
+    {
+      "id": "68E048D71A624348",
+      "x": 8.0,
+      "y": 4.0,
+      "icon": {
+        "id": "mekanism:alloy_atomic",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68E16B2B982385B7",
+          "type": "item",
+          "item": {
+            "id": "mekanism:alloy_atomic",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "69571D7A4B62A3AD"
+      ]
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

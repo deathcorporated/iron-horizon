@@ -1,0 +1,104 @@
+{
+  "id": "65E29402EDD7F150",
+  "filename": "lib_storagedrawers_00",
+  "order_index": 42,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "storagedrawers:acacia_full_drawers_1",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "69255F3415FB2F55",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "storagedrawers:acacia_full_drawers_1",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B4A01EEA45807CC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F3163B98B1351E9",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "storagedrawers:copper_storage_upgrade",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64807D1049D4C4D1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6CD43A6C38BBFF56",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "storagedrawers:framed_trim",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69F8642C76B37A38",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "640F9FCA1D5DBB5D",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "storagedrawers:mangrove_full_drawers_4",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "687B2CB88F672C3E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C055B6AB4A8CC34",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "storagedrawers:spruce_full_drawers_4",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61C2AB40D2A0CE63",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

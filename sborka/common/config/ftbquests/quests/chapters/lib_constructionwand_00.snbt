@@ -1,0 +1,36 @@
+{
+  "id": "631FD80404A4162F",
+  "filename": "lib_constructionwand_00",
+  "order_index": 43,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "constructionwand:core_angel",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6A4B34C2919DCE0D",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "constructionwand:core_angel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CB819D16FCE227B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

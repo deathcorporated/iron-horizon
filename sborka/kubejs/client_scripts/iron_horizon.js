@@ -1,0 +1,12 @@
+ItemEvents.modifyTooltips(event => {
+    event.add('mekanism:digital_miner', [Text.of('Для автоматической добычи подготовьте манипулятор и датчик EV.').color(0xE9AC68)])
+    event.add('ae2:crafting_unit', [Text.of('Датчик MV нужен для управления заданиями автокрафта.').color(0xE9AC68)])
+    event.add('ae2:molecular_assembler', [Text.of('Манипулятор MV перемещает компоненты по шаблону.').color(0xE9AC68)])
+    event.add('kubejs:servo_drive', [Text.of('Собирается партиями по четыре. Нужен для заводских линий и турбин.').color(0xE9AC68)])
+    event.add('kubejs:control_unit', [Text.of('Связывает платы PneumaticCraft и процессоры AE2 с датчиками MV.').color(0xE9AC68)])
+    event.add('kubejs:flight_computer', [Text.of('Подготовьте два нанопроцессора для первой пары бортовых компьютеров.').color(0xE9AC68)])
+    event.add('kubejs:field_regulator', [Text.of('Стабилизирует накопители и генераторы высокой мощности.').color(0xE9AC68)])
+    event.add('draconicevolution:basic_crafting_injector', [Text.of('На столе 5×5 собираются сразу два инжектора.').color(0xE9AC68)])
+    event.add('avaritia:extreme_crafting_table', [Text.of('Для сборки нужен стол 9×9 из Extended Crafting.').color(0xE9AC68)])
+    event.add('mekanism:quantum_entangloporter', [Text.of('Для передачи ресурсов на расстоянии нужен генератор поля IV.').color(0xE9AC68)])
+})

@@ -1,0 +1,53 @@
+{
+  "id": "6F25646696D9AD5D",
+  "filename": "lib_extendedcrafting_00",
+  "order_index": 29,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "extendedcrafting:advanced_auto_table",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "63629F9FE0A53D1A",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "extendedcrafting:advanced_auto_table",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "650DF199C1225694",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6DF4700406D31253",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "extendedcrafting:enhanced_ender_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "60C7B31B50FC8BEC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

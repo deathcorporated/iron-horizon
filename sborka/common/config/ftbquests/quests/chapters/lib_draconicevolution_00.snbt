@@ -1,0 +1,104 @@
+{
+  "id": "632ECE31CD78E3EC",
+  "filename": "lib_draconicevolution_00",
+  "order_index": 30,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "draconicevolution:advanced_dislocator",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6745C0DA8F8D8982",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "draconicevolution:advanced_dislocator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E6F4F3B7A54E832",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "680D5E87A678E29F",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "draconicevolution:draconic_axe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62810024F4F5D6B3",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "64AF936D75D707E2",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "draconicevolution:item_chaotic_energy_link",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D06BFC2CCE13993",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "621C5FEA8C66A116",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "draconicevolution:item_draconium_aoe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "676A36234EC8B304",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68A1B0E97368971D",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "draconicevolution:module_core",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "615C1273BF7C0A11",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

@@ -1,0 +1,410 @@
+{
+  "id": "64F6E009C1F9CBDA",
+  "filename": "lib_gtceu_04",
+  "order_index": 14,
+  "group": "6E2A77952BB24E54",
+  "icon": {
+    "id": "gtceu:aluminium_bolt",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6EE33924C409363E",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:aluminium_bolt",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "673CD7112A553D25",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6AE09EB28403A56B",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:black_steel_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61F232C539C41852",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "668EBBFEF07ED7F1",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:chromium_screw",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "688521C9D40B9BB4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "613290E50A2EAEF8",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:dense_obsidian_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65140E8DF70DF075",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C2F50F7851FC7BF",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:double_gold_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C4619A5100B2699",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E5A02D892A2A88D",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:double_potin_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6EACF3BDE101E189",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68EB2A62184C9CF2",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:double_zeron_100_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64568D380D798EA6",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65472EB3E1380CE8",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:glass_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64D42D1231AED85B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6167C195DFF892CF",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:hssg_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "670784BCFA812ACF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6542590AE9BF5EE0",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:iron_ring",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64FE0A24A1A04FFA",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C13F84EC141ABA9",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:long_diamond_rod",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B539B80598662DA",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "63558247C3A01AB3",
+      "x": 6.6,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:long_sterling_silver_rod",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65884CBAC83B6456",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "66B92068F8635CE2",
+      "x": 8.25,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:molybdenum_disilicide_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E17B0D53CA9C998",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "60D83D39A42D4D63",
+      "x": 9.899999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:nether_star_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6607F9365AF43787",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68A145B3034A1B50",
+      "x": 0.0,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:osmiridium_screw",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D5BF925BC31B87C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "66A516BAD6DF013D",
+      "x": 1.65,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:polyvinyl_chloride_rod",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66DE863861ABF475",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69C87EA07C1CFB2E",
+      "x": 3.3,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:rose_gold_gear",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66EE9A73CD3EB503",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D07530C7F439E2C",
+      "x": 4.949999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:silicone_rubber_rod",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69E5B301685851D0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6732AB1550F5BDA1",
+      "x": 6.6,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:sodalite_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E1EB9A38E661504",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68F8A7B8524A308D",
+      "x": 8.25,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:tantalum_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B2CD9AB558C1D66",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D27F53BF69D86DA",
+      "x": 9.899999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:trinium_screw",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "643426476D921916",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68E6FE95112590A6",
+      "x": 0.0,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:turbine_rotor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6FA7162ECEBC5845",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A76AAD6FB95816A",
+      "x": 1.65,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:wrought_iron_rod",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66B0654DC071A832",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

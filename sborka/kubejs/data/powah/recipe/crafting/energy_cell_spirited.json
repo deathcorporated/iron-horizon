@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "powah:crystal_spirited"
+    },
+    "c": {
+      "item": "powah:energy_cell_niotic"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "n": {
+      "item": "powah:capacitor_spirited"
+    },
+    "Z": {
+      "item": "gtceu:nano_processor"
+    }
+  },
+  "pattern": [
+    "Znb",
+    "cdc",
+    "bnb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "powah:energy_cell_spirited"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/lead"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "T": {
+      "item": "mekanism:basic_chemical_tank"
+    },
+    "Z": {
+      "item": "gtceu:hv_sensor"
+    }
+  },
+  "pattern": [
+    "ZSI",
+    "ITI",
+    "ISI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismgenerators:fission_fuel_assembly"
+  }
+}

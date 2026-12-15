@@ -1,0 +1,500 @@
+{
+  "id": "617A34CD9D0CF8EB",
+  "filename": "02_gt",
+  "order_index": 2,
+  "group": "",
+  "icon": {
+    "id": "gtceu:electric_blast_furnace",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "64881FE1374E12B9",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:lv_machine_hull",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BFCAD9F2A7C97F0",
+          "type": "item",
+          "item": {
+            "id": "gtceu:lv_machine_hull",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6BCCB511C6CBF559",
+        "6618D815A0214B13"
+      ]
+    },
+    {
+      "id": "6F43C944E0C5DF0E",
+      "x": 2.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:lv_steam_turbine",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C39253BE50C1B08",
+          "type": "item",
+          "item": {
+            "id": "gtceu:lv_steam_turbine",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "64881FE1374E12B9",
+        "693F453A790AD0A4"
+      ]
+    },
+    {
+      "id": "6B31A1E8E15377F1",
+      "x": 4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:lv_wiremill",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6EC0FBC16E58DFD2",
+          "type": "item",
+          "item": {
+            "id": "gtceu:lv_wiremill",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6F43C944E0C5DF0E"
+      ]
+    },
+    {
+      "id": "6A28CA6238A9B024",
+      "x": 6.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:lv_bender",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6840DB9C0E33F9EF",
+          "type": "item",
+          "item": {
+            "id": "gtceu:lv_bender",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6F43C944E0C5DF0E"
+      ]
+    },
+    {
+      "id": "620BCFF02EF8ECA8",
+      "x": 8.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:lv_assembler",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A5B0F96C194BF62",
+          "type": "item",
+          "item": {
+            "id": "gtceu:lv_assembler",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6B31A1E8E15377F1",
+        "6A28CA6238A9B024"
+      ]
+    },
+    {
+      "id": "68B17371E07F4D5B",
+      "x": 10.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:cupronickel_coil_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C7883AB3D8CF737",
+          "type": "item",
+          "item": {
+            "id": "gtceu:cupronickel_coil_block",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "620BCFF02EF8ECA8"
+      ]
+    },
+    {
+      "id": "665B1E9F8C3D4C97",
+      "x": 12.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:electric_blast_furnace",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "660F9D7BC4FB1CFB",
+          "type": "item",
+          "item": {
+            "id": "gtceu:electric_blast_furnace",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "68B17371E07F4D5B"
+      ]
+    },
+    {
+      "id": "655D2034DBF12048",
+      "x": 14.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:aluminium_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F652684551C682A",
+          "type": "item",
+          "item": {
+            "id": "gtceu:aluminium_ingot",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "665B1E9F8C3D4C97"
+      ]
+    },
+    {
+      "id": "619576E2EDDA2037",
+      "x": 0.0,
+      "y": 2.0,
+      "icon": {
+        "id": "gtceu:basic_electronic_circuit",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6039D40AD643C49F",
+          "type": "item",
+          "item": {
+            "id": "gtceu:basic_electronic_circuit",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "6D9C2455BE149F36",
+      "x": 2.0,
+      "y": 2.0,
+      "icon": {
+        "id": "gtceu:good_electronic_circuit",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "636A37BB26EEF5F5",
+          "type": "item",
+          "item": {
+            "id": "gtceu:good_electronic_circuit",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "619576E2EDDA2037"
+      ]
+    },
+    {
+      "id": "60AD078F4DE1F875",
+      "x": 4.0,
+      "y": 2.0,
+      "icon": {
+        "id": "gtceu:mv_machine_hull",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6031D6CC4F3065F2",
+          "type": "item",
+          "item": {
+            "id": "gtceu:mv_machine_hull",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "655D2034DBF12048",
+        "6D9C2455BE149F36"
+      ]
+    },
+    {
+      "id": "6C10637AC4DDA870",
+      "x": 6.0,
+      "y": 2.0,
+      "icon": {
+        "id": "gtceu:mv_electric_motor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65A39AF06697A369",
+          "type": "item",
+          "item": {
+            "id": "gtceu:mv_electric_motor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "60AD078F4DE1F875"
+      ]
+    },
+    {
+      "id": "6BE120C945D93EF3",
+      "x": 8.0,
+      "y": 2.0,
+      "icon": {
+        "id": "gtceu:mv_robot_arm",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63F4E0EB51E80837",
+          "type": "item",
+          "item": {
+            "id": "gtceu:mv_robot_arm",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6C10637AC4DDA870"
+      ]
+    },
+    {
+      "id": "61F9E0564BBB5DAE",
+      "x": 10.0,
+      "y": 2.0,
+      "icon": {
+        "id": "gtceu:mv_sensor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A5693347E4A9524",
+          "type": "item",
+          "item": {
+            "id": "gtceu:mv_sensor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "60AD078F4DE1F875"
+      ]
+    },
+    {
+      "id": "6987136DF80BD56C",
+      "x": 12.0,
+      "y": 2.0,
+      "icon": {
+        "id": "gtceu:mv_circuit_assembler",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6ECCCC9AF68C5EEA",
+          "type": "item",
+          "item": {
+            "id": "gtceu:mv_circuit_assembler",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "60AD078F4DE1F875"
+      ]
+    },
+    {
+      "id": "69C5D3981B60DA6C",
+      "x": 0.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:stainless_steel_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6841378D21F8CE3C",
+          "type": "item",
+          "item": {
+            "id": "gtceu:stainless_steel_ingot",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "60AD078F4DE1F875"
+      ]
+    },
+    {
+      "id": "61ED22E9FF84B0CB",
+      "x": 2.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:hv_machine_hull",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "633238FBAC4A330D",
+          "type": "item",
+          "item": {
+            "id": "gtceu:hv_machine_hull",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "69C5D3981B60DA6C"
+      ]
+    },
+    {
+      "id": "62DF5FE49706EEBC",
+      "x": 4.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:hv_electric_motor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E8259C46927E581",
+          "type": "item",
+          "item": {
+            "id": "gtceu:hv_electric_motor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "61ED22E9FF84B0CB"
+      ]
+    },
+    {
+      "id": "6D2DE7F177321207",
+      "x": 6.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:hv_robot_arm",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68FF71A42EA7489E",
+          "type": "item",
+          "item": {
+            "id": "gtceu:hv_robot_arm",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "62DF5FE49706EEBC"
+      ]
+    },
+    {
+      "id": "64DCA2FB9107A9D3",
+      "x": 8.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:hv_sensor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "60A8DA4D08F9DB22",
+          "type": "item",
+          "item": {
+            "id": "gtceu:hv_sensor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "61ED22E9FF84B0CB"
+      ]
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

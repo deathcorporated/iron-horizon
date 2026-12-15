@@ -1,0 +1,472 @@
+{
+  "id": "64EEB846FFC865F7",
+  "filename": "08_end",
+  "order_index": 8,
+  "group": "",
+  "icon": {
+    "id": "avaritia:infinity_ingot",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6C14B0A99693C912",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "extendedcrafting:basic_table",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61DD077CC330D9BA",
+          "type": "item",
+          "item": {
+            "id": "extendedcrafting:basic_table",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "6C1104F52BF37503",
+      "x": 2.0,
+      "y": 0.0,
+      "icon": {
+        "id": "extendedcrafting:advanced_table",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C960BC479254F25",
+          "type": "item",
+          "item": {
+            "id": "extendedcrafting:advanced_table",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6C14B0A99693C912",
+        "6D3E860CFA0C0080"
+      ]
+    },
+    {
+      "id": "6A43CE8D9BCD4C37",
+      "x": 4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "extendedcrafting:elite_table",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6252B80E786889A5",
+          "type": "item",
+          "item": {
+            "id": "extendedcrafting:elite_table",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6C1104F52BF37503",
+        "6D2DE7F177321207"
+      ]
+    },
+    {
+      "id": "6F280CD246660AB9",
+      "x": 6.0,
+      "y": 0.0,
+      "icon": {
+        "id": "extendedcrafting:ultimate_table",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64DB73D226792C53",
+          "type": "item",
+          "item": {
+            "id": "extendedcrafting:ultimate_table",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6A43CE8D9BCD4C37",
+        "6D68D7E59F940E22"
+      ]
+    },
+    {
+      "id": "649957AE82EDF987",
+      "x": 8.0,
+      "y": 0.0,
+      "icon": {
+        "id": "extendedcrafting:compressor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "616BFEB05200A69A",
+          "type": "item",
+          "item": {
+            "id": "extendedcrafting:compressor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6BD2A2F6DBD50F30"
+      ]
+    },
+    {
+      "id": "6640B1875868C670",
+      "x": 0.0,
+      "y": 2.0,
+      "icon": {
+        "id": "draconicevolution:draconium_core",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C43796AC26E6ACB",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:draconium_core",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "60854FDFD5C1A7A4",
+        "64E95439C8060E43"
+      ]
+    },
+    {
+      "id": "6602B6693A10B77F",
+      "x": 2.0,
+      "y": 2.0,
+      "icon": {
+        "id": "draconicevolution:basic_crafting_injector",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A8C585FC6D5C63F",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:basic_crafting_injector",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6640B1875868C670",
+        "6C1104F52BF37503",
+        "6D2DE7F177321207",
+        "6684D989CC3C79CE",
+        "6F1D16A722C3B88E",
+        "6D3E860CFA0C0080"
+      ]
+    },
+    {
+      "id": "6D95B18A6D4EDB63",
+      "x": 4.0,
+      "y": 2.0,
+      "icon": {
+        "id": "draconicevolution:crafting_core",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E8E485F6E21DAFC",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:crafting_core",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6602B6693A10B77F"
+      ]
+    },
+    {
+      "id": "6EC503A663A6C5B8",
+      "x": 6.0,
+      "y": 2.0,
+      "icon": {
+        "id": "draconicevolution:wyvern_core",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62544EE8F2A4FFD5",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:wyvern_core",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6640B1875868C670",
+        "6C1104F52BF37503",
+        "6DB031E0C3830303",
+        "685B3C064E558BEB"
+      ]
+    },
+    {
+      "id": "6C9121C4F97BDDCE",
+      "x": 8.0,
+      "y": 2.0,
+      "icon": {
+        "id": "draconicevolution:wyvern_crafting_injector",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63365EB4629D7F1E",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:wyvern_crafting_injector",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6EC503A663A6C5B8",
+        "6D95B18A6D4EDB63"
+      ]
+    },
+    {
+      "id": "62B97280DC15CF38",
+      "x": 10.0,
+      "y": 2.0,
+      "icon": {
+        "id": "draconicevolution:awakened_core",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62A05A2D6F4665DC",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:awakened_core",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6C9121C4F97BDDCE",
+        "6EC503A663A6C5B8",
+        "68DE65F020E37844",
+        "628980548EB58125"
+      ]
+    },
+    {
+      "id": "66F654912AF8C40F",
+      "x": 12.0,
+      "y": 2.0,
+      "icon": {
+        "id": "draconicevolution:awakened_crafting_injector",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B5F770547632064",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:awakened_crafting_injector",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "62B97280DC15CF38"
+      ]
+    },
+    {
+      "id": "66702CB618018EEF",
+      "x": 14.0,
+      "y": 2.0,
+      "icon": {
+        "id": "draconicevolution:chaotic_core",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62F0CDA593E4CF3E",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:chaotic_core",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "66F654912AF8C40F",
+        "62B97280DC15CF38",
+        "6C6F123CACC02BAE",
+        "600D734EAE66FFB1"
+      ]
+    },
+    {
+      "id": "69D9EDC311E0FA7A",
+      "x": 0.0,
+      "y": 4.0,
+      "icon": {
+        "id": "avaritia:crystal_matrix_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6DE67AB0C5216CF3",
+          "type": "item",
+          "item": {
+            "id": "avaritia:crystal_matrix_ingot",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "644BD685DAF3E762",
+      "x": 2.0,
+      "y": 4.0,
+      "icon": {
+        "id": "avaritia:extreme_crafting_table",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6861A97E71F5042F",
+          "type": "item",
+          "item": {
+            "id": "avaritia:extreme_crafting_table",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6F280CD246660AB9",
+        "6854214618F5BE02",
+        "62B97280DC15CF38",
+        "6044068D52AAF723",
+        "69D9EDC311E0FA7A"
+      ]
+    },
+    {
+      "id": "660089EBF5534FF4",
+      "x": 4.0,
+      "y": 4.0,
+      "icon": {
+        "id": "avaritia:neutronium_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66EB813E9B1E4ED2",
+          "type": "item",
+          "item": {
+            "id": "avaritia:neutronium_ingot",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "644BD685DAF3E762"
+      ]
+    },
+    {
+      "id": "6C7647127C495662",
+      "x": 6.0,
+      "y": 4.0,
+      "icon": {
+        "id": "avaritia:infinity_catalyst",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67B7E8ADF1222DD2",
+          "type": "item",
+          "item": {
+            "id": "avaritia:infinity_catalyst",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "644BD685DAF3E762"
+      ]
+    },
+    {
+      "id": "6B01F2ECE86C962D",
+      "x": 8.0,
+      "y": 4.0,
+      "icon": {
+        "id": "avaritia:infinity_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C7160FD493465D8",
+          "type": "item",
+          "item": {
+            "id": "avaritia:infinity_ingot",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6C7647127C495662",
+        "660089EBF5534FF4",
+        "66702CB618018EEF",
+        "65AC3B3EA977B18F",
+        "69D9EDC311E0FA7A"
+      ]
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

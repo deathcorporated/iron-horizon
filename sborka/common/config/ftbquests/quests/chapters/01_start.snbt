@@ -1,0 +1,442 @@
+{
+  "id": "6B2F00043426AD97",
+  "filename": "01_start",
+  "order_index": 1,
+  "group": "",
+  "icon": {
+    "id": "create:precision_mechanism",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6A11C14E83D1B159",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:andesite_alloy",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6091F8D1E4292241",
+          "type": "item",
+          "item": {
+            "id": "create:andesite_alloy",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "6378AA0BD846A363",
+      "x": 2.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:water_wheel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6162282CDA064B9C",
+          "type": "item",
+          "item": {
+            "id": "create:water_wheel",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6A11C14E83D1B159"
+      ]
+    },
+    {
+      "id": "644F2C1C1C0A887B",
+      "x": 4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:mechanical_press",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C67007D1CD5264C",
+          "type": "item",
+          "item": {
+            "id": "create:mechanical_press",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6378AA0BD846A363"
+      ]
+    },
+    {
+      "id": "6AACE9D898B83208",
+      "x": 6.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:mechanical_mixer",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63403AD57E99BE77",
+          "type": "item",
+          "item": {
+            "id": "create:mechanical_mixer",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6378AA0BD846A363"
+      ]
+    },
+    {
+      "id": "68EED62E258D23A0",
+      "x": 8.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:brass_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68A1FA499414469E",
+          "type": "item",
+          "item": {
+            "id": "gtceu:brass_ingot",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6AACE9D898B83208"
+      ]
+    },
+    {
+      "id": "68555CF5BCBABECE",
+      "x": 10.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:deployer",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A1D4BD4991EA6E6",
+          "type": "item",
+          "item": {
+            "id": "create:deployer",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "644F2C1C1C0A887B"
+      ]
+    },
+    {
+      "id": "6F1D16A722C3B88E",
+      "x": 12.0,
+      "y": 0.0,
+      "icon": {
+        "id": "create:precision_mechanism",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69E98C4C913908D7",
+          "type": "item",
+          "item": {
+            "id": "create:precision_mechanism",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "68555CF5BCBABECE",
+        "68EED62E258D23A0"
+      ]
+    },
+    {
+      "id": "62604231F2F916F3",
+      "x": 0.0,
+      "y": 2.0,
+      "icon": {
+        "id": "immersiveengineering:cokebrick",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "666AB481319CDBD8",
+          "type": "item",
+          "item": {
+            "id": "immersiveengineering:cokebrick",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "63F3A0C040DBEAB2",
+      "x": 2.0,
+      "y": 2.0,
+      "icon": {
+        "id": "immersiveengineering:blastbrick",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6322B7A8F83B6741",
+          "type": "item",
+          "item": {
+            "id": "immersiveengineering:blastbrick",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "62604231F2F916F3"
+      ]
+    },
+    {
+      "id": "6BCCB511C6CBF559",
+      "x": 4.0,
+      "y": 2.0,
+      "icon": {
+        "id": "gtceu:steel_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "624410EAED175A3F",
+          "type": "item",
+          "item": {
+            "id": "gtceu:steel_ingot",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "63F3A0C040DBEAB2"
+      ]
+    },
+    {
+      "id": "6D3E860CFA0C0080",
+      "x": 6.0,
+      "y": 2.0,
+      "icon": {
+        "id": "immersiveengineering:component_steel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "637F5EFF99A7C5A2",
+          "type": "item",
+          "item": {
+            "id": "immersiveengineering:component_steel",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6BCCB511C6CBF559"
+      ]
+    },
+    {
+      "id": "6E88708641766C8C",
+      "x": 0.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:bronze_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B8EFC2E02BDEC08",
+          "type": "item",
+          "item": {
+            "id": "gtceu:bronze_ingot",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "6303EA2BA46D461E",
+      "x": 2.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:lp_steam_solid_boiler",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68256AAEE23CDC7D",
+          "type": "item",
+          "item": {
+            "id": "gtceu:lp_steam_solid_boiler",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6E88708641766C8C"
+      ]
+    },
+    {
+      "id": "6B2BF22397A9ADC3",
+      "x": 4.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:lp_steam_macerator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F417006BA96E70F",
+          "type": "item",
+          "item": {
+            "id": "gtceu:lp_steam_macerator",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6303EA2BA46D461E"
+      ]
+    },
+    {
+      "id": "6379FDC75D31EFF8",
+      "x": 6.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:lp_steam_alloy_smelter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E67AF5B1F501D8A",
+          "type": "item",
+          "item": {
+            "id": "gtceu:lp_steam_alloy_smelter",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6303EA2BA46D461E"
+      ]
+    },
+    {
+      "id": "6618D815A0214B13",
+      "x": 8.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:rubber_plate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C5A3A4B6B163637",
+          "type": "item",
+          "item": {
+            "id": "gtceu:rubber_plate",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "693F453A790AD0A4",
+      "x": 10.0,
+      "y": 4.0,
+      "icon": {
+        "id": "gtceu:lv_electric_motor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F06072C7E4043D5",
+          "type": "item",
+          "item": {
+            "id": "gtceu:lv_electric_motor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6618D815A0214B13"
+      ]
+    },
+    {
+      "id": "672126B3D7BDA4DE",
+      "x": 12.0,
+      "y": 4.0,
+      "icon": {
+        "id": "kubejs:servo_drive",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F1C279135C43674",
+          "type": "item",
+          "item": {
+            "id": "kubejs:servo_drive",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "6F1D16A722C3B88E",
+        "6D3E860CFA0C0080",
+        "693F453A790AD0A4"
+      ]
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

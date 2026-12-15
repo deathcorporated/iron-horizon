@@ -1,0 +1,27 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "mekanism:ultimate_energy_cube"
+    },
+    "E": {
+      "item": "mekanism:energy_tablet"
+    },
+    "P": {
+      "item": "mekanism:elite_induction_cell"
+    },
+    "Z": {
+      "item": "kubejs:field_regulator"
+    }
+  },
+  "pattern": [
+    "ZPE",
+    "P#P",
+    "EPE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:ultimate_induction_cell"
+  }
+}

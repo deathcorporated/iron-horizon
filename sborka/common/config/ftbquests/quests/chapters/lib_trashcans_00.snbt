@@ -1,0 +1,36 @@
+{
+  "id": "614FFDE0E6B5B692",
+  "filename": "lib_trashcans_00",
+  "order_index": 48,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "trashcans:energy_trash_can",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6FA9B026C0F8D4BD",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "trashcans:energy_trash_can",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65A38A09DD334452",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "6157E53F91E4475E",
+  "filename": "lib_powah_00",
+  "order_index": 27,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "powah:aerial_pearl",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6C74C5BECE8D7059",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "powah:aerial_pearl",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CE5661C925CEDED",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A44E1C91967BDE4",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "powah:ender_cell_hardened",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6946C3F71300CE67",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "656B4655BA4CD2C0",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "powah:energy_cell_starter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "658B1AE3072E2729",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "61767B9C2000D351",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "powah:player_transmitter_hardened",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BBAF46B2A46832A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

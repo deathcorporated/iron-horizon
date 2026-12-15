@@ -1,0 +1,206 @@
+{
+  "id": "66A155B62823A69F",
+  "filename": "lib_gtceu_06",
+  "order_index": 16,
+  "group": "6E2A77952BB24E54",
+  "icon": {
+    "id": "gtceu:acetic_acid_bucket",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6A6AA245CA0905CD",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:acetic_acid_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A2AA4F6C97AAFD2",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6EA3CC3DCFAF3B7F",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:blaze_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "640B536BE4AEC995",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65490659F84B59B3",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:cyclohexane_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A73F67941D2B78B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F2544EA49FE2381",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:ethane_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68E5C4FD1F03B1CC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6951572AA8ED5510",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:high_octane_gasoline_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65B4D379018939EF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6069F9F3D434F268",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:lanthanum_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69C08A3977CB8883",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E033EDE71CA5C65",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:methanol_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "619B84FEB7358588",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "613E7B2C4716CF69",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:oil_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B7BCA28F9C9E7C9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6ED1C5A0A0DAE1B0",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:red_steel_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B1E5E710E600A3A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D4512288424D369",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:steam_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "678B6D9FB0E87B33",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "62015ED454748031",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:titanium_tungsten_carbide_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68CE3E918F08A704",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

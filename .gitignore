@@ -1,0 +1,16 @@
+.tools/
+dist/
+*.zip
+*.jar
+*.mrpack
+*.class
+*.part
+__pycache__/
+SHA256SUMS
+sborka/.*/
+sborka/.install.lock
+sborka/curseforge/
+sborka/server/
+sborka/client/
+.env*
+*.log

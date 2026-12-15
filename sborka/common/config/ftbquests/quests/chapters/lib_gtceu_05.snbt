@@ -1,0 +1,376 @@
+{
+  "id": "6465781DFAB07825",
+  "filename": "lib_gtceu_05",
+  "order_index": 15,
+  "group": "6E2A77952BB24E54",
+  "icon": {
+    "id": "gtceu:aluminium_double_cable",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6DB65132387660FC",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:aluminium_double_cable",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6DBA0FFEFED2E7B7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "67DD3FA5A1C883B8",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:black_bronze_huge_restrictive_item_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6935FDC18B59C09B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "633E336E6E3DBC9F",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:bronze_large_fluid_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6EA4C9E73ACC70EB",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C63113CB242BE5B",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:cobalt_single_wire",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D1B44E23F659A11",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "655760EA3005C657",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:cupronickel_small_item_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65BF14D88DEEBD32",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6DA8791ED07624FC",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:europium_huge_fluid_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E9F4F300D95A948",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F1D3461722F1B58",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:fine_rhodium_wire",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62308BDC0BB73DFD",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68B549BBD1F31B9C",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:graphene_single_cable",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "642DFF5FF668B827",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6AC44765D84C65DA",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:kanthal_double_wire",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B20CCD82F7DAA9B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F5DCD23BE4294A5",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:magnesium_diboride_hex_wire",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63A95A65E4E1FE3C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "64A4A25AA4FF3D39",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:naquadah_quadruple_wire",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D0D476976091FEF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6221B0D054138288",
+      "x": 6.6,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:nickel_single_cable",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69D7DDA1934A871A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "638159C100584389",
+      "x": 8.25,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:osmiridium_large_item_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6FFA1702162E5E48",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "62920D98E7629B96",
+      "x": 9.899999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:platinum_quadruple_cable",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6973BF6B2EFA8529",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E64866BB4896313",
+      "x": 0.0,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:potin_large_fluid_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F46D7011CB75B3A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "60913AF3E509BA83",
+      "x": 1.65,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:ruthenium_trinium_americium_neutronate_octal_wire",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D8B53883C52F745",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6BF2AD298DCA6608",
+      "x": 3.3,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:steel_quadruple_cable",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68415E81EBE7502F",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "616072897C403F85",
+      "x": 4.949999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:tin_single_cable",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6040AE8B0B8B386C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "662FE5C1194EF151",
+      "x": 6.6,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:tungsten_carbide_nonuple_fluid_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "695CAE6FC24A208B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "61883AB8A4DE8516",
+      "x": 8.25,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:tungsten_steel_small_fluid_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68267492A72150AC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C2C61F16A14CF41",
+      "x": 9.899999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:vanadium_steel_small_fluid_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BDE60051A1EC1B1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

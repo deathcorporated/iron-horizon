@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "draconicevolution:chaotic_core"
+    },
+    "title": "Из хаоса в порядок",
+    "description": "Получите хаотическое ядро.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "draconicevolution:chaotic_core"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "iron_horizon:wyvern"
+}

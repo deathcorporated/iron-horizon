@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "ECE",
+    " S "
+  ],
+  "key": {
+    "N": {
+      "item": "gtceu:quantum_processor"
+    },
+    "E": {
+      "item": "gtceu:ev_emitter"
+    },
+    "C": {
+      "item": "kubejs:control_unit"
+    },
+    "S": {
+      "item": "mekanism:alloy_atomic"
+    }
+  },
+  "result": {
+    "id": "kubejs:field_regulator",
+    "count": 4
+  }
+}

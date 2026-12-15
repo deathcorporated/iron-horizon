@@ -1,0 +1,954 @@
+{
+  "id": "6B8767C6484A484D",
+  "filename": "lib_gtceu_01",
+  "order_index": 11,
+  "group": "6E2A77952BB24E54",
+  "icon": {
+    "id": "gtceu:almandine_ore",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6EE071A1D3EDE7B7",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:almandine_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A6373509A3218EC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "641ED0EF1D5EBE5B",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:andesite_galena_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "601455006307BF0C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A1882156F6A344F",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:andesite_pitchblende_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66C125EC842990CF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "60A8C0F4303D3E39",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:andesite_uraninite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E38D0814E9E3345",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "654034064E5C57AE",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:basalt_diamond_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A0365A7341D67C6",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6EC6243633AF4C5A",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:basalt_oilsands_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "686E94A86A22C847",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C8770E07E624045",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:basalt_tin_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F772D7997879DD7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6BE37B245A891F47",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:blackstone_chromite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C2787A085D08F9D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "619914CAE3E576F0",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:blackstone_molybdenite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "651E585687752E63",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B8F4E40CB6DBA5B",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:blackstone_spodumene_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68170D12F003793D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6577E8B8F318399A",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:crushed_amethyst_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "660518E0F429795B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "696FA33F4CC2BEAB",
+      "x": 6.6,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:crushed_graphite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "620C6A45D2315C42",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "653A6B56C4480066",
+      "x": 8.25,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:crushed_pyrolusite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67288DA43373A07E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68E3C060752FD3F9",
+      "x": 9.899999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:deepslate_aluminium_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63419DA4CBB8DF41",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68ECECCEDB39FBD8",
+      "x": 0.0,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:deepslate_gold_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69DD25517785468D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "616A593F61C1AC54",
+      "x": 1.65,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:deepslate_pyrite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68980DF735EFFE31",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "67C2153C62DC2761",
+      "x": 3.3,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:deepslate_zeolite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6DC7038C052B1F5C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "66A91BDB7B1B310E",
+      "x": 4.949999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:diorite_garnet_sand_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "618DE5C945A7F8C7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "66DA737F66367EAB",
+      "x": 6.6,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:diorite_platinum_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D97352926F5808D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6970D2377899D8C6",
+      "x": 8.25,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:diorite_vanadium_magnetite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65F58348F5A9E48C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "663A97FA6C0326C9",
+      "x": 9.899999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:endstone_electrotine_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6ED1FFFF971FCE73",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "63E11924744770EE",
+      "x": 0.0,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:endstone_opal_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E86225FFF90363E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6EF4A591DEA42F5D",
+      "x": 1.65,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:endstone_tricalcium_phosphate_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61951218214C962E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F508032763431B4",
+      "x": 3.3,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:granite_chromite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "670D85CA3648BEF1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65CD2D2BBCBCD716",
+      "x": 4.949999999999999,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:granite_molybdenite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64A79407DD2F1A5C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "628326B0D392A7EE",
+      "x": 6.6,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:granite_spodumene_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CF36981DC844069",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "621FEDE743169DF3",
+      "x": 8.25,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:gravel_cassiterite_sand_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C8D4DCA6BE43911",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6468AF1237DC7CD5",
+      "x": 9.899999999999999,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:gravel_magnesite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64EB51B86ED66471",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6BBD3671D3F5D89B",
+      "x": 0.0,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:gravel_soapstone_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6263613428DCF9B4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6617D3300EC12F99",
+      "x": 1.65,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:malachite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "651703D496A1D39E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6AAD963B1D4430D3",
+      "x": 3.3,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:marble_glauconite_sand_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6ECA7F856D6F4FF7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68D74E6BBC16EC50",
+      "x": 4.949999999999999,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:marble_pollucite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "640F6D4DF7CF86C4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6AE122BEE19D7F5E",
+      "x": 6.6,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:marble_yellow_garnet_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67892B5AF5FD23B8",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "60BFC551D507F595",
+      "x": 8.25,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:netherrack_copper_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61F29ED98896F690",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6489FB1B0978DF14",
+      "x": 9.899999999999999,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:netherrack_nickel_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CDAF4144E2DF018",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B37BDA95959CED8",
+      "x": 0.0,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:netherrack_thorium_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E2413E205591CFC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6DCF11AABD2555EF",
+      "x": 1.65,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:purified_bornite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D764961DB9BA8D4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "620307B0620B69B0",
+      "x": 3.3,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:purified_lead_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61AB07F3B69B832B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F6AB72F285682A1",
+      "x": 4.949999999999999,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:purified_sapphire_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61ABDF8D19459250",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "60EBB2AC0103B0DB",
+      "x": 6.6,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:red_granite_apatite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E6566718B4F55F2",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "614429CC9F39D0B3",
+      "x": 8.25,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:red_granite_green_sapphire_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "666C69EA12F4D34A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6731EBC7CB95070E",
+      "x": 9.899999999999999,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:red_granite_pyrope_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "698E580A4831355C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "676DD94EFD65267D",
+      "x": 0.0,
+      "y": 9.899999999999999,
+      "icon": {
+        "id": "gtceu:red_sand_alunite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6539F29B339372CA",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68E8B578A005AE67",
+      "x": 1.65,
+      "y": 9.899999999999999,
+      "icon": {
+        "id": "gtceu:red_sand_granitic_mineral_sand_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62B5CE3F5CF161BA",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6142FD0E903C7C79",
+      "x": 3.3,
+      "y": 9.899999999999999,
+      "icon": {
+        "id": "gtceu:red_sand_pyrochlore_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62BD18108FB00B8A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F942FD5F45E9A47",
+      "x": 4.949999999999999,
+      "y": 9.899999999999999,
+      "icon": {
+        "id": "gtceu:redstone_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BB69BC09C9697E1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68865278D5BA857E",
+      "x": 6.6,
+      "y": 9.899999999999999,
+      "icon": {
+        "id": "gtceu:refined_glauconite_sand_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67C967325955499C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "62011B8DBDEB6608",
+      "x": 8.25,
+      "y": 9.899999999999999,
+      "icon": {
+        "id": "gtceu:refined_pollucite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63C54EE7A64BB2D5",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B6FDDCDD0D00F2A",
+      "x": 9.899999999999999,
+      "y": 9.899999999999999,
+      "icon": {
+        "id": "gtceu:refined_yellow_garnet_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "609A59A82D85F91B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6DEB1ADEBF4B177E",
+      "x": 0.0,
+      "y": 11.549999999999999,
+      "icon": {
+        "id": "gtceu:sand_electrotine_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6590C1D02FCA6CB7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6236750D81C1E5FC",
+      "x": 1.65,
+      "y": 11.549999999999999,
+      "icon": {
+        "id": "gtceu:sand_opal_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68803522F1D36619",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65515B91BECA212A",
+      "x": 3.3,
+      "y": 11.549999999999999,
+      "icon": {
+        "id": "gtceu:sand_tricalcium_phosphate_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6111A674C8BA28C6",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "612C2C034B3D9C15",
+      "x": 4.949999999999999,
+      "y": 11.549999999999999,
+      "icon": {
+        "id": "gtceu:tuff_bauxite_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6FFED0BD6D46FD82",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B937758ABE11843",
+      "x": 6.6,
+      "y": 11.549999999999999,
+      "icon": {
+        "id": "gtceu:tuff_iron_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "610CDDC54B3C1927",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69387BEB78685436",
+      "x": 8.25,
+      "y": 11.549999999999999,
+      "icon": {
+        "id": "gtceu:tuff_rock_salt_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "610BA08574138014",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

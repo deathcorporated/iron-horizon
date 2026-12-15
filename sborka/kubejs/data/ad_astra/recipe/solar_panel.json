@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "ad_astra:desh_plates"
+    },
+    "P": {
+      "item": "ad_astra:photovoltaic_etrium_cell"
+    },
+    "S": {
+      "tag": "ad_astra:steel_plates"
+    },
+    "Z": {
+      "item": "pneumaticcraft:printed_circuit_board"
+    }
+  },
+  "pattern": [
+    "ZPP",
+    "S#S",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ad_astra:solar_panel"
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "id": "6F3BCA0464628DBF",
+  "filename": "lib_gtceu_03",
+  "order_index": 13,
+  "group": "6E2A77952BB24E54",
+  "icon": {
+    "id": "gtceu:acid_hazard_sign_block",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "617ACC712BC1F99F",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:acid_hazard_sign_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B9402FEB67A8B59",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6CF6998A940ED30C",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:black_steel_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A16C650ABBA1A1F",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C94A48351A9CFA6",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:coke_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6058883B2CCD92B3",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69432844A60EE34A",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:exquisite_almandine_gem",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6266E9883701FC7D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6EA4419D278BEDA4",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:fire_hazard_sign_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B37E17A8ED49D9D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E4D923AF9E9FF92",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:flawless_yellow_garnet_gem",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67733C367683570E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "658E5A283D654DA0",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:hot_hsse_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "694CB1BE914D9E77",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6DE905ABE7B282B9",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:hot_trinium_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F485608C798D83E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6CBF3087EDD8AA24",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:indium_tin_barium_titanium_cuprate_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6707BFF2473EF379",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6652EDA8D3BD1BC1",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:magnetic_samarium_nugget",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "667C2399022746A1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "615E06B273F299C3",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:naquadria_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D68A84A210F14C9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B0676138B637599",
+      "x": 6.6,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:osmiridium_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63637AA226F64407",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "67E670C3A176CD50",
+      "x": 8.25,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:polyvinyl_chloride_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64DCEAFA16C8F65D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "640BB67FD5D257B3",
+      "x": 9.899999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:raw_diamond_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CF2FADE795F3070",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F5248EF92B8FF0C",
+      "x": 0.0,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:raw_opal_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62AAFFF7E043C243",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "61B553C1D070AAE3",
+      "x": 1.65,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:raw_tin_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6935E13D46DE5FA0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D4E840AFA1F162F",
+      "x": 3.3,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:rtm_alloy_coil_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A264D480B2C5005",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6891FFD9D3468B0D",
+      "x": 4.949999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:silver_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67766C68D07F242C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6007A1E18E90F7C0",
+      "x": 6.6,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:tin_alloy_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "678D733CA6EF8B16",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "64564441D859D81A",
+      "x": 8.25,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:ultimet_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "629AA3E3406E36EF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6980FCA05D5BDB05",
+      "x": 9.899999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:yttrium_barium_cuprate_nugget",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "641F7EBBC89032FB",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

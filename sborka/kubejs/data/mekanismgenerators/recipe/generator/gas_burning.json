@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "C": {
+      "item": "mekanism:electrolytic_core"
+    },
+    "O": {
+      "tag": "c:ingots/osmium"
+    },
+    "X": {
+      "item": "mekanism:steel_casing"
+    },
+    "M": {
+      "item": "gtceu:mv_electric_motor"
+    }
+  },
+  "pattern": [
+    "OAO",
+    "XCX",
+    "OMO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismgenerators:gas_burning_generator"
+  }
+}

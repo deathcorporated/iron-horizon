@@ -1,0 +1,648 @@
+{
+  "id": "6F2BBE160C8C35E4",
+  "filename": "lib_gtceu_00",
+  "order_index": 10,
+  "group": "6E2A77952BB24E54",
+  "icon": {
+    "id": "gtceu:ev_16a_energy_converter",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "669CD18CD51CAF4E",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:ev_16a_energy_converter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64B2AA4A944D99C0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "622EA3D9B819636B",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:ev_electric_motor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62AD0E3749D65F71",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65CD238F4397EF20",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:ev_large_miner",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "675F9B63EBFFE5B1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E8E20CC322A7BF7",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:ev_super_tank",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "660380C8C33D9C33",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "622D33902C34381C",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:hv_aluminium_drill",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6236194217135045",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69D356C7FBA452F2",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:hv_cobalt_brass_wire_cutter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6FFDC25F31A6AD2C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "625F448DA570DF08",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:hv_fisher",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6FA1589CF69F5B79",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69E1D485EF564C97",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:hv_machine_hull",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "621CD5E2B29D8EA1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6FC7323B95FE8B6E",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:hv_rose_gold_wire_cutter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BDDB4BC594ED1F3",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "669994E0CE13CA2B",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:hv_transformer_4a",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6EE29A51DBEC1E27",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6FBB96AA6C69D952",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:iv_256a_laser_target_hatch",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "671FE65727CF397D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69D9C662BA680FAF",
+      "x": 6.6,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:iv_cobalt_brass_chainsaw",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E4A6B38D9FA7EFE",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "673D493329836F4C",
+      "x": 8.25,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:iv_energy_output_hatch_16a",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64F4E99BC76BDE0E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "699875D5D5AC4BC7",
+      "x": 9.899999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:iv_large_miner",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6624562C286ED907",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "690F4783318D27D7",
+      "x": 0.0,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:iv_red_steel_screwdriver",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64E852FA6C587ADD",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6594E4273356FF96",
+      "x": 1.65,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:iv_titanium_screwdriver",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65DC345FF0E4C642",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "652D594A75AC4355",
+      "x": 3.3,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:iv_wrought_iron_wire_cutter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "606751C1FC9157C3",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "693CBE9C51B14255",
+      "x": 4.949999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:luv_chemical_bath",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A3F3794C4179105",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6EC5BF1DD5251B6B",
+      "x": 6.6,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:luv_hermetic_casing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62DD503CDFF793CC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6973B61E0A695AB6",
+      "x": 8.25,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:luv_transformer_16a",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61E4524629D25F60",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B8C6CC3697D3ECF",
+      "x": 9.899999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:lv_blue_steel_wrench",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63EAD2D35AE46EC4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "66929467D3349175",
+      "x": 0.0,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:lv_diamond_wire_cutter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "655E3068ABF2F3D1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6561E4EBC39ED945",
+      "x": 1.65,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:lv_hsse_screwdriver",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "613A15DA712E3E4A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D4CCAE62C8619D5",
+      "x": 3.3,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:lv_netherite_chainsaw",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67739D3E82083DA4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D9284CB0E0E3036",
+      "x": 4.949999999999999,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:lv_solar_panel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "611D1E0D1E763B3F",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C35326D8939F1C6",
+      "x": 6.6,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:lv_tungsten_carbide_drill",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F5D347371A1BC8A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D6EE5C558C303E3",
+      "x": 8.25,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:mv_1a_energy_converter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61EE6F7AA0E512AA",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68890F4C99608F46",
+      "x": 9.899999999999999,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:mv_duranium_drill",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "665F25BC8F8853EE",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65EEEB5AF70E2064",
+      "x": 0.0,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:mv_machine_casing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65451A659E1DD375",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6316ADDDD726DDE1",
+      "x": 1.65,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:mv_transformer_4a",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62C2C552B5D3E038",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A8061CA8E478D56",
+      "x": 3.3,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:uhv_input_bus",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68EE6D7194C95DAF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B909CB2A5C2E6EF",
+      "x": 4.949999999999999,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:ulv_transformer_4a",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "672CEDC49334B1B9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C33FE7112ACA08F",
+      "x": 6.6,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:uv_electric_motor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69F55EBB6E34B2C2",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6DB385B0B15E443C",
+      "x": 8.25,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:uv_mixer",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "671D93CD12AC7F45",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B2CE5DC8C42FDB8",
+      "x": 9.899999999999999,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:zpm_16a_energy_converter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65EDD99FB1DAA80C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B4B460949007FAC",
+      "x": 0.0,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:zpm_electromagnetic_separator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BE220EE731942FF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D4E350E1247B3A1",
+      "x": 1.65,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:zpm_output_bus",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "640BA7807458E3ED",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

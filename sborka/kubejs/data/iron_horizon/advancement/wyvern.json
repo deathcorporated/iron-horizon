@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "draconicevolution:wyvern_core"
+    },
+    "title": "Цех виверны",
+    "description": "Соберите ядро виверны на расширенном верстаке.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "draconicevolution:wyvern_core"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "iron_horizon:control"
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "powah:ender_core"
+    },
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "o": {
+      "item": "minecraft:obsidian"
+    },
+    "Z": {
+      "item": "gtceu:hv_emitter"
+    }
+  },
+  "pattern": [
+    "Zio",
+    "ici",
+    "oio"
+  ],
+  "result": {
+    "count": 1,
+    "id": "powah:ender_cell_basic"
+  }
+}

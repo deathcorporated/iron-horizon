@@ -1,0 +1,172 @@
+{
+  "id": "6C8E3EE0FE0E7913",
+  "filename": "lib_pneumaticcraft_00",
+  "order_index": 22,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "pneumaticcraft:advanced_air_compressor",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "66F7BB6D053AED5C",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:advanced_air_compressor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6AEEB112FDAF670F",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "695503C189540330",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:compressed_brick_pillar",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F3D73DAA61D3049",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D1B7CA76D69E8CA",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:elytra_upgrade",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "60D270AD050D8568",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6AF3C08C10A90E01",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:jet_boots_upgrade_2",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CE9100956A7AECF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6DC76964A9E9443C",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:network_data_storage",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "657D841D754B8872",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "606D087CA6937AE1",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:pressure_chamber_glass",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65BE717A2E696597",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C4DC742B66A1675",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "pneumaticcraft:scuba_upgrade",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62369717652F9CBE",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6242701E833A83C9",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "pneumaticcraft:stomp_upgrade",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "660BCE1F822D9CD5",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E02006CA0BA9E9E",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "pneumaticcraft:wall_lamp_inverted_brown",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62E720F4884BD8BE",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

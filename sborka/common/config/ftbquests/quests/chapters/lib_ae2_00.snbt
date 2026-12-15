@@ -1,0 +1,206 @@
+{
+  "id": "634B0BA18381F6FB",
+  "filename": "lib_ae2_00",
+  "order_index": 25,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "ae2:16k_crafting_storage",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6A0AC5576B330E8B",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:16k_crafting_storage",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A4DB1DA2AA25BDD",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E4486C527A1484F",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:calculation_processor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61B27A02EE887647",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69B76984DA6CDADE",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:crafting_unit",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61B4BEC59E5A9D5D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "622BD804CB7F74D9",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:equal_distribution_card",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65F2815FA1EE8FC3",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6DD01BABF81C0360",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:gray_glass_cable",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A8135D54A6C338C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "63660938675216B9",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:light_detector",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B16C2367871D9FB",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6421A9CEDF572963",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "ae2:name_press",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F3FAB5A165C203C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "637ABC48F6BBB3C9",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "ae2:portable_item_cell_4k",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6876A87D8545CEA7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "645E18FD9A21D52D",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "ae2:red_glass_cable",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63532531E0CD530C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A3FFA7225384B84",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "ae2:smooth_sky_stone_wall",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "608AF9530CFDF650",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6CF88ECD0B420E30",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "ae2:yellow_lumen_paint_ball",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61644CEEB16049E0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

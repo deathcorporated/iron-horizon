@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "powah:capacitor_nitro"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "e": {
+      "item": "powah:crystal_nitro"
+    },
+    "p": {
+      "item": "powah:solar_panel_spirited"
+    },
+    "Z": {
+      "item": "kubejs:field_regulator"
+    }
+  },
+  "pattern": [
+    "ppp",
+    "Zdc",
+    "eee"
+  ],
+  "result": {
+    "count": 1,
+    "id": "powah:solar_panel_nitro"
+  }
+}

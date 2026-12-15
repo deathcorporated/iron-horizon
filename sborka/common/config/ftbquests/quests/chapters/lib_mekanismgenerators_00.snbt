@@ -1,0 +1,36 @@
+{
+  "id": "6AF68933D6F94FB3",
+  "filename": "lib_mekanismgenerators_00",
+  "order_index": 24,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "mekanismgenerators:advanced_solar_generator",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6105F67287A945DA",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "mekanismgenerators:advanced_solar_generator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E60EEC8D63639F7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

@@ -1,0 +1,36 @@
+{
+  "id": "60A79A0232DE2F7F",
+  "filename": "lib_movingelevators_00",
+  "order_index": 45,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "movingelevators:button_block",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "63ECF0944E29B01E",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "movingelevators:button_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BA41E9E412901EF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

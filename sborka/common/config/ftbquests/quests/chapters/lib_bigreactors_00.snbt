@@ -1,0 +1,87 @@
+{
+  "id": "6FDC8337424BC166",
+  "filename": "lib_bigreactors_00",
+  "order_index": 28,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "bigreactors:anglesite_crystal",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6F94C14739EDDE5C",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "bigreactors:anglesite_crystal",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65170B6FD7B963C2",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69519A4F32518C71",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "bigreactors:energizercell",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6668AADAD6194715",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "62053BC08676622E",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "bigreactors:reinforced_reactorfluidport_forge_active",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62BC6450D0980C0C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65FDD6DEFA1729B3",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "bigreactors:verderium_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CE9098AA68ACE61",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

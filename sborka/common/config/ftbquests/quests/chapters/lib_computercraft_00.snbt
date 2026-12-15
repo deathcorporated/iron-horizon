@@ -1,0 +1,36 @@
+{
+  "id": "6C07D94FB2D9151A",
+  "filename": "lib_computercraft_00",
+  "order_index": 37,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "computercraft:cable",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6E34419B91006B83",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "computercraft:cable",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69CB4D7623E4C4B0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

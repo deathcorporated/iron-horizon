@@ -1,0 +1,648 @@
+{
+  "id": "694F0B79C9FCC7B6",
+  "filename": "lib_gtceu_02",
+  "order_index": 12,
+  "group": "6E2A77952BB24E54",
+  "icon": {
+    "id": "gtceu:activated_carbon_dust",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6A9F56666F41D12E",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:activated_carbon_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CE6CCC204F0C8BD",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68A1C70202208BFE",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:black_steel_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61C3BB39D1F8D2A9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6FE59D7A432757AE",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:cobalt_brass_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61561622A9DD31E0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6AE2D6DF6B082687",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:ferrosilite_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A4C54D26B5A82E0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C56B02DA507C0DD",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:impure_amethyst_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64F445BBFF7BA43B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B7910D69EB2C7F4",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:impure_graphite_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61768755951AAD79",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "665B3B34C94B34F7",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:impure_pyrolusite_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F9175A3FCB9BFDB",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F9B9CC8BD338D5E",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:indium_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6AA590522C00CDBC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D7F4307CFEA359F",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:manganese_phosphide_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61574B9A5EBBD137",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "652CDEAA9664EC69",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:palladium_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B407631A1A95E21",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "626A297AFBA39316",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:powellite_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67EE59224A18CEA4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E615ED5547536E0",
+      "x": 6.6,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:pure_garnierite_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D4FE64A5CF4FD6C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "67EFA0112D07EE78",
+      "x": 8.25,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:pure_plutonium_239_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "621ECBF5D6034308",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6AC44CF8C7A2952E",
+      "x": 9.899999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:pure_wulfenite_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A47723CFCBDCDC2",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6CE7BB263284F60E",
+      "x": 0.0,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:saltpeter_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6749F25826981213",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "690863909532624D",
+      "x": 1.65,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:small_battery_alloy_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "675E2D065562C575",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A68D43BA6CE1D14",
+      "x": 3.3,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:small_cassiterite_sand_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61B1DEFAAAAABF2B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69414D08E2BD9152",
+      "x": 4.949999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:small_electrum_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "652A7FE7257BD736",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "60CA207120556507",
+      "x": 6.6,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:small_hastelloy_x_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D647FC9EBD6835D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6DB75AEDF8161485",
+      "x": 8.25,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:small_magnesium_chloride_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A8DE6C332F6C351",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A5EB2ED1E19E279",
+      "x": 9.899999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:small_niobium_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6977453FB84D6FE7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "66F16ED89882A7A9",
+      "x": 0.0,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:small_potassium_carbonate_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67282E8A7C6116D0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "66B4A4AEC558888F",
+      "x": 1.65,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:small_rtm_alloy_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "696C22BE315C61F7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "62EBB9C64E019C25",
+      "x": 3.3,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:small_stibnite_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69B741158A02A463",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6AF383F64EF6796D",
+      "x": 4.949999999999999,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:small_uvarovite_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63EB307B469C2B71",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69274D531A071BFE",
+      "x": 6.6,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:sterling_silver_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "637D1D2C5F455287",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "632F3B894DA0CD75",
+      "x": 8.25,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:tiny_basalt_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D4543A283CC1E7E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F66E414423599CE",
+      "x": 9.899999999999999,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:tiny_caprolactam_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6211472DCA974632",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "67031DA4BB841D2D",
+      "x": 0.0,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:tiny_duranium_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6EDCDB199C2E8622",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B2BB26D424C624F",
+      "x": 1.65,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:tiny_gunpowder_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6655DFFD5EC49A3C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B000B808DDF856E",
+      "x": 3.3,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:tiny_magnalium_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "668BDB380A69B349",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6EC3C3BC50F5C5EC",
+      "x": 4.949999999999999,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:tiny_nichrome_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D9094078F974832",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "680DD8555E6B8297",
+      "x": 6.6,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:tiny_polyvinyl_butyral_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "650A318085CAF981",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A1253AFFF72CFF0",
+      "x": 8.25,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:tiny_rhodium_plated_palladium_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63EAB199C4FD82DA",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6300051F08FC3330",
+      "x": 9.899999999999999,
+      "y": 6.6,
+      "icon": {
+        "id": "gtceu:tiny_steel_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "627C8A2C13CB5EE4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6818B86C673C27C7",
+      "x": 0.0,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:tiny_uranium_238_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "692EF4D66786FC2B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6AA1450F5A7F283A",
+      "x": 1.65,
+      "y": 8.25,
+      "icon": {
+        "id": "gtceu:tungsten_carbide_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D6C922B85A465F9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

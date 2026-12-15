@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "powah:capacitor_hardened"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "g": {
+      "item": "powah:steel_energized"
+    },
+    "p": {
+      "item": "powah:solar_panel_basic"
+    },
+    "Z": {
+      "item": "immersiveengineering:component_steel"
+    }
+  },
+  "pattern": [
+    "ppp",
+    "Zdc",
+    "ggg"
+  ],
+  "result": {
+    "count": 1,
+    "id": "powah:solar_panel_hardened"
+  }
+}

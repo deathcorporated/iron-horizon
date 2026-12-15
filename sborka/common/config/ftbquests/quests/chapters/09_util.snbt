@@ -1,0 +1,317 @@
+{
+  "id": "600A9A835FD29FDA",
+  "filename": "09_util",
+  "order_index": 9,
+  "group": "",
+  "icon": {
+    "id": "entangled:block",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6CD580B7A7CA838A",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "entangled:item",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BB14F2D136EC35C",
+          "type": "item",
+          "item": {
+            "id": "entangled:item",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "60412E9566905136",
+      "x": 2.0,
+      "y": 0.0,
+      "icon": {
+        "id": "entangled:block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67375C32ABAA0282",
+          "type": "item",
+          "item": {
+            "id": "entangled:block",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true,
+      "dependencies": [
+        "6CD580B7A7CA838A"
+      ]
+    },
+    {
+      "id": "65A6F55A96674A75",
+      "x": 4.0,
+      "y": 0.0,
+      "icon": {
+        "id": "modularrouters:modular_router",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6411BEB3BC8E7A79",
+          "type": "item",
+          "item": {
+            "id": "modularrouters:modular_router",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6535C9A6FA71BDD8",
+      "x": 6.0,
+      "y": 0.0,
+      "icon": {
+        "id": "modularrouters:puller_module_1",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67812FA29586906C",
+          "type": "item",
+          "item": {
+            "id": "modularrouters:puller_module_1",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true,
+      "dependencies": [
+        "65A6F55A96674A75"
+      ]
+    },
+    {
+      "id": "6263EE7D0B74C07B",
+      "x": 8.0,
+      "y": 0.0,
+      "icon": {
+        "id": "modularrouters:sender_module_1",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "675A4D150666E429",
+          "type": "item",
+          "item": {
+            "id": "modularrouters:sender_module_1",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true,
+      "dependencies": [
+        "6535C9A6FA71BDD8"
+      ]
+    },
+    {
+      "id": "67B72C958DC3C848",
+      "x": 0.0,
+      "y": 2.0,
+      "icon": {
+        "id": "storagedrawers:oak_full_drawers_1",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "629E5FD910126A51",
+          "type": "item",
+          "item": {
+            "id": "storagedrawers:oak_full_drawers_1",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "64DCF15EC0210E95",
+      "x": 2.0,
+      "y": 2.0,
+      "icon": {
+        "id": "storagedrawers:controller",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E9D7D095B895E0C",
+          "type": "item",
+          "item": {
+            "id": "storagedrawers:controller",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true,
+      "dependencies": [
+        "67B72C958DC3C848"
+      ]
+    },
+    {
+      "id": "67482E9243426F5D",
+      "x": 4.0,
+      "y": 2.0,
+      "icon": {
+        "id": "wirelesschargers:basic_wireless_player_charger",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65357E4D6EADCA1A",
+          "type": "item",
+          "item": {
+            "id": "wirelesschargers:basic_wireless_player_charger",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65FD8D1675A8FB22",
+      "x": 6.0,
+      "y": 2.0,
+      "icon": {
+        "id": "trashcans:item_trash_can",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64481B695FDEA248",
+          "type": "item",
+          "item": {
+            "id": "trashcans:item_trash_can",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E1A168B891EB6D2",
+      "x": 0.0,
+      "y": 4.0,
+      "icon": {
+        "id": "measurements:tape_measure",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "601614E10CD2D0AB",
+          "type": "item",
+          "item": {
+            "id": "measurements:tape_measure",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "67BE73445E7BC2CD",
+      "x": 2.0,
+      "y": 4.0,
+      "icon": {
+        "id": "constructionwand:iron_wand",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F871206FDE34F80",
+          "type": "item",
+          "item": {
+            "id": "constructionwand:iron_wand",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A6387118D69D5D9",
+      "x": 4.0,
+      "y": 4.0,
+      "icon": {
+        "id": "movingelevators:elevator_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6930779CEE73FC74",
+          "type": "item",
+          "item": {
+            "id": "movingelevators:elevator_block",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6AB8FE725D580FAB",
+      "x": 6.0,
+      "y": 4.0,
+      "icon": {
+        "id": "torchmaster:megatorch",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "666C93F6D15C4FD1",
+          "type": "item",
+          "item": {
+            "id": "torchmaster:megatorch",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

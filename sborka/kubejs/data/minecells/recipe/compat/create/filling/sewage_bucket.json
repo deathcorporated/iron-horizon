@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "bucket"
+    },
+    {
+      "amount": 1000,
+      "fluid": "minecells:sewage",
+      "type": "neoforge:single"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecells:sewage_bucket"
+    }
+  ]
+}

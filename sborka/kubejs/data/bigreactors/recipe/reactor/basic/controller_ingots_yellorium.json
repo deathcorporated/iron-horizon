@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": {
+      "item": "bigreactors:basic_reactorcasing"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "R": {
+      "item": "pneumaticcraft:printed_circuit_board"
+    },
+    "X": {
+      "item": "gtceu:hv_sensor"
+    },
+    "Y": {
+      "tag": "c:ingots/yellorium"
+    }
+  },
+  "pattern": [
+    "CXC",
+    "YDY",
+    "CRC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bigreactors:basic_reactorcontroller"
+  }
+}

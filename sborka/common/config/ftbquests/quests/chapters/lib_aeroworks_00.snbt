@@ -1,0 +1,53 @@
+{
+  "id": "6725D8AB85252F74",
+  "filename": "lib_aeroworks_00",
+  "order_index": 34,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "aeroworks:black_wheel_module",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6E6F9113BDBF71D0",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "aeroworks:black_wheel_module",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "644D8EF44595167D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "68137C449EB332C3",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "aeroworks:stepper_servo",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F77E632E07AF227",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

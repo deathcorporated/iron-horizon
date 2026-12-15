@@ -1,0 +1,53 @@
+{
+  "id": "6053FC0CADA68ECE",
+  "filename": "lib_modularrouters_00",
+  "order_index": 41,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "modularrouters:activator_module",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "60A11ABD41496A66",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "modularrouters:activator_module",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "608D6DF6DA95CBF3",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "66FE207EC754C856",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "modularrouters:range_up_augment",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66C3D7F4446C5FBF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

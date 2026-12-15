@@ -1,0 +1,70 @@
+{
+  "id": "6AFD7F82318F56A6",
+  "filename": "lib_extendedae_00",
+  "order_index": 26,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "extendedae:active_formation_plane",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "62119CCA6B7AB1C3",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "extendedae:active_formation_plane",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67C8F4E2CC625569",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69B382033172C3F0",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "extendedae:ex_interface_part",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64F341FE6F540D30",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69C10C2BD51E1BB7",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "extendedae:wireless_hub",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "624B9BBE8833F513",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

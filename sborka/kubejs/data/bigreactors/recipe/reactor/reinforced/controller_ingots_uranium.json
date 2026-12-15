@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": {
+      "item": "bigreactors:reinforced_reactorcasing"
+    },
+    "D": {
+      "tag": "c:storage_blocks/diamond"
+    },
+    "R": {
+      "item": "pneumaticcraft:printed_circuit_board"
+    },
+    "X": {
+      "item": "gtceu:ev_sensor"
+    },
+    "Y": {
+      "tag": "c:ingots/uranium"
+    }
+  },
+  "pattern": [
+    "CXC",
+    "YDY",
+    "CRC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bigreactors:reinforced_reactorcontroller"
+  }
+}

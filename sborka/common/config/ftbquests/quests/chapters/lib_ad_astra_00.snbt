@@ -1,0 +1,223 @@
+{
+  "id": "638D8FB7CFED07B6",
+  "filename": "lib_ad_astra_00",
+  "order_index": 32,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "ad_astra:aeronos_cap",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "60B86E28A0AF0518",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "ad_astra:aeronos_cap",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6351E843DDA42CBA",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "60284895C534F8B9",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "ad_astra:cheese_block",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61E4DEBC614575F0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6475ED4BCCE7771B",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "ad_astra:deepslate_ice_shard_ore",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "67E8699E02C198C9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "651B1518BA9C2CF2",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "ad_astra:etrium_panel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D7054A29748DB8F",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65BE18EC36175B5D",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "ad_astra:glacio_stone_bricks",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61F8BA0B52641921",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "689F88C90BCE2A09",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "ad_astra:light_gray_flag",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A741F190E9930CD",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D50A59E819F6DC7",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "ad_astra:mercury_stone_brick_wall",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E5A5F3D7741DFAE",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "60C3A7C91EF6B111",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "ad_astra:ostrum_nugget",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D70BE1630B6BB86",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A12C3FF13BCAFED",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "ad_astra:polished_mercury_stone_slab",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E02ECFA38C4B2EC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6160EC51F16DD80B",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "ad_astra:small_lime_industrial_lamp",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6638DB6E394D831E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "63CE11E4708FD326",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "ad_astra:strophar_cap",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6DEEA670A1FCC2E5",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6F709B2D50DF61CB",
+      "x": 6.6,
+      "y": 1.65,
+      "icon": {
+        "id": "ad_astra:venus_stone_brick_wall",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A415AC65C66B069",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

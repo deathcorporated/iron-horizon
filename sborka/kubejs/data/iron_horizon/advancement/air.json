@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "kubejs:flight_computer"
+    },
+    "title": "Выше облаков",
+    "description": "Изготовьте бортовой компьютер для ракетного двигателя.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "kubejs:flight_computer"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "iron_horizon:control"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "67E26B5776569918",
+  "filename": "lib_aeronautics_00",
+  "order_index": 33,
+  "group": "6BF77BD1EC3C1D46",
+  "icon": {
+    "id": "aeronautics:adjustable_burner",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "680BF1BC5486E864",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "aeronautics:adjustable_burner",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "612E40AA38893DFB",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6627AA9249DACEBC",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "aeronautics:purple_envelope_encased_shaft",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6993B1C67EA25251",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

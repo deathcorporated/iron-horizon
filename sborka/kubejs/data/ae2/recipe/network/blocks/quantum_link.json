@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "ae2:quartz_glass"
+    },
+    "b": {
+      "item": "ae2:fluix_pearl"
+    },
+    "X": {
+      "item": "gtceu:iv_field_generator"
+    }
+  },
+  "pattern": [
+    "aba",
+    "bXb",
+    "aba"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:quantum_link"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "mekanism:alloys/atomic"
+    },
+    "C": {
+      "item": "gtceu:ev_robot_arm"
+    },
+    "R": {
+      "item": "mekanism:robit"
+    },
+    "S": {
+      "item": "mekanism:logistical_sorter"
+    },
+    "T": {
+      "item": "mekanism:teleportation_core"
+    },
+    "P": {
+      "item": "gtceu:ev_sensor"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "SRS",
+    "TPT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:digital_miner"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EME",
+    "PCP",
+    "EME"
+  ],
+  "key": {
+    "E": {
+      "item": "ae2:engineering_processor"
+    },
+    "M": {
+      "item": "mekanism:elite_control_circuit"
+    },
+    "P": {
+      "item": "gtceu:nano_processor"
+    },
+    "C": {
+      "item": "kubejs:control_unit"
+    }
+  },
+  "result": {
+    "id": "kubejs:flight_computer",
+    "count": 2
+  }
+}

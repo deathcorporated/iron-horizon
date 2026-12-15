@@ -1,0 +1,410 @@
+{
+  "id": "643363D8254C5698",
+  "filename": "lib_gtceu_09",
+  "order_index": 19,
+  "group": "6E2A77952BB24E54",
+  "icon": {
+    "id": "gtceu:active_transformer",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "69E44D34C9AEEC22",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:active_transformer",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6106FD8538FB0800",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "63DF76B15A0AB3F9",
+      "x": 1.65,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:bismuth_bronze_turbine_blade",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6205FD91C46A52B4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69820AF86B7A9663",
+      "x": 3.3,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:bronze_pipe_casing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65B42DBC23FCA397",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "630B44A3DC88A3D6",
+      "x": 4.949999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:chiseled_dark_concrete",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "658717B956627AD2",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "646E10D64A71E100",
+      "x": 6.6,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:creative_computation_provider",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62C6268B30B071BF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6BFEE7568ADBA7AD",
+      "x": 8.25,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:emerald_indicator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CE1FAD1E6C69FF6",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "694EC7E152DB6838",
+      "x": 9.899999999999999,
+      "y": 0.0,
+      "icon": {
+        "id": "gtceu:galena_indicator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E98CF83185B864F",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6FBBC83EDF39FE87",
+      "x": 0.0,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:heat_vent",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61B8A37CCF124E97",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6889F2DF27BE5FEC",
+      "x": 1.65,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:iron_minecart_wheels",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62E0F62F4F1DAA84",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "638E1D63E4269049",
+      "x": 3.3,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:large_wiremill",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BCCBDC8B09BE4D4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6EDCB2C86AC5A5C5",
+      "x": 4.949999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:machine_controller_cover",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65FAF61B626703FF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "63193FD6029E4945",
+      "x": 6.6,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:molybdenum_indicator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6AE38A7F45507CDB",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69F882D84A0B6103",
+      "x": 8.25,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:normal_pipe_extruder_mold",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65E7F8B5CB3AD511",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6C6323D033B5579F",
+      "x": 9.899999999999999,
+      "y": 1.65,
+      "icon": {
+        "id": "gtceu:platinum_lighter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6366AF15BA7E7B9E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "69D018DB8C264E75",
+      "x": 0.0,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:quark_matter_chestplate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6CD968F74219B432",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6FE8564FC35AC11A",
+      "x": 1.65,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:raw_galena",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "634BC8AF66AD145F",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "64D2ED58F50CE0E8",
+      "x": 3.3,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:raw_plutonium_239",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6DF5EDE075FB83F6",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6A988922044B41F7",
+      "x": 4.949999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:raw_wulfenite",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F5A72CA9C954CB1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6E9FC00EC39163F0",
+      "x": 6.6,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:rubber_fence",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A2C8F805BD1FB77",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6B01665C05CE5C0B",
+      "x": 8.25,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:sodalite_indicator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C3E7B2C5CB031A1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "628C3ADDAB78F1F3",
+      "x": 9.899999999999999,
+      "y": 3.3,
+      "icon": {
+        "id": "gtceu:steel_multiblock_tank",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65608B677CEFC8EE",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "65C6E1C8AF8D2571",
+      "x": 0.0,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:titanium_gearbox",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A40BA44497302C8",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    },
+    {
+      "id": "6D47CAE50EACE00B",
+      "x": 1.65,
+      "y": 4.949999999999999,
+      "icon": {
+        "id": "gtceu:uraninite_indicator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "676E372675DB4EC9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false
+}

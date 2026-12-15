@@ -1,0 +1,269 @@
+{
+  "id": "6BAF31E2D2DCF15A",
+  "filename": "00_map",
+  "order_index": 0,
+  "group": "",
+  "icon": {
+    "id": "kubejs:servo_drive",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6983F09A1CA16B8A",
+      "x": -2.0,
+      "y": 2.0,
+      "icon": {
+        "id": "minecraft:book",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62943B12097400C9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "optional": true
+    }
+  ],
+  "quest_links": [
+    {
+      "id": "660FBF18A1BA5B4E",
+      "linked_quest": "6F1D16A722C3B88E",
+      "x": 0.0,
+      "y": 0.0,
+      "size": 1.0
+    },
+    {
+      "id": "6C8E369DE1731724",
+      "linked_quest": "6D3E860CFA0C0080",
+      "x": 0.0,
+      "y": 2.0,
+      "size": 1.0
+    },
+    {
+      "id": "68288EFB373D49E7",
+      "linked_quest": "693F453A790AD0A4",
+      "x": 0.0,
+      "y": 4.0,
+      "size": 1.0
+    },
+    {
+      "id": "680A67B2A49CD2C9",
+      "linked_quest": "672126B3D7BDA4DE",
+      "x": 2.0,
+      "y": 2.0,
+      "size": 1.0
+    },
+    {
+      "id": "6E6A8B3BF719B9D7",
+      "linked_quest": "61F9E0564BBB5DAE",
+      "x": 4.0,
+      "y": 4.0,
+      "size": 1.0
+    },
+    {
+      "id": "681BE960D627864C",
+      "linked_quest": "6684D989CC3C79CE",
+      "x": 4.0,
+      "y": 0.0,
+      "size": 1.0
+    },
+    {
+      "id": "64D62036CC92EF4F",
+      "linked_quest": "602F535D0B184F43",
+      "x": 4.0,
+      "y": 2.0,
+      "size": 1.0
+    },
+    {
+      "id": "649B8E4058600398",
+      "linked_quest": "6EEC0A40D3559734",
+      "x": 6.0,
+      "y": 2.0,
+      "size": 1.0
+    },
+    {
+      "id": "6E06BB04BA157FA7",
+      "linked_quest": "682F36313D58C2BE",
+      "x": 6.0,
+      "y": 0.0,
+      "size": 1.0
+    },
+    {
+      "id": "681B2C4D3D2A05C8",
+      "linked_quest": "6288D5C949C42686",
+      "x": 8.0,
+      "y": 0.0,
+      "size": 1.0
+    },
+    {
+      "id": "6502A03E8C7F8124",
+      "linked_quest": "6F61D42519F0D160",
+      "x": 10.0,
+      "y": 1.0,
+      "size": 1.0
+    },
+    {
+      "id": "6D3D4F64F8D2EBAF",
+      "linked_quest": "639E33ECE63C90F9",
+      "x": 10.0,
+      "y": -1.0,
+      "size": 1.0
+    },
+    {
+      "id": "6C36D454D4A5FD0D",
+      "linked_quest": "6582CF14974077D8",
+      "x": 12.0,
+      "y": 0.0,
+      "size": 1.0
+    },
+    {
+      "id": "61478932B9786F4F",
+      "linked_quest": "68C95748C7C79327",
+      "x": 14.0,
+      "y": 0.0,
+      "size": 1.0
+    },
+    {
+      "id": "6FB3D7E3E56701AA",
+      "linked_quest": "6553A2A5C190D9B9",
+      "x": 6.0,
+      "y": 5.0,
+      "size": 1.0
+    },
+    {
+      "id": "6D482479BFE65681",
+      "linked_quest": "6F1628046FBC3D7A",
+      "x": 6.0,
+      "y": 7.0,
+      "size": 1.0
+    },
+    {
+      "id": "6EFA5F6FFEA8DF83",
+      "linked_quest": "64E95439C8060E43",
+      "x": 8.0,
+      "y": 5.0,
+      "size": 1.0
+    },
+    {
+      "id": "69EE5FDC644B7E3D",
+      "linked_quest": "60854FDFD5C1A7A4",
+      "x": 10.0,
+      "y": 3.0,
+      "size": 1.0
+    },
+    {
+      "id": "6E2AF05564A7C964",
+      "linked_quest": "6640B1875868C670",
+      "x": 12.0,
+      "y": 3.0,
+      "size": 1.0
+    },
+    {
+      "id": "62090E39DEBE65D0",
+      "linked_quest": "6DB031E0C3830303",
+      "x": 10.0,
+      "y": 6.0,
+      "size": 1.0
+    },
+    {
+      "id": "6D30C771F8A1574C",
+      "linked_quest": "685B3C064E558BEB",
+      "x": 12.0,
+      "y": 7.0,
+      "size": 1.0
+    },
+    {
+      "id": "65525E5BD2DA01D9",
+      "linked_quest": "6C1104F52BF37503",
+      "x": 12.0,
+      "y": 5.0,
+      "size": 1.0
+    },
+    {
+      "id": "6A4791597909B762",
+      "linked_quest": "6EC503A663A6C5B8",
+      "x": 14.0,
+      "y": 5.0,
+      "size": 1.0
+    },
+    {
+      "id": "68FECAD537294DA2",
+      "linked_quest": "628980548EB58125",
+      "x": 14.0,
+      "y": 7.0,
+      "size": 1.0
+    },
+    {
+      "id": "600D3DD5D217915F",
+      "linked_quest": "68DE65F020E37844",
+      "x": 16.0,
+      "y": 7.0,
+      "size": 1.0
+    },
+    {
+      "id": "6B33505B69BB32C4",
+      "linked_quest": "62B97280DC15CF38",
+      "x": 16.0,
+      "y": 5.0,
+      "size": 1.0
+    },
+    {
+      "id": "60A137716844776A",
+      "linked_quest": "6A43CE8D9BCD4C37",
+      "x": 14.0,
+      "y": 3.0,
+      "size": 1.0
+    },
+    {
+      "id": "65795B14B695DA52",
+      "linked_quest": "6F280CD246660AB9",
+      "x": 16.0,
+      "y": 3.0,
+      "size": 1.0
+    },
+    {
+      "id": "62284AAB527C5CB3",
+      "linked_quest": "644BD685DAF3E762",
+      "x": 18.0,
+      "y": 3.0,
+      "size": 1.0
+    },
+    {
+      "id": "699874A39282220E",
+      "linked_quest": "600D734EAE66FFB1",
+      "x": 16.0,
+      "y": 9.0,
+      "size": 1.0
+    },
+    {
+      "id": "67E92608395F51CB",
+      "linked_quest": "66702CB618018EEF",
+      "x": 18.0,
+      "y": 6.0,
+      "size": 1.0
+    },
+    {
+      "id": "6C79838B75C3CAAB",
+      "linked_quest": "65AC3B3EA977B18F",
+      "x": 20.0,
+      "y": 8.0,
+      "size": 1.0
+    },
+    {
+      "id": "6D6CB8D201E1FFC8",
+      "linked_quest": "6B01F2ECE86C962D",
+      "x": 21.0,
+      "y": 4.0,
+      "size": 1.0
+    }
+  ],
+  "images": [],
+  "default_quest_shape": "circle",
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_until_deps_visible": false,
+  "hide_quest_details_until_startable": false,
+  "hide_text_until_complete": false,
+  "autofocus_id": "6983F09A1CA16B8A"
+}

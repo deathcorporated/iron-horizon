@@ -1,0 +1,6 @@
+{
+  "item.kubejs.servo_drive": "Сервопривод",
+  "item.kubejs.control_unit": "Блок управления",
+  "item.kubejs.flight_computer": "Бортовой компьютер",
+  "item.kubejs.field_regulator": "Регулятор поля"
+}

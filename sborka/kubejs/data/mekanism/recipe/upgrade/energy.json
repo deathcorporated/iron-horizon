@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:dusts/gold"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "G": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "Z": {
+      "item": "pneumaticcraft:printed_circuit_board"
+    }
+  },
+  "pattern": [
+    " Z ",
+    "A#A",
+    " G "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:upgrade_energy"
+  }
+}
