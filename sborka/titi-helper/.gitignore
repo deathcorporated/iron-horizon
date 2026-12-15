@@ -1,0 +1,10 @@
+/.gradle/
+/build/
+/run-client/
+/run-server/
+/out/
+/.idea/
+*.iml
+
+# The stock Gradle launcher is build tooling, not a mod binary.
+!/gradle/wrapper/gradle-wrapper.jar

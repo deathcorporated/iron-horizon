@@ -18,7 +18,7 @@ import tomllib
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
-from zipfile import is_zipfile
+from zipfile import BadZipFile, ZipFile, is_zipfile
 
 ROOT = Path(__file__).resolve().parent
 PACK = tomllib.loads((ROOT / "pack.toml").read_text())
@@ -26,6 +26,8 @@ API = "https://api.modrinth.com/v2"
 MAVEN = "https://maven.neoforged.net/releases/net/neoforged/neoforge"
 AGENT = "IndustrialMinecraftPack/1.0 (local modpack installer)"
 SIDES = {"both": {"server", "client"}, "server": {"server"}, "client": {"client"}}
+TITI_MOD_ID = "ironhorizon_titi"
+TITI_FILENAME = re.compile(r"ironhorizon_titi-[0-9]+\.[0-9]+\.[0-9]+(?:[-.][A-Za-z0-9.-]+)?\.jar\Z")
 
 
 def request(url):
@@ -279,7 +281,56 @@ def install_lock():
         yield
 
 
-def install(java):
+def inspect_titi_jar(path):
+    if (path.is_symlink() or not path.is_file() or not TITI_FILENAME.fullmatch(path.name)
+            or path.stat().st_size > 16 * 1024 * 1024):
+        raise ValueError("Укажите обычный JAR Чепухи из build/libs (до 16 МиБ).")
+    try:
+        with ZipFile(path) as archive:
+            name = "META-INF/neoforge.mods.toml"
+            member = archive.getinfo(name)
+            if archive.namelist().count(name) != 1 or member.file_size > 16 * 1024:
+                raise ValueError("Недопустимый размер или дубликат метаданных мода.")
+            modinfo = tomllib.loads(archive.read(member).decode("utf-8"))
+    except (BadZipFile, KeyError, UnicodeError) as error:
+        raise ValueError("В JAR Чепухи отсутствуют метаданные NeoForge.") from error
+    entries = modinfo.get("mods", [])
+    if modinfo.get("modLoader") != "javafml" or [entry.get("modId") for entry in entries] != [TITI_MOD_ID]:
+        raise ValueError("Указанный JAR не является модом Чепухи.")
+    deps = modinfo.get("dependencies", {}).get(TITI_MOD_ID, [])
+    required = {dep.get("modId"): dep.get("versionRange") for dep in deps
+                if dep.get("type") == "required" and dep.get("side") == "BOTH"}
+    if required.get("minecraft") != f"[{PACK['minecraft']}]" or required.get("neoforge") != f"[{PACK['neoforge']}]":
+        raise ValueError("JAR Чепухи не подходит к версиям Minecraft и NeoForge сборки.")
+    return {"filename": path.name, "sha512": digest(path)}
+
+
+def copy_titi(path, expected, wanted):
+    if (not isinstance(expected, dict) or not isinstance(expected.get("filename"), str)
+            or not TITI_FILENAME.fullmatch(expected["filename"])
+            or not isinstance(expected.get("sha512"), str)
+            or not re.fullmatch(r"[a-f0-9]{128}", expected["sha512"])):
+        raise ValueError("Повреждена запись Чепухи в pack.lock.json.")
+    filename, checksum = expected["filename"], expected["sha512"]
+    targets = [ROOT / side / "mods" / filename for side in sorted(wanted)]
+    for target in targets:
+        if target.is_symlink():
+            raise ValueError(f"Отказываюсь устанавливать мод через ссылку: {target}")
+        if target.exists() and (not target.is_file() or digest(target) != checksum):
+            raise ValueError(f"JAR Чепухи уже существует с другой SHA-512: {target}")
+        if not target.exists() and path is None:
+            raise ValueError("Не хватает записанного JAR Чепухи. Передайте этот же JAR через --titi-jar.")
+    for side, target in zip(sorted(wanted), targets):
+        if not target.exists():
+            copy_file(path, target)
+            if digest(target) != checksum:
+                target.unlink(missing_ok=True)
+                raise ValueError("Исходный JAR изменился во время копирования.")
+        wanted[side].add(("mods", filename))
+
+
+def install(java, titi_jar=None):
+    local_titi = inspect_titi_jar(titi_jar) if titi_jar is not None else None
     ready = ROOT / "server" / ".pack-ready"
     ready.unlink(missing_ok=True)
     fingerprint = hashlib.sha256((ROOT / "pack.toml").read_bytes()).hexdigest()
@@ -289,6 +340,11 @@ def install(java):
         if lock["manifest_sha256"] != fingerprint:
             raise ValueError("pack.toml изменён. Для нового состава используйте отдельную копию папки.")
         files = lock["files"]
+        locked_titi = lock.get("local_titi")
+        if locked_titi is not None:
+            if local_titi is not None and local_titi != locked_titi:
+                raise ValueError("Чепуха уже закреплена в профиле. Для другой версии используйте отдельную копию.")
+            local_titi = locked_titi
     else:
         files = resolve()
 
@@ -333,7 +389,10 @@ def install(java):
             wanted[side].add((entry["dest"], filename))
     for side in wanted:
         existing = {p.name for p in (ROOT / side / "mods").glob("*.jar")}
-        extra = sorted(existing - {name for dest, name in wanted[side] if dest == "mods"})
+        allowed = {name for dest, name in wanted[side] if dest == "mods"}
+        if isinstance(local_titi, dict) and isinstance(local_titi.get("filename"), str):
+            allowed.add(local_titi["filename"])
+        extra = sorted(existing - allowed)
         if extra:
             raise ValueError(f"{side}/mods содержит сторонние JAR: {', '.join(extra)}")
 
@@ -355,6 +414,9 @@ def install(java):
                 raise ValueError(f"Файл уже существует с другой SHA-512: {destination}")
             if not destination.exists():
                 copy_file(source, destination)
+
+    if local_titi is not None:
+        copy_titi(titi_jar, local_titi, wanted)
 
     for folder, sides in [("kubejs", wanted), ("client-overrides", ["client"]), ("common", wanted)]:
         base = ROOT / folder
@@ -388,9 +450,10 @@ def install(java):
     eula = server / "eula.txt"
     if not eula.exists():
         save_text(eula, "# https://aka.ms/MinecraftEULA\neula=false\n")
-    save_text(lock_path, json.dumps(
-        {"manifest_sha256": fingerprint, "files": files}, ensure_ascii=False, indent=2
-    ) + "\n")
+    payload = {"manifest_sha256": fingerprint, "files": files}
+    if local_titi is not None:
+        payload["local_titi"] = local_titi
+    save_text(lock_path, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     save_text(ready, neo + "\n")
     print(f"Готово: {len(wanted['server'])} серверных и {len(wanted['client'])} клиентских файлов.")
 
@@ -399,8 +462,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=["plan", "install"])
     parser.add_argument("--java", default="java", help="путь к Java 21")
+    parser.add_argument("--titi-jar", type=Path, help="локальный NeoForge JAR Чепухи для клиента и сервера")
     args = parser.parse_args()
     if args.command == "plan":
+        if args.titi_jar is not None:
+            parser.error("--titi-jar используется только с install.")
         print(f"Minecraft {PACK['minecraft']} / NeoForge {PACK['neoforge']}")
         for mod in PACK["mods"]:
             source = mod.get("url") or (f"https://modrinth.com/project/{mod['mr']}" if mod.get("mr") else cf_page(mod))
@@ -408,7 +474,7 @@ def main():
         return
     try:
         with install_lock():
-            install(args.java)
+            install(args.java, args.titi_jar)
     except (OSError, ValueError, subprocess.SubprocessError) as error:
         sys.exit(f"Сборка остановлена: {error}")
 

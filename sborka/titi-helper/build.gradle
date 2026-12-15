@@ -1,0 +1,61 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+group = 'net.ironhorizon.titi'
+version = providers.gradleProperty('mod_version').get()
+
+base {
+    archivesName = 'ironhorizon_titi'
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+neoForge {
+    version = project.property('neoforge_version')
+
+    // Independent development profiles. They do not use or change the modpack's worlds.
+    runs {
+        client {
+            client()
+            gameDirectory = project.file('run-client')
+        }
+        server {
+            server()
+            gameDirectory = project.file('run-server')
+            programArguments.add('--nogui')
+        }
+    }
+
+    mods {
+        ironhorizon_titi {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release.set(21)
+}
+
+def metadata = [
+    mod_version: project.property('mod_version'),
+    minecraft_version: project.property('minecraft_version'),
+    neoforge_version: project.property('neoforge_version')
+]
+tasks.named('processResources') {
+    inputs.properties(metadata)
+    filteringCharset = 'UTF-8'
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand(metadata)
+    }
+}
+
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

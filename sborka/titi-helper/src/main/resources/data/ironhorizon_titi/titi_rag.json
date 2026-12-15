@@ -1,0 +1,911 @@
+{
+  "schema": 1,
+  "stages": [
+    {
+      "id": "andesite_alloy",
+      "topicId": "early_progression",
+      "title": "Андезитовый сплав",
+      "questId": "6A11C14E83D1B159",
+      "item": "create:andesite_alloy",
+      "requires": [],
+      "questRequires": [],
+      "branch": "start",
+      "priority": 0,
+      "mods": [
+        "create"
+      ],
+      "hints": [
+        "Подготовьте андезитовый сплав для валов, корпусов и первых станков Create. Актуальный рецепт проверьте в JEI.",
+        "Возьмите один андезитовый сплав в инвентарь и проверьте одноимённый этап в FTB Quests."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/01_start.snbt#quest.6A11C14E83D1B159",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6A11C14E83D1B159.quest_desc",
+        "pack.toml#mods"
+      ]
+    },
+    {
+      "id": "precision_mechanism",
+      "topicId": "precision_mechanism",
+      "title": "Точный механизм",
+      "questId": "6F1D16A722C3B88E",
+      "item": "create:precision_mechanism",
+      "requires": [
+        "andesite_alloy"
+      ],
+      "questRequires": [
+        "68555CF5BCBABECE",
+        "68EED62E258D23A0"
+      ],
+      "branch": "start",
+      "priority": 1,
+      "mods": [
+        "create",
+        "gtceu"
+      ],
+      "hints": [
+        "Штампуйте золотые листы прессом Create. В JEI откройте последовательную сборку «Точного механизма».",
+        "Разведите подачу деталей к механическим рукам и возвращайте заготовку на начало линии на нужное число проходов."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/01_start.snbt#quest.6F1D16A722C3B88E",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6F1D16A722C3B88E.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#precision_mechanism"
+      ]
+    },
+    {
+      "id": "steel_component",
+      "topicId": "steel_component",
+      "title": "Стальной компонент",
+      "questId": "6D3E860CFA0C0080",
+      "item": "immersiveengineering:component_steel",
+      "requires": [],
+      "questRequires": [
+        "6BCCB511C6CBF559"
+      ],
+      "branch": "start",
+      "priority": 2,
+      "mods": [
+        "immersiveengineering",
+        "gtceu"
+      ],
+      "hints": [
+        "Поставьте коксовую печь Immersive Engineering и отводите креозот. Кокс и железо отправьте в отдельную доменную печь.",
+        "Оставьте два стальных компонента на каждую партию сервоприводов."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/01_start.snbt#quest.6D3E860CFA0C0080",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6D3E860CFA0C0080.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#steel_component"
+      ]
+    },
+    {
+      "id": "lv_motor",
+      "topicId": "early_progression",
+      "title": "Электромотор LV",
+      "questId": "693F453A790AD0A4",
+      "item": "gtceu:lv_electric_motor",
+      "requires": [],
+      "questRequires": [
+        "6618D815A0214B13"
+      ],
+      "branch": "gregtech",
+      "priority": 3,
+      "mods": [
+        "gtceu"
+      ],
+      "hints": [
+        "Подготовьте резину для изоляции и детали по рецепту мотора LV. Отдельно отложите моторы для станков и сервоприводов."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/01_start.snbt#quest.693F453A790AD0A4",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.693F453A790AD0A4.quest_desc",
+        "pack.toml#mods"
+      ]
+    },
+    {
+      "id": "servo_drive",
+      "topicId": "servo_drive",
+      "title": "Первая общая линия",
+      "questId": "672126B3D7BDA4DE",
+      "item": "kubejs:servo_drive",
+      "requires": [
+        "precision_mechanism",
+        "steel_component",
+        "lv_motor"
+      ],
+      "questRequires": [
+        "6F1D16A722C3B88E",
+        "6D3E860CFA0C0080",
+        "693F453A790AD0A4"
+      ],
+      "branch": "start",
+      "priority": 4,
+      "mods": [
+        "kubejs",
+        "create",
+        "immersiveengineering",
+        "gtceu"
+      ],
+      "hints": [
+        "Соберите два точных механизма Create, два стальных компонента и один мотор LV. Рецепт даёт четыре сервопривода.",
+        "Для мотора LV начните с квеста «Резина и изоляция». Готовые сервоприводы оставьте для блоков управления и рам двигателя."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/01_start.snbt#quest.672126B3D7BDA4DE",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.672126B3D7BDA4DE.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#servo_drive",
+        "kubejs/data/iron_horizon/recipe/servo_drive.json#result"
+      ]
+    },
+    {
+      "id": "lv_assembler",
+      "topicId": "mv_sensor",
+      "title": "Сборщик LV",
+      "questId": "620BCFF02EF8ECA8",
+      "item": "gtceu:lv_assembler",
+      "requires": [
+        "lv_motor"
+      ],
+      "questRequires": [
+        "6B31A1E8E15377F1",
+        "6A28CA6238A9B024"
+      ],
+      "branch": "gregtech",
+      "priority": 5,
+      "mods": [
+        "gtceu"
+      ],
+      "hints": [
+        "От паровой турбины LV запитайте проволочный и гибочный станки. Затем соберите сборщик LV.",
+        "Оставьте место для подвода расплавов и смены программируемой схемы."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/02_gt.snbt#quest.620BCFF02EF8ECA8",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.620BCFF02EF8ECA8.quest_desc",
+        "pack.toml#mods"
+      ]
+    },
+    {
+      "id": "mv_sensor",
+      "topicId": "mv_sensor",
+      "title": "Датчик MV",
+      "questId": "61F9E0564BBB5DAE",
+      "item": "gtceu:mv_sensor",
+      "requires": [
+        "lv_assembler"
+      ],
+      "questRequires": [
+        "60AD078F4DE1F875"
+      ],
+      "branch": "gregtech",
+      "priority": 6,
+      "mods": [
+        "gtceu"
+      ],
+      "hints": [
+        "После сборщика LV подготовьте нагревательные катушки из этапа «Первые катушки». Соберите электродоменную печь.",
+        "Выплавьте алюминий и подготовьте схемы следующего уровня. Соберите корпус MV, затем откройте рецепт датчика."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/02_gt.snbt#quest.61F9E0564BBB5DAE",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.61F9E0564BBB5DAE.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#mv_sensor"
+      ]
+    },
+    {
+      "id": "printed_circuit_board",
+      "topicId": "printed_circuit_board",
+      "title": "Готовая печатная плата",
+      "questId": "6684D989CC3C79CE",
+      "item": "pneumaticcraft:printed_circuit_board",
+      "requires": [],
+      "questRequires": [
+        "63D8658CF0B35BD5"
+      ],
+      "branch": "electronics",
+      "priority": 7,
+      "mods": [
+        "pneumaticcraft"
+      ],
+      "hints": [
+        "Запитайте барокамеру компрессором PneumaticCraft и подготовьте заготовку платы.",
+        "Пройдите этапы УФ-засветки и травления, затем соберите готовую плату. Рецепты этапов есть в JEI."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/03_electronics.snbt#quest.6684D989CC3C79CE",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6684D989CC3C79CE.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#printed_circuit_board"
+      ]
+    },
+    {
+      "id": "control_unit",
+      "topicId": "control_unit",
+      "title": "Блок управления",
+      "questId": "6EEC0A40D3559734",
+      "item": "kubejs:control_unit",
+      "requires": [
+        "servo_drive",
+        "mv_sensor",
+        "printed_circuit_board"
+      ],
+      "questRequires": [
+        "672126B3D7BDA4DE",
+        "61F9E0564BBB5DAE",
+        "602F535D0B184F43",
+        "6684D989CC3C79CE"
+      ],
+      "branch": "electronics",
+      "priority": 8,
+      "mods": [
+        "kubejs",
+        "pneumaticcraft",
+        "ae2",
+        "gtceu"
+      ],
+      "hints": [
+        "Сделайте логический процессор в высекателе AE2. Добавьте две печатные платы PneumaticCraft, датчик MV и сервопривод.",
+        "Одна сборка даёт четыре блока управления. Оставьте запас для бортового компьютера и регулятора поля."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/03_electronics.snbt#quest.6EEC0A40D3559734",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6EEC0A40D3559734.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#control_unit",
+        "kubejs/data/iron_horizon/recipe/control_unit.json#result"
+      ]
+    },
+    {
+      "id": "hv_hull",
+      "topicId": "nano_processor",
+      "title": "Корпус HV",
+      "questId": "61ED22E9FF84B0CB",
+      "item": "gtceu:hv_machine_hull",
+      "requires": [
+        "lv_assembler"
+      ],
+      "questRequires": [
+        "69C5D3981B60DA6C"
+      ],
+      "branch": "gregtech",
+      "priority": 9,
+      "mods": [
+        "gtceu"
+      ],
+      "hints": [
+        "После MV подготовьте нержавеющую сталь и корпус HV. Спланируйте кабели и питание нового уровня.",
+        "HV нужен для перехода к чистой комнате и линии охлаждения слитков."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/02_gt.snbt#quest.61ED22E9FF84B0CB",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.61ED22E9FF84B0CB.quest_desc",
+        "pack.toml#mods"
+      ]
+    },
+    {
+      "id": "nano_processor",
+      "topicId": "nano_processor",
+      "title": "Нанопроцессор",
+      "questId": "64E95439C8060E43",
+      "item": "gtceu:nano_processor",
+      "requires": [
+        "hv_hull"
+      ],
+      "questRequires": [
+        "6553A2A5C190D9B9",
+        "6F1628046FBC3D7A"
+      ],
+      "branch": "gregtech",
+      "priority": 10,
+      "mods": [
+        "gtceu"
+      ],
+      "hints": [
+        "Подготовьте кремниевый кристалл и нарежьте пластины. Соберите чистую комнату и проверьте условия рецепта нанопроцессора."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/06_gt_high.snbt#quest.64E95439C8060E43",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.64E95439C8060E43.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#nano_processor"
+      ]
+    },
+    {
+      "id": "quantum_processor",
+      "topicId": "field_regulator",
+      "title": "Квантовый процессор",
+      "questId": "6DB031E0C3830303",
+      "item": "gtceu:quantum_processor",
+      "requires": [
+        "nano_processor"
+      ],
+      "questRequires": [
+        "64E95439C8060E43",
+        "6FF3C7D42687A36B"
+      ],
+      "branch": "gregtech",
+      "priority": 11,
+      "mods": [
+        "gtceu"
+      ],
+      "hints": [
+        "После корпуса HV пройдите вакуумное охлаждение, титановые пластины и корпус EV. Параллельно готовьте нанопроцессоры.",
+        "Квантовые процессоры понадобятся для ядра виверны и регулятора поля; оставьте запас на квантовые сборки."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/06_gt_high.snbt#quest.6DB031E0C3830303",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6DB031E0C3830303.quest_desc",
+        "pack.toml#mods",
+        "kubejs/data/draconicevolution/recipe/components/wyvern_core.json#result",
+        "kubejs/data/iron_horizon/recipe/field_regulator.json#result"
+      ]
+    },
+    {
+      "id": "luv_hull",
+      "topicId": "chaotic_core",
+      "title": "Корпус LuV",
+      "questId": "6C742295AFBDB49C",
+      "item": "gtceu:luv_machine_hull",
+      "requires": [
+        "hv_hull"
+      ],
+      "questRequires": [
+        "6B523AC7C4677F48"
+      ],
+      "branch": "gregtech",
+      "priority": 12,
+      "mods": [
+        "gtceu"
+      ],
+      "hints": [
+        "От EV перейдите к вольфрамовой стали и корпусу IV. Подготовьте сборочную линию перед корпусом LuV.",
+        "Разведите два направления: манипуляторы и генераторы поля LuV отдельно, процессоры Wetware отдельно."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/06_gt_high.snbt#quest.6C742295AFBDB49C",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6C742295AFBDB49C.quest_desc",
+        "pack.toml#mods"
+      ]
+    },
+    {
+      "id": "wyvern_core",
+      "topicId": "wyvern_core",
+      "title": "Ядро виверны",
+      "questId": "6EC503A663A6C5B8",
+      "item": "draconicevolution:wyvern_core",
+      "requires": [
+        "steel_component",
+        "quantum_processor"
+      ],
+      "questRequires": [
+        "6640B1875868C670",
+        "6C1104F52BF37503",
+        "6DB031E0C3830303",
+        "685B3C064E558BEB"
+      ],
+      "branch": "finale",
+      "priority": 13,
+      "mods": [
+        "draconicevolution",
+        "extendedcrafting",
+        "gtceu"
+      ],
+      "hints": [
+        "Подготовьте дракониевые ядра, квантовые процессоры и пластины вольфрамовой стали. Откройте рецепт ядра виверны на столе 5×5.",
+        "Для будущего синтеза соберите базовые инжекторы и центр синтеза. Рецепт на столе 5×5 даёт два базовых инжектора."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/08_end.snbt#quest.6EC503A663A6C5B8",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6EC503A663A6C5B8.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#wyvern_core",
+        "kubejs/data/draconicevolution/recipe/components/wyvern_core.json#result",
+        "kubejs/data/draconicevolution/recipe/machines/basic_crafting_injector.json#result"
+      ]
+    },
+    {
+      "id": "awakened_core",
+      "topicId": "awakened_core",
+      "title": "Пробуждённое ядро",
+      "questId": "62B97280DC15CF38",
+      "item": "draconicevolution:awakened_core",
+      "requires": [
+        "precision_mechanism",
+        "printed_circuit_board",
+        "wyvern_core"
+      ],
+      "questRequires": [
+        "6C9121C4F97BDDCE",
+        "6EC503A663A6C5B8",
+        "68DE65F020E37844",
+        "628980548EB58125"
+      ],
+      "branch": "finale",
+      "priority": 14,
+      "mods": [
+        "draconicevolution",
+        "gtceu"
+      ],
+      "hints": [
+        "Поставьте центр синтеза и инжекторы виверны. Для синтеза нужны генератор поля IV и квантовая сборка.",
+        "Отложите четыре ядра виверны и четыре слитка пробуждённого дракония. Используйте звезду Нижнего мира как катализатор."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/08_end.snbt#quest.62B97280DC15CF38",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.62B97280DC15CF38.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#awakened_core",
+        "kubejs/data/draconicevolution/recipe/components/awakened_core.json#result"
+      ]
+    },
+    {
+      "id": "extreme_crafting",
+      "topicId": "extreme_crafting",
+      "title": "Экстремальный верстак",
+      "questId": "644BD685DAF3E762",
+      "item": "avaritia:extreme_crafting_table",
+      "requires": [
+        "luv_hull",
+        "awakened_core"
+      ],
+      "questRequires": [
+        "6F280CD246660AB9",
+        "6854214618F5BE02",
+        "62B97280DC15CF38",
+        "6044068D52AAF723",
+        "69D9EDC311E0FA7A"
+      ],
+      "branch": "finale",
+      "priority": 15,
+      "mods": [
+        "avaritia",
+        "extendedcrafting",
+        "draconicevolution",
+        "gtceu"
+      ],
+      "hints": [
+        "Пройдите столы Extended Crafting 5×5, 7×7 и 9×9. Экстремальный верстак Avaritia собирается на столе 9×9.",
+        "Запасите 18 слитков матрицы, четыре пробуждённых ядра, четыре манипулятора LuV и два квантовых компьютера.",
+        "В центр 9×9 положите дважды сжатый верстак. Раскладку деталей сверьте в JEI."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/08_end.snbt#quest.644BD685DAF3E762",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.644BD685DAF3E762.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#extreme_crafting",
+        "kubejs/data/avaritia/recipe/extreme_crafting_table.json#result"
+      ]
+    },
+    {
+      "id": "chaotic_core",
+      "topicId": "chaotic_core",
+      "title": "Хаотическое ядро",
+      "questId": "66702CB618018EEF",
+      "item": "draconicevolution:chaotic_core",
+      "requires": [
+        "luv_hull",
+        "awakened_core"
+      ],
+      "questRequires": [
+        "66F654912AF8C40F",
+        "62B97280DC15CF38",
+        "6C6F123CACC02BAE",
+        "600D734EAE66FFB1"
+      ],
+      "branch": "finale",
+      "priority": 16,
+      "mods": [
+        "draconicevolution",
+        "gtceu"
+      ],
+      "hints": [
+        "Перейдите на пробуждённые инжекторы. Подготовьте генератор поля LuV и биопроцессор Wetware.",
+        "Нужны четыре пробуждённых ядра, четыре слитка пробуждённого дракония и пять крупных осколков хаоса с учётом катализатора."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/08_end.snbt#quest.66702CB618018EEF",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.66702CB618018EEF.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#chaotic_core",
+        "kubejs/data/draconicevolution/recipe/components/chaotic_core.json#result"
+      ]
+    },
+    {
+      "id": "infinity_ingot",
+      "topicId": "infinity_ingot",
+      "title": "Слиток бесконечности",
+      "questId": "6B01F2ECE86C962D",
+      "item": "avaritia:infinity_ingot",
+      "requires": [
+        "extreme_crafting",
+        "chaotic_core"
+      ],
+      "questRequires": [
+        "6C7647127C495662",
+        "660089EBF5534FF4",
+        "66702CB618018EEF",
+        "65AC3B3EA977B18F",
+        "69D9EDC311E0FA7A"
+      ],
+      "branch": "finale",
+      "priority": 17,
+      "mods": [
+        "avaritia",
+        "draconicevolution",
+        "gtceu"
+      ],
+      "hints": [
+        "В экстремальном верстаке на один слиток нужны 24 нейтрония, 10 слитков матрицы и 11 катализаторов бесконечности.",
+        "Завершите две параллельные линии: хаотическое ядро Draconic Evolution и мейнфрейм Wetware GregTech."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/08_end.snbt#quest.6B01F2ECE86C962D",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6B01F2ECE86C962D.quest_desc",
+        "pack.toml#mods",
+        "kubejs/data/avaritia/recipe/infinity_ingot.json#result"
+      ]
+    },
+    {
+      "id": "wind_power",
+      "topicId": "precision_mechanism",
+      "title": "Энергия ветра",
+      "questId": "65D599E90AE081AD",
+      "item": "mekanismgenerators:wind_generator",
+      "requires": [
+        "precision_mechanism"
+      ],
+      "questRequires": [
+        "6F1D16A722C3B88E"
+      ],
+      "branch": "power",
+      "priority": 18,
+      "mods": [
+        "mekanismgenerators",
+        "mekanism",
+        "create"
+      ],
+      "hints": [
+        "Отложите точный механизм на ветрогенератор Mekanism. По карте завода пассивная выработка в сборке снижена."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/05_power.snbt#quest.65D599E90AE081AD",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.65D599E90AE081AD.quest_desc",
+        "pack.toml#mods",
+        "kubejs/data/mekanismgenerators/recipe/generator/wind.json#result"
+      ]
+    },
+    {
+      "id": "me_controller",
+      "topicId": "me_controller",
+      "title": "ME-контроллер",
+      "questId": "677E2F8713053905",
+      "item": "ae2:controller",
+      "requires": [
+        "printed_circuit_board"
+      ],
+      "questRequires": [
+        "6684D989CC3C79CE",
+        "6001EF64BE9E01AA"
+      ],
+      "branch": "logistics",
+      "priority": 19,
+      "mods": [
+        "ae2",
+        "pneumaticcraft"
+      ],
+      "hints": [
+        "Подготовьте ячейку 1k, дисковод и терминал. В рецепт ME-контроллера входит печатная плата PneumaticCraft.",
+        "Для автокрафта пройдите этапы вычислительного блока, молекулярного сборщика и поставщика шаблонов."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/04_auto.snbt#quest.677E2F8713053905",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.677E2F8713053905.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#me_controller",
+        "kubejs/data/ae2/recipe/network/blocks/controller.json#result"
+      ]
+    },
+    {
+      "id": "first_pattern",
+      "topicId": "me_controller",
+      "title": "Первый шаблон",
+      "questId": "68E9A858D541EE28",
+      "item": "ae2:pattern_provider",
+      "requires": [
+        "mv_sensor",
+        "me_controller"
+      ],
+      "questRequires": [
+        "69304922E1D7CAC9",
+        "62DB78CCE54996AD"
+      ],
+      "branch": "logistics",
+      "priority": 20,
+      "mods": [
+        "ae2",
+        "gtceu"
+      ],
+      "hints": [
+        "Для автокрафта подключите вычислительный блок с датчиком MV и молекулярный сборщик с манипулятором MV.",
+        "Загрузите простой шаблон через поставщик шаблонов. Проверьте заказ с терминала перед автоматизацией сервоприводов."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/04_auto.snbt#quest.68E9A858D541EE28",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.68E9A858D541EE28.quest_desc",
+        "pack.toml#mods",
+        "kubejs/data/ae2/recipe/network/crafting/cpu_crafting_unit.json#result",
+        "kubejs/data/ae2/recipe/network/crafting/molecular_assembler.json#result"
+      ]
+    },
+    {
+      "id": "field_regulator",
+      "topicId": "field_regulator",
+      "title": "Регулятор поля",
+      "questId": "6748CE5BBAD37B90",
+      "item": "kubejs:field_regulator",
+      "requires": [
+        "control_unit",
+        "quantum_processor"
+      ],
+      "questRequires": [
+        "6DB031E0C3830303",
+        "61031CCCC6711ED9",
+        "6EEC0A40D3559734",
+        "68E048D71A624348"
+      ],
+      "branch": "electronics",
+      "priority": 21,
+      "mods": [
+        "kubejs",
+        "gtceu",
+        "mekanism"
+      ],
+      "hints": [
+        "Возьмите квантовый процессор, два излучателя EV, блок управления и атомный сплав Mekanism. Выход: четыре регулятора поля.",
+        "Не путайте регулятор поля с генератором поля IV из GregTech. Это разные детали."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/06_gt_high.snbt#quest.6748CE5BBAD37B90",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6748CE5BBAD37B90.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#field_regulator",
+        "kubejs/data/iron_horizon/recipe/field_regulator.json#result"
+      ]
+    },
+    {
+      "id": "reactor_nitro",
+      "topicId": "field_regulator",
+      "title": "Реактор Nitro",
+      "questId": "63F4314B7629C57D",
+      "item": "powah:reactor_nitro",
+      "requires": [
+        "field_regulator"
+      ],
+      "questRequires": [
+        "6F08DE08ADACFC86",
+        "6748CE5BBAD37B90"
+      ],
+      "branch": "power",
+      "priority": 22,
+      "mods": [
+        "powah",
+        "gtceu",
+        "kubejs"
+      ],
+      "hints": [
+        "Начните со сферы Powah и стартового реактора с датчиком MV. Уровни улучшений сверьте в JEI.",
+        "На переходе со Spirited к Nitro подготовьте регулятор поля; это не генератор поля IV."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/05_power.snbt#quest.63F4314B7629C57D",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.63F4314B7629C57D.quest_desc",
+        "pack.toml#mods",
+        "kubejs/data/powah/recipe/crafting/reactor_starter.json#result",
+        "kubejs/data/powah/recipe/crafting/reactor_nitro.json#result"
+      ]
+    },
+    {
+      "id": "propeller_bearing",
+      "topicId": "general",
+      "title": "Подшипник винта",
+      "questId": "6CAC67FFF915CCD0",
+      "item": "aeronautics:propeller_bearing",
+      "requires": [
+        "andesite_alloy"
+      ],
+      "questRequires": [
+        "63FEFB8630A9EE5A"
+      ],
+      "branch": "space",
+      "priority": 23,
+      "mods": [
+        "create",
+        "aeronautics"
+      ],
+      "hints": [
+        "Начните с деревянного винта и подшипника Aeronautics. Проверьте направление вращения на стенде.",
+        "Дирижабль и ракета Ad Astra относятся к разным веткам карты. Для ракеты ищите этап «Верстак NASA»."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/07_sky.snbt#quest.6CAC67FFF915CCD0",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6CAC67FFF915CCD0.quest_desc",
+        "pack.toml#mods"
+      ]
+    },
+    {
+      "id": "flight_computer",
+      "topicId": "flight_computer",
+      "title": "Бортовой компьютер",
+      "questId": "6F61D42519F0D160",
+      "item": "kubejs:flight_computer",
+      "requires": [
+        "control_unit",
+        "nano_processor"
+      ],
+      "questRequires": [
+        "64E95439C8060E43",
+        "6EEC0A40D3559734",
+        "6288D5C949C42686",
+        "682F36313D58C2BE"
+      ],
+      "branch": "space",
+      "priority": 24,
+      "mods": [
+        "kubejs",
+        "ae2",
+        "mekanism",
+        "gtceu",
+        "ad_astra"
+      ],
+      "hints": [
+        "На два компьютера нужны четыре инженерных процессора AE2, две элитные схемы Mekanism, два нанопроцессора и блок управления.",
+        "Бортовой компьютер идёт в стальной двигатель Ad Astra. Отдельно подготовьте раму двигателя."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/07_sky.snbt#quest.6F61D42519F0D160",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.6F61D42519F0D160.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#flight_computer",
+        "kubejs/data/iron_horizon/recipe/flight_computer.json#result",
+        "kubejs/data/ad_astra/recipe/steel_engine.json#result"
+      ]
+    },
+    {
+      "id": "first_rocket",
+      "topicId": "first_rocket",
+      "title": "Первая ракета",
+      "questId": "68C95748C7C79327",
+      "item": "ad_astra:tier_1_rocket",
+      "requires": [
+        "flight_computer"
+      ],
+      "questRequires": [
+        "6582CF14974077D8",
+        "6AAE7BCCF2CEF2CF",
+        "6BB59B4ED6171745",
+        "6D29C11DAE5E50FF"
+      ],
+      "branch": "space",
+      "priority": 25,
+      "mods": [
+        "ad_astra",
+        "kubejs"
+      ],
+      "hints": [
+        "Подготовьте стальной двигатель, обтекатель и оперение. Остальные детали сверьте в JEI и соберите ракету на верстаке NASA.",
+        "Перед игровым вылетом подготовьте площадку, скафандр, кислород, топливо и запас на возвращение."
+      ],
+      "sources": [
+        "common/config/ftbquests/quests/chapters/07_sky.snbt#quest.68C95748C7C79327",
+        "common/config/ftbquests/quests/lang/ru_ru.snbt#quest.68C95748C7C79327.quest_desc",
+        "pack.toml#mods",
+        "titi-helper/src/main/resources/data/ironhorizon_titi/titi_guide.json#first_rocket",
+        "kubejs/data/ad_astra/recipe/engine_frame.json#result",
+        "kubejs/data/ad_astra/recipe/steel_engine.json#result"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "factory",
+      "title": "Завод от деталей до автокрафта",
+      "stages": [
+        "andesite_alloy",
+        "precision_mechanism",
+        "steel_component",
+        "lv_motor",
+        "servo_drive",
+        "lv_assembler",
+        "mv_sensor",
+        "printed_circuit_board",
+        "control_unit",
+        "me_controller",
+        "first_pattern"
+      ]
+    },
+    {
+      "id": "gregtech",
+      "title": "GregTech от LV до LuV",
+      "stages": [
+        "lv_motor",
+        "lv_assembler",
+        "mv_sensor",
+        "hv_hull",
+        "nano_processor",
+        "quantum_processor",
+        "luv_hull"
+      ]
+    },
+    {
+      "id": "electronics",
+      "title": "Платы и управление",
+      "stages": [
+        "printed_circuit_board",
+        "control_unit",
+        "field_regulator"
+      ]
+    },
+    {
+      "id": "logistics",
+      "title": "AE2 и автокрафт",
+      "stages": [
+        "me_controller",
+        "first_pattern"
+      ]
+    },
+    {
+      "id": "power",
+      "title": "Энергия Mekanism и Powah",
+      "stages": [
+        "wind_power",
+        "reactor_nitro"
+      ]
+    },
+    {
+      "id": "space",
+      "title": "Воздух и космос",
+      "stages": [
+        "propeller_bearing",
+        "flight_computer",
+        "first_rocket"
+      ]
+    },
+    {
+      "id": "finale",
+      "title": "Драконий и бесконечность",
+      "stages": [
+        "wyvern_core",
+        "awakened_core",
+        "extreme_crafting",
+        "chaotic_core",
+        "infinity_ingot"
+      ]
+    },
+    {
+      "id": "mainline",
+      "title": "Основная линия до бесконечности",
+      "stages": [
+        "andesite_alloy",
+        "precision_mechanism",
+        "steel_component",
+        "lv_motor",
+        "lv_assembler",
+        "printed_circuit_board",
+        "hv_hull",
+        "nano_processor",
+        "quantum_processor",
+        "luv_hull",
+        "wyvern_core",
+        "awakened_core",
+        "extreme_crafting",
+        "chaotic_core",
+        "infinity_ingot"
+      ]
+    }
+  ]
+}

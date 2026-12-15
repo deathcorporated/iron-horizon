@@ -1,0 +1,612 @@
+{
+  "mods": {
+    "ad_astra": "Ad Astra",
+    "ae2": "Applied Energistics 2",
+    "aeronautics": "Create Aeronautics",
+    "avaritia": "AvaritiaNeo",
+    "create": "Create",
+    "draconicevolution": "Draconic Evolution",
+    "extendedcrafting": "Extended Crafting",
+    "gtceu": "GregTech CEu Modern",
+    "immersiveengineering": "Immersive Engineering",
+    "kubejs": "KubeJS",
+    "mekanism": "Mekanism",
+    "mekanismgenerators": "Mekanism Generators",
+    "pneumaticcraft": "PneumaticCraft: Repressurized",
+    "powah": "Powah!"
+  },
+  "stages": [
+    {
+      "id": "andesite_alloy",
+      "questId": "6A11C14E83D1B159",
+      "branch": "start",
+      "mods": [
+        "create"
+      ],
+      "topicId": "early_progression",
+      "hints": [
+        "Подготовьте андезитовый сплав для валов, корпусов и первых станков Create. Актуальный рецепт проверьте в JEI.",
+        "Возьмите один андезитовый сплав в инвентарь и проверьте одноимённый этап в FTB Quests."
+      ]
+    },
+    {
+      "id": "precision_mechanism",
+      "questId": "6F1D16A722C3B88E",
+      "branch": "start",
+      "mods": [
+        "create",
+        "gtceu"
+      ],
+      "topicId": "precision_mechanism"
+    },
+    {
+      "id": "steel_component",
+      "questId": "6D3E860CFA0C0080",
+      "branch": "start",
+      "mods": [
+        "immersiveengineering",
+        "gtceu"
+      ],
+      "topicId": "steel_component"
+    },
+    {
+      "id": "lv_motor",
+      "questId": "693F453A790AD0A4",
+      "branch": "gregtech",
+      "mods": [
+        "gtceu"
+      ],
+      "topicId": "early_progression",
+      "hints": [
+        "Подготовьте резину для изоляции и детали по рецепту мотора LV. Отдельно отложите моторы для станков и сервоприводов."
+      ]
+    },
+    {
+      "id": "servo_drive",
+      "questId": "672126B3D7BDA4DE",
+      "branch": "start",
+      "mods": [
+        "kubejs",
+        "create",
+        "immersiveengineering",
+        "gtceu"
+      ],
+      "topicId": "servo_drive",
+      "recipes": [
+        {
+          "path": "iron_horizon/recipe/servo_drive.json",
+          "item": "kubejs:servo_drive",
+          "count": 4,
+          "inputs": {
+            "create:precision_mechanism": 2,
+            "immersiveengineering:component_steel": 2,
+            "gtceu:lv_electric_motor": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "lv_assembler",
+      "questId": "620BCFF02EF8ECA8",
+      "branch": "gregtech",
+      "mods": [
+        "gtceu"
+      ],
+      "topicId": "mv_sensor",
+      "hints": [
+        "От паровой турбины LV запитайте проволочный и гибочный станки. Затем соберите сборщик LV.",
+        "Оставьте место для подвода расплавов и смены программируемой схемы."
+      ]
+    },
+    {
+      "id": "mv_sensor",
+      "questId": "61F9E0564BBB5DAE",
+      "branch": "gregtech",
+      "mods": [
+        "gtceu"
+      ],
+      "topicId": "mv_sensor"
+    },
+    {
+      "id": "printed_circuit_board",
+      "questId": "6684D989CC3C79CE",
+      "branch": "electronics",
+      "mods": [
+        "pneumaticcraft"
+      ],
+      "topicId": "printed_circuit_board"
+    },
+    {
+      "id": "control_unit",
+      "questId": "6EEC0A40D3559734",
+      "branch": "electronics",
+      "mods": [
+        "kubejs",
+        "pneumaticcraft",
+        "ae2",
+        "gtceu"
+      ],
+      "topicId": "control_unit",
+      "recipes": [
+        {
+          "path": "iron_horizon/recipe/control_unit.json",
+          "item": "kubejs:control_unit",
+          "count": 4,
+          "inputs": {
+            "ae2:logic_processor": 1,
+            "pneumaticcraft:printed_circuit_board": 2,
+            "gtceu:mv_sensor": 1,
+            "kubejs:servo_drive": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "hv_hull",
+      "questId": "61ED22E9FF84B0CB",
+      "branch": "gregtech",
+      "mods": [
+        "gtceu"
+      ],
+      "topicId": "nano_processor",
+      "hints": [
+        "После MV подготовьте нержавеющую сталь и корпус HV. Спланируйте кабели и питание нового уровня.",
+        "HV нужен для перехода к чистой комнате и линии охлаждения слитков."
+      ]
+    },
+    {
+      "id": "nano_processor",
+      "questId": "64E95439C8060E43",
+      "branch": "gregtech",
+      "mods": [
+        "gtceu"
+      ],
+      "topicId": "nano_processor"
+    },
+    {
+      "id": "quantum_processor",
+      "questId": "6DB031E0C3830303",
+      "branch": "gregtech",
+      "mods": [
+        "gtceu"
+      ],
+      "topicId": "field_regulator",
+      "hints": [
+        "После корпуса HV пройдите вакуумное охлаждение, титановые пластины и корпус EV. Параллельно готовьте нанопроцессоры.",
+        "Квантовые процессоры понадобятся для ядра виверны и регулятора поля; оставьте запас на квантовые сборки."
+      ],
+      "recipes": [
+        {
+          "path": "draconicevolution/recipe/components/wyvern_core.json",
+          "item": "draconicevolution:wyvern_core",
+          "count": 1,
+          "inputs": {
+            "gtceu:quantum_processor": 4
+          }
+        },
+        {
+          "path": "iron_horizon/recipe/field_regulator.json",
+          "item": "kubejs:field_regulator",
+          "count": 4,
+          "inputs": {
+            "gtceu:quantum_processor": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "luv_hull",
+      "questId": "6C742295AFBDB49C",
+      "branch": "gregtech",
+      "mods": [
+        "gtceu"
+      ],
+      "topicId": "chaotic_core",
+      "hints": [
+        "От EV перейдите к вольфрамовой стали и корпусу IV. Подготовьте сборочную линию перед корпусом LuV.",
+        "Разведите два направления: манипуляторы и генераторы поля LuV отдельно, процессоры Wetware отдельно."
+      ]
+    },
+    {
+      "id": "wyvern_core",
+      "questId": "6EC503A663A6C5B8",
+      "branch": "finale",
+      "mods": [
+        "draconicevolution",
+        "extendedcrafting",
+        "gtceu"
+      ],
+      "topicId": "wyvern_core",
+      "recipes": [
+        {
+          "path": "draconicevolution/recipe/components/wyvern_core.json",
+          "item": "draconicevolution:wyvern_core",
+          "count": 1,
+          "inputs": {
+            "draconicevolution:draconium_core": 4,
+            "gtceu:quantum_processor": 4,
+            "gtceu:tungsten_steel_plate": 4
+          }
+        },
+        {
+          "path": "draconicevolution/recipe/machines/basic_crafting_injector.json",
+          "item": "draconicevolution:basic_crafting_injector",
+          "count": 2,
+          "inputs": {
+            "gtceu:hv_robot_arm": 2,
+            "pneumaticcraft:printed_circuit_board": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "awakened_core",
+      "questId": "62B97280DC15CF38",
+      "branch": "finale",
+      "mods": [
+        "draconicevolution",
+        "gtceu"
+      ],
+      "topicId": "awakened_core",
+      "recipes": [
+        {
+          "path": "draconicevolution/recipe/components/awakened_core.json",
+          "item": "draconicevolution:awakened_core",
+          "count": 1,
+          "inputs": {
+            "draconicevolution:wyvern_core": 4,
+            "#c:ingots/draconium_awakened": 4,
+            "gtceu:iv_field_generator": 1,
+            "gtceu:quantum_processor_assembly": 1,
+            "#c:nether_stars": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "extreme_crafting",
+      "questId": "644BD685DAF3E762",
+      "branch": "finale",
+      "mods": [
+        "avaritia",
+        "extendedcrafting",
+        "draconicevolution",
+        "gtceu"
+      ],
+      "topicId": "extreme_crafting",
+      "recipes": [
+        {
+          "path": "avaritia/recipe/extreme_crafting_table.json",
+          "item": "avaritia:extreme_crafting_table",
+          "count": 1,
+          "inputs": {
+            "avaritia:crystal_matrix_ingot": 18,
+            "draconicevolution:awakened_core": 4,
+            "gtceu:luv_robot_arm": 4,
+            "gtceu:quantum_processor_computer": 2,
+            "avaritia:double_compressed_crafting_table": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "chaotic_core",
+      "questId": "66702CB618018EEF",
+      "branch": "finale",
+      "mods": [
+        "draconicevolution",
+        "gtceu"
+      ],
+      "topicId": "chaotic_core",
+      "recipes": [
+        {
+          "path": "draconicevolution/recipe/components/chaotic_core.json",
+          "item": "draconicevolution:chaotic_core",
+          "count": 1,
+          "inputs": {
+            "draconicevolution:awakened_core": 4,
+            "#c:ingots/draconium_awakened": 4,
+            "draconicevolution:large_chaos_frag": 5,
+            "gtceu:luv_field_generator": 1,
+            "gtceu:wetware_processor": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "infinity_ingot",
+      "questId": "6B01F2ECE86C962D",
+      "branch": "finale",
+      "mods": [
+        "avaritia",
+        "draconicevolution",
+        "gtceu"
+      ],
+      "topicId": "infinity_ingot",
+      "hints": [
+        "В экстремальном верстаке на один слиток нужны 24 нейтрония, 10 слитков матрицы и 11 катализаторов бесконечности.",
+        "Завершите две параллельные линии: хаотическое ядро Draconic Evolution и мейнфрейм Wetware GregTech."
+      ],
+      "recipes": [
+        {
+          "path": "avaritia/recipe/infinity_ingot.json",
+          "item": "avaritia:infinity_ingot",
+          "count": 1,
+          "inputs": {
+            "avaritia:neutronium_ingot": 24,
+            "avaritia:crystal_matrix_ingot": 10,
+            "avaritia:infinity_catalyst": 11,
+            "draconicevolution:chaotic_core": 1,
+            "gtceu:wetware_processor_mainframe": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "wind_power",
+      "questId": "65D599E90AE081AD",
+      "branch": "power",
+      "mods": [
+        "mekanismgenerators",
+        "mekanism",
+        "create"
+      ],
+      "topicId": "precision_mechanism",
+      "hints": [
+        "Отложите точный механизм на ветрогенератор Mekanism. По карте завода пассивная выработка в сборке снижена."
+      ],
+      "recipes": [
+        {
+          "path": "mekanismgenerators/recipe/generator/wind.json",
+          "item": "mekanismgenerators:wind_generator",
+          "count": 1,
+          "inputs": {
+            "create:precision_mechanism": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "me_controller",
+      "questId": "677E2F8713053905",
+      "branch": "logistics",
+      "mods": [
+        "ae2",
+        "pneumaticcraft"
+      ],
+      "topicId": "me_controller",
+      "recipes": [
+        {
+          "path": "ae2/recipe/network/blocks/controller.json",
+          "item": "ae2:controller",
+          "count": 1,
+          "inputs": {
+            "pneumaticcraft:printed_circuit_board": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "first_pattern",
+      "questId": "68E9A858D541EE28",
+      "branch": "logistics",
+      "mods": [
+        "ae2",
+        "gtceu"
+      ],
+      "topicId": "me_controller",
+      "hints": [
+        "Для автокрафта подключите вычислительный блок с датчиком MV и молекулярный сборщик с манипулятором MV.",
+        "Загрузите простой шаблон через поставщик шаблонов. Проверьте заказ с терминала перед автоматизацией сервоприводов."
+      ],
+      "recipes": [
+        {
+          "path": "ae2/recipe/network/crafting/cpu_crafting_unit.json",
+          "item": "ae2:crafting_unit",
+          "count": 1,
+          "inputs": {
+            "gtceu:mv_sensor": 1
+          }
+        },
+        {
+          "path": "ae2/recipe/network/crafting/molecular_assembler.json",
+          "item": "ae2:molecular_assembler",
+          "count": 1,
+          "inputs": {
+            "gtceu:mv_robot_arm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "field_regulator",
+      "questId": "6748CE5BBAD37B90",
+      "branch": "electronics",
+      "mods": [
+        "kubejs",
+        "gtceu",
+        "mekanism"
+      ],
+      "topicId": "field_regulator",
+      "recipes": [
+        {
+          "path": "iron_horizon/recipe/field_regulator.json",
+          "item": "kubejs:field_regulator",
+          "count": 4,
+          "inputs": {
+            "gtceu:quantum_processor": 1,
+            "gtceu:ev_emitter": 2,
+            "kubejs:control_unit": 1,
+            "mekanism:alloy_atomic": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "reactor_nitro",
+      "questId": "63F4314B7629C57D",
+      "branch": "power",
+      "mods": [
+        "powah",
+        "gtceu",
+        "kubejs"
+      ],
+      "topicId": "field_regulator",
+      "hints": [
+        "Начните со сферы Powah и стартового реактора с датчиком MV. Уровни улучшений сверьте в JEI.",
+        "На переходе со Spirited к Nitro подготовьте регулятор поля; это не генератор поля IV."
+      ],
+      "recipes": [
+        {
+          "path": "powah/recipe/crafting/reactor_starter.json",
+          "item": "powah:reactor_starter",
+          "count": 4,
+          "inputs": {
+            "gtceu:mv_sensor": 1
+          }
+        },
+        {
+          "path": "powah/recipe/crafting/reactor_nitro.json",
+          "item": "powah:reactor_nitro",
+          "count": 4,
+          "inputs": {
+            "powah:reactor_spirited": 4,
+            "kubejs:field_regulator": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "propeller_bearing",
+      "questId": "6CAC67FFF915CCD0",
+      "branch": "space",
+      "mods": [
+        "create",
+        "aeronautics"
+      ],
+      "topicId": "general",
+      "hints": [
+        "Начните с деревянного винта и подшипника Aeronautics. Проверьте направление вращения на стенде.",
+        "Дирижабль и ракета Ad Astra относятся к разным веткам карты. Для ракеты ищите этап «Верстак NASA»."
+      ]
+    },
+    {
+      "id": "flight_computer",
+      "questId": "6F61D42519F0D160",
+      "branch": "space",
+      "mods": [
+        "kubejs",
+        "ae2",
+        "mekanism",
+        "gtceu",
+        "ad_astra"
+      ],
+      "topicId": "flight_computer",
+      "recipes": [
+        {
+          "path": "iron_horizon/recipe/flight_computer.json",
+          "item": "kubejs:flight_computer",
+          "count": 2,
+          "inputs": {
+            "ae2:engineering_processor": 4,
+            "mekanism:elite_control_circuit": 2,
+            "gtceu:nano_processor": 2,
+            "kubejs:control_unit": 1
+          }
+        },
+        {
+          "path": "ad_astra/recipe/steel_engine.json",
+          "item": "ad_astra:steel_engine",
+          "count": 1,
+          "inputs": {
+            "kubejs:flight_computer": 1,
+            "ad_astra:engine_frame": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "first_rocket",
+      "questId": "68C95748C7C79327",
+      "branch": "space",
+      "mods": [
+        "ad_astra",
+        "kubejs"
+      ],
+      "topicId": "first_rocket",
+      "recipes": [
+        {
+          "path": "ad_astra/recipe/engine_frame.json",
+          "item": "ad_astra:engine_frame",
+          "count": 1,
+          "inputs": {
+            "kubejs:servo_drive": 1
+          }
+        },
+        {
+          "path": "ad_astra/recipe/steel_engine.json",
+          "item": "ad_astra:steel_engine",
+          "count": 1,
+          "inputs": {
+            "kubejs:flight_computer": 1,
+            "ad_astra:engine_frame": 1
+          }
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "factory",
+      "title": "Завод от деталей до автокрафта",
+      "stages": [
+        "andesite_alloy",
+        "precision_mechanism",
+        "steel_component",
+        "lv_motor",
+        "servo_drive",
+        "lv_assembler",
+        "mv_sensor",
+        "printed_circuit_board",
+        "control_unit",
+        "me_controller",
+        "first_pattern"
+      ]
+    },
+    {
+      "id": "gregtech",
+      "title": "GregTech от LV до LuV",
+      "branch": "gregtech"
+    },
+    {
+      "id": "electronics",
+      "title": "Платы и управление",
+      "branch": "electronics"
+    },
+    {
+      "id": "logistics",
+      "title": "AE2 и автокрафт",
+      "branch": "logistics"
+    },
+    {
+      "id": "power",
+      "title": "Энергия Mekanism и Powah",
+      "branch": "power"
+    },
+    {
+      "id": "space",
+      "title": "Воздух и космос",
+      "branch": "space"
+    },
+    {
+      "id": "finale",
+      "title": "Драконий и бесконечность",
+      "branch": "finale"
+    },
+    {
+      "id": "mainline",
+      "title": "Основная линия до бесконечности",
+      "target": "infinity_ingot"
+    }
+  ]
+}

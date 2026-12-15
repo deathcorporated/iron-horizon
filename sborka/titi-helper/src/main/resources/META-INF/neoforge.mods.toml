@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "ironhorizon_titi"
+version = "${mod_version}"
+displayName = "Iron Horizon: Чепуха"
+description = "Чепуха (Chepukha), кот-компаньон для Iron Horizon."
+
+[[dependencies.ironhorizon_titi]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neoforge_version}]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.ironhorizon_titi]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${minecraft_version}]"
+ordering = "NONE"
+side = "BOTH"
+
+[features.ironhorizon_titi]
+javaVersion = "[21,)"
